@@ -9,7 +9,7 @@
           "zh": "02310KNX"
         },
         "value": {
-          "zh": "1"
+          "zh": ""
         }
       }
     ],
@@ -21,6 +21,7 @@
     "model": "RRU3255 Remote Radio Unit",
     "condition": "翻新",
     "stock": "有現貨",
-    "priceOption": "可面議"
+    "priceOption": "可面議",
+    "category": "電信網路"
   }
 ]
