@@ -51,7 +51,7 @@
           <a class="btn btn-primary" href="#quote">索取報價</a>
           <a class="btn btn-ghost" href="#products">瀏覽產品</a>
         </div>
-        <p class="trust">1 個工作天內回覆 &middot; 支援 WhatsApp &middot; 全球配送</p>
+        <p class="trust">24 小時內回覆 &middot; 支援 WhatsApp &middot; 全球配送</p>
       </div>
       <div class="hero-side">
         <div class="hero-card">
@@ -77,7 +77,7 @@
         <div><span>法定實體</span><strong>鳴品國際貿易有限公司</strong></div>
         <div><span>業務範圍</span><strong>電信與 IT 設備貿易</strong></div>
         <div><span>機況</span><strong>全新／翻新／開箱</strong></div>
-        <div><span>回覆時間</span><strong>1 個工作天內</strong></div>
+        <div><span>回覆時間</span><strong>24 小時內</strong></div>
         <div><span>付款方式</span><strong>待確認</strong></div>
       </div>
     </div>
@@ -185,16 +185,16 @@
   <section id="contact" class="section">
     <div class="container">
       <h2>聯絡我們</h2>
-      <p class="section-sub">請告訴我們您的需求，我們一般在 1 個工作天內回覆。</p>
+      <p class="section-sub">請告訴我們您的需求，我們一般在 24 小時內回覆。</p>
       <div class="contact-grid">
         <div class="contact-info">
           <h3>鳴品國際貿易有限公司</h3>
           <dl>
             <dt>電郵</dt><dd><a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a></dd>
-            <dt>電話／WhatsApp／微信</dt><dd>+86 133 1642 1111<br><span style="font-size:13px;color:var(--muted)">香港號碼待補</span></dd>
+            <dt>電話／WhatsApp／微信</dt><dd>+86 133 1642 1111</dd>
             <dt>註冊地址</dt><dd>新界葵青葵昌道26至38號 華美工業大廈A座23樓06室</dd>
             <dt>辦公時間</dt><dd>星期一至五 09:00 – 18:00（GMT+8）</dd>
-            <dt>回覆時間</dt><dd>1 個工作天內</dd>
+            <dt>回覆時間</dt><dd>24 小時內</dd>
           </dl>
           <a class="btn btn-primary" href="#quote" style="margin-top:20px">索取報價</a>
         </div>
@@ -223,40 +223,44 @@
           <h3>接下來的流程</h3>
           <ul>
             <li>提供型號或料號、數量及偏好機況。</li>
-            <li>我們查詢即時庫存，並在 1 個工作天內回覆報價。</li>
+            <li>我們查詢即時庫存，並在 24 小時內回覆報價。</li>
             <li>確認付款條件、交期及運送方式後再下單。</li>
           </ul>
           <p class="side-cta">習慣用電郵？請寫到 <a href="mailto:chenleiming830@gmail.com" style="color:#fff;text-decoration:underline">chenleiming830@gmail.com</a>。</p>
         </aside>
-        <form class="form-card" data-form="quote" data-sent-text="即將開啟電郵程式並帶入報價內容，請按傳送。">
-          <div class="form-grid">
-            <div><label for="qName">姓名 *</label><input id="qName" name="姓名" type="text" required></div>
-            <div><label for="qCompany">公司</label><input id="qCompany" name="公司" type="text"></div>
-            <div><label for="qEmail">電郵 *</label><input id="qEmail" name="電郵" type="email" required></div>
-            <div><label for="qCountry">國家／地區</label><input id="qCountry" name="國家地區" type="text"></div>
-            <div class="full"><label for="qSubject">主旨</label><input id="qSubject" name="subject" type="text" value="索取報價"></div>
-            <div class="full"><label for="quoteModel">型號／料號 *</label><input id="quoteModel" name="型號料號" type="text" placeholder="例如：C9300-24T-E" required></div>
-            <div><label for="qQty">數量</label><input id="qQty" name="數量" type="text" placeholder="例如：20 台"></div>
-            <div><label for="qCond">偏好機況</label>
-              <select id="qCond" name="機況"><option>全新</option><option>翻新</option><option>良品二手</option><option>開箱</option><option>不限</option></select>
+        <form class="seeker-form" data-form="quote" data-sent-text="即將開啟電郵程式並帶入報價內容，請按傳送。">
+          <input type="hidden" id="quoteModel" name="型號料號" value="">
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qFrom">来自:</label>
+            <input class="seeker-input short" id="qFrom" name="電郵" type="email" placeholder="請輸入您的電子郵件ID。" required>
+            <span class="seeker-hint">請輸入您的電子郵件ID。</span>
+            <span class="seeker-required">* 必填</span>
+          </div>
+          <div class="seeker-row">
+            <span class="seeker-label">收件人:</span>
+            <span class="seeker-to">chenleiming830@gmail.com 先生 &nbsp;（鳴品國際貿易有限公司）</span>
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qSubject">主题:</label>
+            <input class="seeker-input wide" id="qSubject" name="subject" type="text" value="Please send me your price list">
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="quoteMessage">信息:</label>
+            <div class="seeker-editor">
+              <div class="editor-toolbar"><span>B</span><span><i>I</i></span><span><u>U</u></span><span><s>S</s></span><span>X&#8322;</span><span>X&#8314;</span><span>&#9776;</span><span>&#9636;</span><span>&#9779;</span><span>&#9778;</span><span>&#9780;</span><span>&#8857;</span><span>&#8635;</span><span>&#8634;</span></div>
+              <textarea id="quoteMessage" name="訊息" placeholder="為了獲得最佳效果，我們建議包含以下細節：&#10;-自我介紹&#10;-所需規格&#10;-咨詢價格/最小訂購量"></textarea>
             </div>
-            <div><label for="qIncoterm">貿易條件</label>
-              <select id="qIncoterm" name="貿易條件"><option>FOB</option><option>CIF</option><option>CNF</option><option>工廠交貨</option><option>待議</option></select>
-            </div>
-            <div><label for="qPayment">付款方式</label>
-              <select id="qPayment" name="付款方式"><option>T/T</option><option>L/C</option><option>Escrow</option><option>待確認</option></select>
-            </div>
-            <div class="full"><label for="qSample">樣品需求</label><input id="qSample" name="樣品需求" type="text" placeholder="需要樣品？數量及目的地"></div>
-            <div class="full"><label for="quoteMessage">其他說明</label><textarea id="quoteMessage" name="其他說明" placeholder="機況、保固、交期等"></textarea></div>
-            <div class="full"><label>附件（最多 5 個）</label>
-              <input name="附件1" type="file"><input name="附件2" type="file"><input name="附件3" type="file"><input name="附件4" type="file"><input name="附件5" type="file">
-              <p class="form-note">提交後，請在開啟的電郵視窗中附加這些檔案。</p>
-            </div>
-            <div class="full checkline"><input id="qReply" type="checkbox" name="24小時回覆" checked><label for="qReply" style="font-weight:400;margin:0">我了解報價一般在 24 小時／1 個工作天內回覆。</label></div>
-            <div class="full checkline"><input id="qSubscribe" type="checkbox" name="訂閱更新"><label for="qSubscribe" style="font-weight:400;margin:0">請寄送庫存更新與新品資訊給我。</label></div>
+          </div>
+          <p class="seeker-note">您的消息必須在20-3000字符之間！</p>
+          <div class="seeker-checks">
+            <label><input type="checkbox" name="聯絡資料"> 聯絡方式及可選詳情</label>
+            <p class="seeker-filehint">&#128196; 每個文件大小最多為10M。</p>
+            <input class="seeker-file" type="file" name="附件" multiple>
+            <label><input type="checkbox" name="24小時內回覆" checked> 請在24小時內回覆我。</label>
+            <label><input type="checkbox" name="訂閱更新"> 請每周給我兩次發送最新產品和供應商信息的郵件。</label>
           </div>
           <p class="form-status"></p>
-          <button class="btn btn-primary" type="submit">傳送報價申請</button>
+          <div class="seeker-submit"><button class="btn btn-primary" type="submit">&#9993; 发送</button></div>
         </form>
       </div>
     </div>
@@ -265,8 +269,8 @@
   <footer class="site-footer">
     <div class="container">
       <p class="footer-company">鳴品國際貿易有限公司</p>
-      <p>公司編號：[待填寫] &middot; 商業登記證號碼：[待填寫] &middot; 註冊地址：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室</p>
-      <p>電郵：<a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a> &middot; 電話／WhatsApp／微信：+86 133 1642 1111（香港號碼待補）</p>
+      <p>註冊地址：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室</p>
+      <p>電郵：<a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a> &middot; 電話／WhatsApp／微信：+86 133 1642 1111</p>
       <p class="footer-links">
         <a href="/tc/privacy.html">私隱政策</a>
         <a href="/tc/trademark.html">商標聲明</a>
