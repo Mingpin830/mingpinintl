@@ -1,0 +1,95 @@
+i18n:
+  default: zh
+  locales:
+    - code: zh
+      label: 繁體中文
+    - code: en
+      label: English
+
+media:
+  input: images/products
+  output: /images/products
+
+content:
+  - name: products
+    label: 產品管理
+    type: file
+    path: data/products.json
+    list: true
+    i18n:
+      scheme: fields
+    view:
+      fields: [id, name]
+    fields:
+      - name: id
+        label: 產品編號 SKU
+        type: string
+        required: true
+      - name: category
+        label: 分類
+        type: string
+      - name: brand
+        label: 品牌
+        type: string
+      - name: brandEn
+        label: 品牌(英文)
+        type: string
+      - name: filterKey
+        label: 篩選標籤
+        type: string
+      - name: model
+        label: 型號
+        type: string
+      - name: condition
+        label: 機況
+        type: select
+        options:
+          values: [全新, 翻新, 開箱, 待確認]
+      - name: stock
+        label: 庫存狀態
+        type: select
+        options:
+          values: [有現貨, 需尋源, 待確認]
+      - name: name
+        label: 產品名稱（雙語）
+        type: string
+        localized: true
+        required: true
+      - name: summary
+        label: 列表簡述（雙語）
+        type: text
+        localized: true
+      - name: description
+        label: 產品詳情（雙語）
+        type: rich-text
+        localized: true
+      - name: specs
+        label: 規格
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 項目（雙語）
+            type: string
+            localized: true
+          - name: value
+            label: 數值（雙語）
+            type: string
+            localized: true
+      - name: images
+        label: 產品圖片
+        type: image
+        list: true
+      - name: price
+        label: 價格（USD）
+        type: number
+      - name: sortOrder
+        label: 排序
+        type: number
+      - name: featured
+        label: 推薦
+        type: boolean
+
+settings:
+  content:
+    merge: true
