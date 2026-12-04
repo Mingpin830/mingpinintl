@@ -1,0 +1,26 @@
+[
+  {
+    "name": {
+      "zh": "RRU3255 射頻單元"
+    },
+    "specs": [
+      {
+        "label": {
+          "zh": "02310KNX"
+        },
+        "value": {
+          "zh": "1"
+        }
+      }
+    ],
+    "images": [],
+    "featured": false,
+    "id": "MP-TX-1001",
+    "brand": "華為",
+    "brandEn": "Huawei",
+    "model": "RRU3255 Remote Radio Unit",
+    "condition": "翻新",
+    "stock": "有現貨",
+    "priceOption": "可面議"
+  }
+]
