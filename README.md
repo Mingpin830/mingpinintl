@@ -1,87 +1,55 @@
 # 鳴品國際貿易有限公司 · 静态官网
 
-纯静态官网源文件，可直接部署到 Cloudflare Pages。无需服务器、无需香港 IP、无需备案。
+纯静态官网源文件，已部署到 Cloudflare Pages（`mingpinintl.com`），连接 GitHub 仓库 `Mingpin830/mingpinintl`。无需服务器、无需香港 IP、无需备案；提交到 `main` 分支后会自动重新发布。
 
-## 文件结构
+## 当前文件结构
 
 ```
-mingpin-website/
-├── index.html          英文首页（默认主站）
-├── privacy.html        英文隐私政策
-├── trademark.html      英文商标声明
-├── css/style.css       全站样式
-├── js/main.js          小段脚本（自动更新年份）
-├── images/             图片素材（暂空，见该目录 README）
-├── tc/                 繁体中文版
+Mingpin830/mingpinintl/
+├── index.html            英文首页（/ 和 /en/ 都指向此文件）
+├── style.css             全站样式
+├── main.js               交互脚本（产品筛选、型号带入报价、邮件提交、年份）
+├── privacy.html          英文私隐政策
+├── trademark.html        英文商标声明
+├── mingpin_logo_en.png   英文版圆形 Logo
+├── mingpin_logo_zh.png   繁中版圆形 Logo
+├── tc/                   繁体中文版
 │   ├── index.html
 │   ├── privacy.html
 │   └── trademark.html
-└── README.md           本说明
+└── README.md             本说明
 ```
 
-## 上线前必须填的占位符
+> 注意：两个 Logo 在仓库**根目录**，页面引用路径是 `/mingpin_logo_en.png` 和 `/mingpin_logo_zh.png`。不要移到 `images/` 子目录，否则会破图。
 
-把下面这些 `[待填寫]` / `to be filled` 换成真实信息：
+## 网站现状
 
-1. CR No.、BR No.——公司注册证书编号、商业登记证编号
-2. 注册地址——按商业登记证 BR 上的地址逐字填写
-3. 隐私政策的更新日期
-4. 隐私政策第 7 节 cookies / Google Analytics——确认实际用了哪些工具
-5. 付款方式目前写的是 "to be confirmed"，确定后更新
+- **五大版块**：首页 / 关于我们 / 产品 / 联系我们 / 索取报价。「交付能力」「选购指南」已按要求删除。
+- **索取报价**：Seeker 816 风格表单（From / To / Subject / Message、格式工具栏、附件、24 小时回复与订阅勾选）。点击产品卡的「索取報價」会自动把型号带入主题。提交后会打开邮件软件。
+- **收件邮箱**：`chenleiming830@gmail.com`
+- **电话 / WhatsApp / 微信**：`+86 133 1642 1111`（香港号码占位已移除）
+- **回复时间**：24 小时内回复
+- **注册地址**：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室 / `ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT`
+- **公司编号 / 商业登记证号码**：已按要求从所有页面移除，不再有 `[待填寫]` 占位符。
 
-联系方式已按现状填好：info@mingpinintl.com、+86 133 1642 1111（香港号码待补）。
+## 两种语言
 
-## 上传到仓库（三种方式，任选其一）
+- 英文：`https://mingpinintl.com/` 或 `https://mingpinintl.com/en/`
+- 繁中：`https://mingpinintl.com/tc/`
+- 两个语言是**独立的 HTML 文件**，页面右上角可互相切换，并用 hreflang 标注，Google 会识别为同一网站的两个语言版本。
+- 如果打开英文站却看到简体中文，那是**浏览器自动翻译**造成的，不是网站问题。关闭浏览器翻译，或用无痕窗口打开 `https://mingpinintl.com/en/` 确认。
 
-### 方式 A：网页直接上传（最简单，推荐新手）
-1. 打开你在 GitHub / GitLab 新建的那个空仓库
-2. 点 "Add file" → "Upload files"
-3. 把 `mingpin-website` 文件夹里的**所有文件和文件夹**（index.html、tc、css、js、images、README.md）拖进去
-4. 点 "Commit changes"
+## 部署与发布
 
-### 方式 B：用 Git 命令上传
-```bash
-cd mingpin-website
-git init
-git add .
-git commit -m "Initial website files"
-git remote add origin 你的仓库地址.git
-git branch -M main
-git push -u origin main
-```
-
-### 方式 C：不建仓库，直接传压缩包
-Cloudflare Pages 支持直接上传文件夹（Create 项目时选 "Direct Upload"），跳过 Git。
-
-## 在 Cloudflare Pages 部署
-
-1. 登录 Cloudflare → 左侧 Workers & Pages → Create → Pages
-2. 连接 Git 仓库（选 GitHub/GitLab 并授权，选中刚才那个仓库），或直接 Direct Upload 上传文件夹
-3. 构建设置：
-   - Framework preset: None
-   - Build command: 留空
-   - Build output directory: `/`（如果文件在子文件夹，就填那个文件夹名）
-4. 点 Save and Deploy，等 1–2 分钟
-5. 部署成功后会得到一个 `xxx.pages.dev` 的临时网址，先打开检查
-
-## 绑定 mingpinintl.com
-
-因为域名的 Nameserver 已经指向 Cloudflare，这里最简单：
-
-1. 在刚建好的 Pages 项目里 → Custom domains → Add custom domain
-2. 输入 `mingpinintl.com`，按提示添加——Cloudflare 会自动创建 DNS 记录
-3. 再加一条 `www.mingpinintl.com`（会自动做跳转）
-4. 等 DNS 生效后，用 https://mingpinintl.com 打开确认
-
-## 两种语言怎么工作
-
-- 英文站：`https://mingpinintl.com/`
-- 繁中站：`https://mingpinintl.com/tc/`
-- 两个页面互相用 hreflang 标注，Google 会正确识别为同一网站的两个语言版本
-- **不要**用一键翻译插件在同一个网址切换语言，那样两种语言都难被索引
+- Cloudflare → Workers 和 Pages → 项目 `mingpinintl`，已连接 GitHub 仓库 `Mingpin830/mingpinintl`。
+- 生产分支：`main`。GitHub 一提交就自动部署，约 1–2 分钟生效。
+- 自定义域：`mingpinintl.com`、`www.mingpinintl.com`，SSL 均已启用。
+- 发布后在 Cloudflare 项目的 Deployments 看最新一条是否为「成功」。
 
 ## 后续怎么改内容
 
-- 改文字：用记事本打开对应的 .html 文件，改完保存，重新上传（或用 git commit + push），Cloudflare 会自动重新发布
-- 加产品页：复制 index.html 改成产品页，放在合适目录，然后告诉我，我帮你加导航和结构化数据
-- 加图片：放进 images 文件夹，告诉我文件名，我帮你写进页面
+1. 在仓库里点文件名 → 右上角铅笔图标 ✏️ → 修改 → `Commit changes`；
+   或点 `Add file → Upload files`，上传**同名文件**覆盖。
+2. 等 Cloudflare 部署成功后，用 `Ctrl+F5` 强制刷新浏览器确认。
+3. 改文字要**同时改两个语言**：根目录文件（英文）和 `tc/` 里的对应文件（繁中）。
+4. 加产品：在对应语言的 `index.html` 产品区复制一张产品卡，改图片、型号和料号即可。
