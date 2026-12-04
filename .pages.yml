@@ -44,7 +44,7 @@ content:
         label: 機況
         type: select
         options:
-          values: [全新, 翻新, 開箱, 待確認]
+          values: [全新, 翻新, 二手]
       - name: stock
         label: 庫存狀態
         type: select
@@ -55,16 +55,8 @@ content:
         type: string
         localized: true
         required: true
-      - name: summary
-        label: 列表簡述（雙語）
-        type: text
-        localized: true
-      - name: description
-        label: 產品詳情（雙語）
-        type: rich-text
-        localized: true
       - name: specs
-        label: 規格
+        label: PN
         type: object
         list: true
         fields:
@@ -80,9 +72,14 @@ content:
         label: 產品圖片
         type: image
         list: true
+      - name: priceOption
+        label: 價格方式
+        type: select
+        options:
+          values: [可面議, 具體價格]
       - name: price
         label: 價格（USD）
-        type: number
+        type: string
       - name: sortOrder
         label: 排序
         type: number
@@ -93,3 +90,4 @@ content:
 settings:
   content:
     merge: true
+
