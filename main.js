@@ -73,3 +73,17 @@
     });
   });
 })();
+
+
+/* copy WeChat ID on icon click */
+document.querySelectorAll('.copy-wechat').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-wechat') || '';
+    var done = function () {
+      var tip = b.parentNode.querySelector('.wechat-tip');
+      if (tip) { tip.textContent = b.getAttribute('data-copied') || 'Copied!'; setTimeout(function () { tip.textContent = ''; }, 2000); }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, done);
+    else done();
+  });
+});
