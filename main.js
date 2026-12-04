@@ -36,6 +36,8 @@
       var model = btn.getAttribute('data-model') || '';
       var field = document.getElementById('quoteModel');
       if (field) field.value = model;
+      var subject = document.getElementById('qSubject');
+      if (subject) subject.value = 'Quote request: ' + model;
       var quote = document.getElementById('quote');
       if (quote) quote.scrollIntoView({ behavior: 'smooth', block: 'start' });
       var message = document.getElementById('quoteMessage');

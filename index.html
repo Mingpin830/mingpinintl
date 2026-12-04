@@ -51,7 +51,7 @@
           <a class="btn btn-primary" href="#quote">Request a quote</a>
           <a class="btn btn-ghost" href="#products">Browse products</a>
         </div>
-        <p class="trust">Response within 1 business day &middot; WhatsApp supported &middot; Worldwide shipping</p>
+        <p class="trust">Response within 24 hours &middot; WhatsApp supported &middot; Worldwide shipping</p>
       </div>
       <div class="hero-side">
         <div class="hero-card">
@@ -77,7 +77,7 @@
         <div><span>Legal entity</span><strong>Mingpin International Trade Co., Limited</strong></div>
         <div><span>Business</span><strong>Telecom &amp; IT equipment trading</strong></div>
         <div><span>Condition</span><strong>New / refurbished / open-box</strong></div>
-        <div><span>Response</span><strong>Within 1 business day</strong></div>
+        <div><span>Response</span><strong>Within 24 hours</strong></div>
         <div><span>Payment</span><strong>To be confirmed</strong></div>
       </div>
     </div>
@@ -185,16 +185,16 @@
   <section id="contact" class="section">
     <div class="container">
       <h2>Contact Us</h2>
-      <p class="section-sub">Tell us what you need. We usually reply within one business day.</p>
+      <p class="section-sub">Tell us what you need. We usually reply within 24 hours.</p>
       <div class="contact-grid">
         <div class="contact-info">
           <h3>Mingpin International Trade Co., Limited</h3>
           <dl>
             <dt>Email</dt><dd><a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a></dd>
-            <dt>Tel / WhatsApp / WeChat</dt><dd>+86 133 1642 1111<br><span style="font-size:13px;color:var(--muted)">[HK number to be filled]</span></dd>
+            <dt>Tel / WhatsApp / WeChat</dt><dd>+86 133 1642 1111</dd>
             <dt>Registered address</dt><dd>ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT</dd>
             <dt>Business hours</dt><dd>Monday &ndash; Friday, 09:00 &ndash; 18:00 (GMT+8)</dd>
-            <dt>Response time</dt><dd>Within 1 business day</dd>
+            <dt>Response time</dt><dd>Within 24 hours</dd>
           </dl>
           <a class="btn btn-primary" href="#quote" style="margin-top:20px">Request a quote</a>
         </div>
@@ -223,40 +223,44 @@
           <h3>What happens next?</h3>
           <ul>
             <li>Send us the model or part number, quantity and preferred condition.</li>
-            <li>We check live stock and send a quotation within 1 business day.</li>
+            <li>We check live stock and send a quotation within 24 hours.</li>
             <li>We confirm payment terms, lead time and shipping before you order.</li>
           </ul>
           <p class="side-cta">Prefer email? Write to <a href="mailto:chenleiming830@gmail.com" style="color:#fff;text-decoration:underline">chenleiming830@gmail.com</a>.</p>
         </aside>
-        <form class="form-card" data-form="quote" data-sent-text="Your email client will open with the quote details. Please press send.">
-          <div class="form-grid">
-            <div><label for="qName">Name *</label><input id="qName" name="Name" type="text" required></div>
-            <div><label for="qCompany">Company</label><input id="qCompany" name="Company" type="text"></div>
-            <div><label for="qEmail">Email *</label><input id="qEmail" name="Email" type="email" required></div>
-            <div><label for="qCountry">Country / region</label><input id="qCountry" name="Country" type="text"></div>
-            <div class="full"><label for="qSubject">Subject</label><input id="qSubject" name="subject" type="text" value="Quote request"></div>
-            <div class="full"><label for="quoteModel">Model / part number *</label><input id="quoteModel" name="Model" type="text" placeholder="e.g. C9300-24T-E" required></div>
-            <div><label for="qQty">Quantity</label><input id="qQty" name="Quantity" type="text" placeholder="e.g. 20 pcs"></div>
-            <div><label for="qCond">Preferred condition</label>
-              <select id="qCond" name="Condition"><option>New</option><option>Refurbished</option><option>Good used</option><option>Open box</option><option>No preference</option></select>
+        <form class="seeker-form" data-form="quote" data-sent-text="Your email client will open with the quote details. Please press send.">
+          <input type="hidden" id="quoteModel" name="Model" value="">
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qFrom">From:</label>
+            <input class="seeker-input short" id="qFrom" name="Email" type="email" placeholder="Please enter your email ID." required>
+            <span class="seeker-hint">Please enter your email ID.</span>
+            <span class="seeker-required">* Required</span>
+          </div>
+          <div class="seeker-row">
+            <span class="seeker-label">To:</span>
+            <span class="seeker-to">chenleiming830@gmail.com &nbsp;Mr. &nbsp;(MINGPIN INTERNATIONAL TRADE CO., LIMITED)</span>
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qSubject">Subject:</label>
+            <input class="seeker-input wide" id="qSubject" name="subject" type="text" value="Please send me your price list">
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="quoteMessage">Message:</label>
+            <div class="seeker-editor">
+              <div class="editor-toolbar"><span>B</span><span><i>I</i></span><span><u>U</u></span><span><s>S</s></span><span>X&#8322;</span><span>X&#8314;</span><span>&#9776;</span><span>&#9636;</span><span>&#9779;</span><span>&#9778;</span><span>&#9780;</span><span>&#8857;</span><span>&#8635;</span><span>&#8634;</span></div>
+              <textarea id="quoteMessage" name="Message" placeholder="For best results, we suggest including:&#10;- A short introduction&#10;- Required specifications&#10;- Target price / minimum order quantity"></textarea>
             </div>
-            <div><label for="qIncoterm">Trade term</label>
-              <select id="qIncoterm" name="Incoterm"><option>FOB</option><option>CIF</option><option>CNF</option><option>Ex-works</option><option>To be advised</option></select>
-            </div>
-            <div><label for="qPayment">Payment term</label>
-              <select id="qPayment" name="Payment"><option>T/T</option><option>L/C</option><option>Escrow</option><option>To be confirmed</option></select>
-            </div>
-            <div class="full"><label for="qSample">Sample requirement</label><input id="qSample" name="Sample" type="text" placeholder="Sample needed? quantity and destination"></div>
-            <div class="full"><label for="quoteMessage">Additional details</label><textarea id="quoteMessage" name="Message" placeholder="Tell us about condition, warranty, delivery date, etc."></textarea></div>
-            <div class="full"><label>Attachments (up to 5 files)</label>
-              <input name="Attachment1" type="file"><input name="Attachment2" type="file"><input name="Attachment3" type="file"><input name="Attachment4" type="file"><input name="Attachment5" type="file">
-              <p class="form-note">After submitting, please attach these files in the email window that opens.</p>
-            </div>
-            <div class="full checkline"><input id="qReply" type="checkbox" name="24h reply" checked><label for="qReply" style="font-weight:400;margin:0">I understand quotations are normally replied to within 24 hours / 1 business day.</label></div>
-            <div class="full checkline"><input id="qSubscribe" type="checkbox" name="Subscribe" ><label for="qSubscribe" style="font-weight:400;margin:0">Send me stock updates and new arrivals.</label></div>
+          </div>
+          <p class="seeker-note">Your message must be between 20–3000 characters.</p>
+          <div class="seeker-checks">
+            <label><input type="checkbox" name="Contact details"> Contact details &amp; optional information</label>
+            <p class="seeker-filehint">&#128196; Each file must be 10 MB or less.</p>
+            <input class="seeker-file" type="file" name="Attachment" multiple>
+            <label><input type="checkbox" name="24h reply" checked> Please reply to me within 24 hours.</label>
+            <label><input type="checkbox" name="Subscribe"> Please send me the latest products and supplier information twice a week.</label>
           </div>
           <p class="form-status"></p>
-          <button class="btn btn-primary" type="submit">Send quote request</button>
+          <div class="seeker-submit"><button class="btn btn-primary" type="submit">&#9993; Send</button></div>
         </form>
       </div>
     </div>
@@ -265,8 +269,8 @@
   <footer class="site-footer">
     <div class="container">
       <p class="footer-company">Mingpin International Trade Co., Limited</p>
-      <p>CR No.: [to be filled] &middot; BR No.: [to be filled] &middot; Registered address: ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT</p>
-      <p>Email: <a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a> &middot; Tel / WhatsApp / WeChat: +86 133 1642 1111 ([HK number to be filled])</p>
+      <p>Registered address: ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT</p>
+      <p>Email: <a href="mailto:chenleiming830@gmail.com">chenleiming830@gmail.com</a> &middot; Tel / WhatsApp / WeChat: +86 133 1642 1111</p>
       <p class="footer-links">
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/trademark.html">Trademark Notice</a>
