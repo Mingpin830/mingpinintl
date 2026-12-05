@@ -1,59 +1,31 @@
 [
   {
-    "name": {
-      "zh": "RRU5904"
-    },
-    "specs": [
-      {
-        "label": {
-          "zh": "產品名稱"
-        },
-        "value": {
-          "zh": "華為 RRU5904 射頻拉遠單元"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號"
-        },
-        "value": {
-          "zh": "02311UWH"
-        }
-      },
-      {
-        "label": {
-          "zh": "頻率"
-        },
-        "value": {
-          "zh": "1800MHz（多模 GSM / LTE FDD）"
-        }
-      },
-      {
-        "label": {
-          "zh": "類型"
-        },
-        "value": {
-          "zh": "4T4R（4×60W）"
-        }
-      },
-      {
-        "label": {
-          "zh": "重量"
-        },
-        "value": {
-          "zh": "約18kg"
-        }
-      }
-    ],
-    "images": [],
-    "featured": false,
-    "id": "MP-TX-1002",
+    "id": "MP-TX-1001",
+    "category": "電信設備",
     "brand": "華為",
     "brandEn": "Huawei",
+    "filterKey": "RRU5904",
     "model": "RRU5904 Remote Radio Unit",
     "condition": "翻新",
     "stock": "有現貨",
+    "name": {
+      "zh": "華為 RRU5904 射頻拉遠單元",
+      "en": "Huawei RRU5904 Remote Radio Unit"
+    },
+    "specs": [
+      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 RRU5904 射頻拉遠單元", "en": "Huawei RRU5904 Remote Radio Unit" } },
+      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "02311UWH", "en": "02311UWH" } },
+      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "1800MHz（多模 GSM / LTE FDD）", "en": "1800MHz (Multi-Mode GSM / LTE FDD)" } },
+      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "4T4R（4×60W）", "en": "4T4R (4×60W)" } },
+      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約18kg", "en": "Approx. 18kg" } }
+    ],
+    "images": [
+      "images/RRU5904_02311UWH_front_refurbished_clean.png",
+      "images/RRU5904_02311UWH_side_refurbished_clean.png"
+    ],
     "priceOption": "可面議",
-    "category": "電信設備"
+    "price": "可面議",
+    "sortOrder": 2,
+    "featured": false
   }
 ]
