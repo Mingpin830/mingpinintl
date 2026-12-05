@@ -1,201 +1,338 @@
-/* Mingpin website - shared script (works on all pages) */
-(function () {
-  'use strict';
 
-  /* current year */
-  var year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
+/* ================= 雙語字典 ================= */
+const I18N={
+ zh:{
+  navHome:'首頁',navAbout:'關於我們',navProducts:'產品',navContact:'聯絡我們',navQuote:'索取報價',
+  salesSupport:'銷售與支援：',searchPh:'搜索產品...',brandZh:'鳴品國際',allProducts:'所有產品',
+  totalPrefix:'共',totalSuffix:'個產品 · 依品牌分類瀏覽',gridView:'格線',listView:'清單',
+  heroH1a:'電信與 IT 設備，',heroH1b:'讓您安心採購。',heroBrowse:'瀏覽產品',
+  heroLead:'我們為全球營運商、系統整合商及經銷商供應全新、翻新及開箱網路設備、伺服器、儲存裝置、交換器及記憶體模組。',
+  heroTag1:'獨立設備供應商 · 香港',heroTag2:'獨立設備供應商 · 香港',heroTag3:'獨立設備供應商 · 香港',heroTag4:'獨立設備供應商 · 香港',
+  trusted:'值得信賴',oneWindow:'知名品牌，單一窗口',brandListText:'ZTE · Huawei · Ericsson · Nokia\nCisco · Dell · H3C · Lenovo\nSK hynix · Samsung · Micron',featured:'精選',viewMoreLink:'查看更多>>',
+  viewMore:'查看更多',flowTip:'產品自動流動，滑鼠移入暫停；點箭頭可手動瀏覽，點擊卡片查看詳情',
+  aboutTitle:'關於我們',aboutP1:'鳴品國際貿易有限公司為香港註冊的電信設備供應商，深耕傳統及現役網路設備的供應與持續支援，於中國大陸及香港設有倉庫。我們為營運商、系統整合商及經銷商提供全新與翻新電信及 IT 硬體，並協助採購客戶精準匹配指定型號、機況與交期。',
+  aboutP2:'我們與營運商及終端用戶緊密合作，透過收購、重新部署、轉售與回收電信資產，延長既有網路的使用週期。此一循環模式不僅為客戶創造最大收益、降低營運成本，更協助機構實踐環境永續承諾。',
+  aboutP3:'客戶網絡遍布全球，涵蓋大型跨國企業、固定與行動營運商、領先設備製造商，以及各地渠道合作夥伴。本網站所列品牌及商標均屬其各自權利人所有，僅用於識別及描述本公司供應的產品；本公司為獨立供應商，與相關權利人並無授權、贊助、認可或隸屬關係。',
+  regInfo:'註冊資訊',companyName:'公司名稱',companyVal:'鳴品國際貿易有限公司',mainBiz:'主要業務',mainBizVal:'電信與 IT 設備買賣',region:'所在地區',regionVal:'香港 / 中國大陸',condition:'狀態',conditionVal:'全新 / 翻新 / 原厂',
+  contactTitle:'聯絡我們',contactCompany:'鳴品國際貿易有限公司',contactAddr:'香港 · 中國大陸倉庫',contactEmailLabel:'查詢郵件',contactQuoteLabel:'索取報價',contactQuoteVal:'提供型號、料號與數量，我們將盡快回覆報價與庫存。',
+  detailDesc:'詳細描述',relatedTable:'相關產品',relatedFlow:'相關產品 · 流動瀏覽',
+  colName:'產品名稱',colModel:'型號',colPn:'料號',partNoPrefix:'料號',
+  spec_productName:'產品名稱',spec_partNo:'零件號',spec_frequency:'頻率',spec_model:'機型',spec_weight:'重量',spec_condition:'狀態',
+  specHead:'產品規格',descTpl:(n,pn,model,freq)=>`${n}。料號 ${pn}，適用於 ${model}，頻率範圍 ${freq}。庫存每日變動，如未見所需型號，歡迎直接查詢；所有產品均有翻新質保，出貨前逐台測試。`
+ },
+ en:{
+  navHome:'Home',navAbout:'About Us',navProducts:'Products',navContact:'Contact Us',navQuote:'Request a Quote',
+  salesSupport:'Sales & Support:',searchPh:'Search products...',brandZh:'Mingpin Intl',allProducts:'All Products',
+  totalPrefix:'',totalSuffix:'products · browse by brand',gridView:'Grid',listView:'List',
+  heroH1a:'Telecom & IT equipment,',heroH1b:'sourced with confidence.',heroBrowse:'Browse Products',
+  heroLead:'We supply new, refurbished and open-box network equipment, servers, storage, switches and memory modules for operators, integrators and resellers worldwide.',
+  heroTag1:'Independent equipment supplier · Hong Kong',heroTag2:'Independent equipment supplier · Hong Kong',heroTag3:'Independent equipment supplier · Hong Kong',heroTag4:'Independent equipment supplier · Hong Kong',
+  trusted:'Brands we supply',oneWindow:'Trusted names, one source',brandListText:'ZTE · Huawei · Ericsson · Nokia\nCisco · Dell · H3C · Lenovo\nSK hynix · Samsung · Micron',featured:'Featured',viewMoreLink:'View more>>',
+  viewMore:'View more',flowTip:'Products scroll automatically; hover to pause. Use arrows to browse, click a card for details.',
+  aboutTitle:'About Us',aboutP1:'Mingpin International Trade Co., Limited is a Hong Kong-registered telecom equipment supplier with deep expertise in sourcing and supporting legacy and installed-base hardware. With warehouses in mainland China and Hong Kong, we supply new and refurbished telecom and IT equipment to carriers, system integrators and resellers — matching buyers to the exact models, conditions and lead times they need.',
+  aboutP2:'Working hand in hand with operators and end users, we acquire, redeploy, resell and recycle telecom assets to extend the life of existing networks. This circular approach maximises returns, lowers operating costs and helps organisations honour their environmental commitments.',
+  aboutP3:'Our customers span the globe — from multinational enterprises and fixed and mobile operators to leading equipment manufacturers and channel partners worldwide. All brand names and trademarks shown on this site remain the property of their respective owners and are used only to identify and describe the products we supply. We are an independent supplier and are not affiliated with, endorsed or sponsored by, or authorised by those owners.',
+  regInfo:'Registration',companyName:'Legal entity',companyVal:'Mingpin International Trade Co., Limited',mainBiz:'Business',mainBizVal:'Telecom & IT equipment trading',region:'Locations',regionVal:'Hong Kong / Mainland China',condition:'Condition',conditionVal:'New / refurbished / original',
+  contactTitle:'Contact Us',contactCompany:'Mingpin International Trade Co., Limited',contactAddr:'Hong Kong · Mainland China warehouses',contactEmailLabel:'Enquiries',contactQuoteLabel:'Request a Quote',contactQuoteVal:'Send us the model, part number and quantity; we will reply with pricing and stock shortly.',
+  detailDesc:'Detailed Description',relatedTable:'Related Products',relatedFlow:'Related Products · Slide View',
+  colName:'Product',colModel:'Model',colPn:'Part No.',partNoPrefix:'P/N',
+  spec_productName:'Product Name',spec_partNo:'Part No.',spec_frequency:'Frequency',spec_model:'Type',spec_weight:'Weight',spec_condition:'Condition',
+  specHead:'Specifications',descTpl:(n,pn,model,freq)=>`${n}. Part number ${pn}, type: ${model}, frequency: ${freq}. Stock changes daily – contact us if your model is not listed. All products are refurbished with warranty and tested before shipment.`
+ }
+};
+let lang='zh', curView='home', activeBrand='所有產品', activeIdx=0;
+const T=k=>I18N[lang][k]!==undefined?I18N[lang][k]:I18N.zh[k];
 
-  /* ---------- product cards from data/products.json ---------- */
-  var grid = document.getElementById('productGrid');
-  var emptyTip = document.querySelector('.product-empty');
-  var filterBar = document.querySelector('.filter-bar');
-  var lang = document.documentElement.lang.indexOf('zh') === 0 ? 'zh' : 'en';
+const BRAND_EN={'所有產品':'All Products','華為 HW':'Huawei HW','諾基亞':'Nokia','中興':'ZTE','阿爾卡特朗訊':'Alcatel-Lucent','馬可尼':'Marconi'};
+const trBrand=b=>lang==='en'?(BRAND_EN[b]||b):b;
+const VAL_EN={
+ '不適用':'N/A','不適用（電源監控模組）':'N/A (power monitoring module)','不適用（濾波器監控模組）':'N/A (filter monitoring module)','不適用（機櫃監控模組）':'N/A (cabinet monitoring module)',
+ '中頻通過板（RTN 950 系統）':'IF pass-through board (RTN 950 system)','中頻處理板（RTN 950 系統）':'IF processing board (RTN 950 system)','IDU 萬能雙中頻板':'IDU universal dual IF board',
+ '電源系統監控模組（PMU）':'Power monitoring module (PMU)','濾波器監控單元（AFMU）':'Filter monitoring unit (AFMU)',
+ '1800MHz（多模 GSM / LTE FDD）':'1800MHz (multi-mode GSM / LTE FDD)','2600MHz（4X40W）':'2600MHz (4x40W)',
+ '遠端射頻單元':'Remote Radio Unit','射頻拉遠單元':'Remote Radio Unit','4T4R（4x6W）':'4T4R (4x6W)','4T4R（4×60W）':'4T4R (4x60W)','監控模組':'Monitoring module',
+ 'SDH 板卡':'SDH board','風扇模組':'Fan module','翻新':'Refurbished',
+ '約18kg':'Approx. 18kg','約16kg':'Approx. 16kg','約14kg':'Approx. 14kg','約0.3kg':'Approx. 0.3kg',
+ '約0.6kg':'Approx. 0.6kg','約1.2kg':'Approx. 1.2kg','約0.5kg（暫估，出貨前核實）':'Approx. 0.5kg (estimated, verified before shipping)','約0.5kg（暫估，出貨前實測）':'Approx. 0.5kg (estimated, measured before shipping)'
+};
+const trVal=v=>lang==='en'?(VAL_EN[v]||v):v;
 
-  var LABELS = {
-    en: { partNo: 'Part no.', quote: 'Get a quote', refurb: 'Refurbished', used: 'Good used', fresh: 'New', empty: 'No matching products. Send us your part number and we will source it for you.' },
-    zh: { partNo: '料號', quote: '索取報價', refurb: '翻新', used: '良品二手', fresh: '全新', empty: '沒有符合的產品。請提供料號，我們為您尋源。' }
-  };
+/* ================= 產品資料 ================= */
+const deviceSvg=h=>`<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g${h}" x1="0" x2="1"><stop offset="0" stop-color="#f2f4f7"/><stop offset=".5" stop-color="#d9dee5"/><stop offset="1" stop-color="#eef1f5"/></linearGradient></defs>
+<rect x="18" y="14" width="84" height="62" rx="2" fill="url(#g${h})" stroke="#9aa4b2"/>
+<rect x="24" y="20" width="72" height="50" fill="#e4e8ee" stroke="#b6bec9"/>
+${Array.from({length:11},(_,i)=>`<line x1="${28+i*6.2}" y1="22" x2="${28+i*6.2}" y2="68" stroke="#c3cad4" stroke-width="2"/>`).join('')}
+<rect x="26" y="72" width="26" height="4" fill="#7d8794"/><rect x="58" y="72" width="20" height="4" fill="#7d8794"/>
+<rect x="82" y="26" width="10" height="6" fill="#8fc46a"/><rect x="82" y="36" width="10" height="4" fill="#e2b661"/>
+<text x="34" y="45" font-size="7" fill="#6d7683" font-family="Arial">HUAWEI</text></svg>`;
 
-  function pick(obj, key) {
-    if (obj == null) return '';
-    if (typeof obj === 'string') return obj;
-    return obj[key] || obj.zh || obj.en || '';
-  }
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
-  function condText(condition) {
-    var t = LABELS[lang];
-    if (condition === '全新' || condition === 'New') return t.fresh;
-    if (condition === '良品二手' || condition === 'Good used') return t.used;
-    if (condition === '翻新' || condition === 'Refurbished') return t.refurb;
-    return condition || '';
-  }
-  function condClass(condition) {
-    if (condition === '全新' || condition === 'New') return 'badge new';
-    if (condition === '翻新' || condition === 'Refurbished') return 'badge refurb';
-    return 'badge';
-  }
+const brands=[['所有產品',553],['ERICSSON',446],['諾基亞',320],['華為 HW',553],['中興',107],['NEC',174],['阿爾卡特朗訊',315],['馬可尼',47],['SEEKER',195],['Infinera',31],['Nortel',5],['CIENA',23],['Fibercore',38],['Delta',1],['OTN',1]];
+const products=[
+ {name:'RRU5904 Remote Radio Unit',nameEn:'RRU5904 Remote Radio Unit',pn:'02311UWH',brand:'華為 HW',fields:{'產品名稱':'華為 RRU5904 射頻拉遠單元','零件號':'02311UWH','頻率':'1800MHz（多模 GSM / LTE FDD）','機型':'4T4R（4×60W）','重量':'約18kg','狀態':'翻新'}},
+ {name:'華為 SL91ISM6 萬能雙中頻板',nameEn:'Huawei SL91ISM6 Universal Dual IF Board',pn:'03022VHK',brand:'華為 HW',fields:{'產品名稱':'華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）','零件號':'03022VHK','頻率':'中頻處理板（RTN 950 系統）','機型':'IDU 萬能雙中頻板','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'華為 WD2M1EPM 電源系統監控模組',nameEn:'Huawei WD2M1EPM Power Monitoring Module',pn:'02317275',brand:'華為 HW',fields:{'產品名稱':'華為 WD2M1EPM 電源系統監控模組（PMU）','零件號':'02317275','頻率':'不適用（電源監控模組）','機型':'電源系統監控模組（PMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'華為 WD41AFMU 濾波器監控單元',nameEn:'Huawei WD41AFMU Filter Monitoring Unit',pn:'03020HRY',brand:'華為 HW',fields:{'產品名稱':'華為 WD41AFMU 濾波器監控單元（AFMU）','零件號':'03020HRY','頻率':'不適用（機櫃監控模組）','機型':'濾波器監控單元（AFMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'HW RRU5513 02312XPF 多模 B1B3',nameEn:'HW RRU5513 02312XPF Multi-mode B1B3',pn:'02312XPF',brand:'華為 HW',fields:{'產品名稱':'HW RRU5513 多模 B1B3','零件號':'02312XPF','頻率':'4T4R','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW RRU5308 適用於 LTE 800MHz',nameEn:'HW RRU5308 for LTE 800MHz',pn:'02313LNA',brand:'華為 HW',fields:{'產品名稱':'HW RRU5308 適用於 LTE 800MHz','零件號':'02313LNA','頻率':'800MHz','機型':'遠端射頻單元','重量':'約16kg','狀態':'翻新'}},
+ {name:'RRU3258 02312QFS LTE TDD',nameEn:'RRU3258 02312QFS LTE TDD',pn:'02312QFS',brand:'華為 HW',fields:{'產品名稱':'RRU3258 02312QFS（88, 2T2R）','零件號':'02312QFS','頻率':'2600MHz','機型':'LTE TDD','重量':'約14kg','狀態':'翻新'}},
+ {name:'HW SMLU11C 02312LSH 光模組',nameEn:'HW SMLU11C 02312LSH Optical Module',pn:'02312LSH',brand:'華為 HW',fields:{'產品名稱':'HW SMLU11C 射頻電纜監控模組','零件號':'02312LSH','頻率':'不適用','機型':'監控模組','重量':'約0.3kg','狀態':'翻新'}},
+ {name:'LTE 2600MHz（4X40W）RRU5531',nameEn:'LTE 2600MHz (4x40W) RRU5531',pn:'02312LR',brand:'華為 HW',fields:{'產品名稱':'硬件 RRU5531','零件號':'02312LR','頻率':'2600MHz（4X40W）','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW RRU5507 WD2MZAANHBD',nameEn:'HW RRU5507 WD2MZAANHBD',pn:'02311SNY',brand:'華為 HW',fields:{'產品名稱':'HW RRU5507, WD2MZAANHBD, 02311SNY, TX1805-1880MHz-fx','零件號':'02311SNY','頻率':'1805-1880MHz / 1710-1785MHz','機型':'4T4R 40W','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW OptiX OSN 1500 板卡',nameEn:'HW OptiX OSN 1500 Board',pn:'03030NAB',brand:'華為 HW',fields:{'產品名稱':'HW OptiX OSN 1500 光傳輸板卡','零件號':'03030NAB','頻率':'不適用','機型':'SDH 板卡','重量':'約0.6kg','狀態':'翻新'}},
+ {name:'HW OptiX OSN 3500 風扇',nameEn:'HW OptiX OSN 3500 Fan Module',pn:'03030KGH',brand:'華為 HW',fields:{'產品名稱':'HW OptiX OSN 3500 風扇模組','零件號':'03030KGH','頻率':'不適用','機型':'風扇模組','重量':'約1.2kg','狀態':'翻新'}}
+];
+const pName=p=>lang==='en'?p.nameEn:p.name;
 
-  function specValue(product, wantedEn, wantedZh) {
-    var specs = product.specs || [];
-    for (var i = 0; i < specs.length; i++) {
-      var labelEn = String(pick(specs[i].label, 'en')).toLowerCase();
-      var labelZh = String(pick(specs[i].label, 'zh'));
-      if (labelEn.indexOf(wantedEn.toLowerCase()) >= 0 || labelZh.indexOf(wantedZh) >= 0) {
-        return pick(specs[i].value, lang);
-      }
-    }
-    return '';
-  }
+const realImgs=[
+ '/images/rru5904-02311uwh-side-refurbished-clean.png',
+ '/images/ismb-rtn950-03022vhk-front_clean.png',
+ '/images/pmu-wd2m1epm-2317275-front_clean.png',
+ '/images/afmu-wd41afmu-03020hry-front_clean.png'
+];
+const productImg=i=>`<img src="${realImgs[i%realImgs.length]}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(deviceSvg(${i}%5)))">`;
 
-  function brandText(p) {
-    return lang === 'zh' ? (p.brand || p.brandEn || '') : (p.brandEn || p.brand || '');
-  }
+/* ================= 視圖與語言 ================= */
+function viewPath(v,l){
+  const map={home:'',about:'about/',list:'products/',contact:'contact/',quote:'quote/',detail:'product/'};
+  const base=l==='zh'?'/tc/':'/';
+  let p=base+(map[v]||'');
+  if(v==='detail'&&typeof activeIdx==='number')p+='?p='+activeIdx;
+  return p;
+}
+function show(v,push){
+  curView=v;
+  ['home','about','contact','quote','list','detail','guide'].forEach(x=>{const el=document.getElementById('v-'+x);if(el)el.classList.toggle('hide',x!==v)});
+  document.querySelectorAll('.demo-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  if(push!==false&&window.history&&location.pathname+location.search!==viewPath(v,lang))history.pushState({},'',viewPath(v,lang));
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.demo-tabs button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go)});
 
-  function specsHTML(p) {
-    var specs = p.specs || [];
-    if (!specs.length) return '';
-    return '<ul class="product-specs">' + specs.map(function (s) {
-      return '<li><span>' + esc(pick(s.label, lang)) + '</span><b>' + esc(pick(s.value, lang)) + '</b></li>';
-    }).join('') + '</ul>';
-  }
+function toggleLang(){
+  const target=lang==='zh'?'en':'zh';
+  history.pushState({},'',viewPath(curView,target));
+  lang=target;applyLang();
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=toggleLang);
 
-  function cardHTML(p) {
-    var name = pick(p.name, lang) || p.model || '';
-    var partNo = specValue(p, 'Part Number', '零件號') || p.id || '';
-    var images = p.images || [];
-    var thumb = images.length
-      ? '<div class="product-thumb"><img src="' + esc(images[0]) + '" alt="' + esc(name) + '"></div>'
-      : '<div class="product-thumb"><span>' + esc(brandText(p).toUpperCase()) + '</span></div>';
-    var priceText = p.price && p.price !== '可面議' && p.price !== 'Negotiable'
-      ? '<p class="product-price">' + esc(p.price) + '</p>' : '';
-    return '<article class="product-card" data-brand="' + esc(p.brandEn || p.filterKey || '') + '">' +
-      thumb +
-      '<div class="product-body">' +
-        '<h3>' + esc(name) + '</h3>' +
-        '<p class="product-meta">' + esc(LABELS[lang].partNo) + ' ' + esc(partNo) + '</p>' +
-        priceText +
-        specsHTML(p) +
-        '<span class="' + condClass(p.condition) + '">' + esc(condText(p.condition)) + '</span>' +
-      '</div>' +
-      '<a class="btn btn-primary" href="#quote" data-model="' + esc(name + ' (' + partNo + ')') + '">' + esc(LABELS[lang].quote) + '</a>' +
-    '</article>';
-  }
+function applyLang(){
+  stopFlows();
+  document.documentElement.lang=lang==='zh'?'zh-Hant':'en';
+  document.querySelectorAll('[data-i]').forEach(el=>el.textContent=T(el.dataset.i));
+  document.querySelectorAll('[data-ip]').forEach(el=>el.placeholder=T(el.dataset.ip));
+  document.querySelectorAll('[data-lang]').forEach(b=>b.textContent=lang==='zh'?'English':'繁體中文');
+  drawBrands();drawGrid();initFeature();initRel();renderGuide();
+  if(curView==='detail')openDetail(activeIdx,true);
+}
 
-  function buildFilterBar(products) {
-    if (!filterBar) return;
-    var brands = [];
-    products.forEach(function (p) {
-      var b = p.brandEn || p.filterKey || '';
-      if (b && brands.indexOf(b) < 0) brands.push(b);
-    });
-    var allText = lang === 'zh' ? '全部品牌' : 'All brands';
-    var html = '<button class="filter-btn active" data-filter="all">' + allText + '</button>';
-    brands.forEach(function (b) {
-      var label = b;
-      if (lang === 'zh' && b === 'Huawei') label = '華為';
-      if (lang === 'zh' && b === 'ZTE') label = '中興 ZTE';
-      if (lang === 'zh' && b === 'Ericsson') label = '愛立信';
-      if (lang === 'zh' && b === 'Nokia') label = '諾基亞';
-      if (lang === 'zh' && b === 'Memory') label = '記憶體';
-      html += '<button class="filter-btn" data-filter="' + esc(b) + '">' + esc(label) + '</button>';
-    });
-    filterBar.innerHTML = html;
-  }
-
-  function bindFilters() {
-    var buttons = document.querySelectorAll('.filter-btn');
-    var cards = document.querySelectorAll('.product-card[data-brand]');
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        buttons.forEach(function (b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        var value = btn.getAttribute('data-filter');
-        var shown = 0;
-        cards.forEach(function (card) {
-          var hit = value === 'all' || card.getAttribute('data-brand') === value;
-          card.style.display = hit ? '' : 'none';
-          if (hit) shown++;
-        });
-        if (emptyTip) emptyTip.style.display = shown ? 'none' : '';
-      });
-    });
-  }
-
-  function bindQuoteButtons() {
-    document.querySelectorAll('[data-model]').forEach(function (btn) {
-      btn.addEventListener('click', function (event) {
-        event.preventDefault();
-        var model = btn.getAttribute('data-model') || '';
-        var field = document.getElementById('quoteModel');
-        if (field) field.value = model;
-        var subject = document.getElementById('qSubject');
-        if (subject) subject.value = 'Quote request: ' + model;
-        var quote = document.getElementById('quote');
-        if (quote) quote.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        var message = document.getElementById('quoteMessage');
-        if (message) setTimeout(function () { message.focus(); }, 600);
-      });
-    });
-  }
-
-  if (grid) {
-    var dataPath = (location.pathname.indexOf('/tc/') === 0 ? '../data/products.json' : 'data/products.json');
-    fetch(dataPath)
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (products) {
-        products.sort(function (a, b) { return (a.sortOrder || 99) - (b.sortOrder || 99); });
-        grid.innerHTML = products.map(cardHTML).join('');
-        buildFilterBar(products);
-        bindFilters();
-        bindQuoteButtons();
-        if (emptyTip) emptyTip.textContent = LABELS[lang].empty;
-      })
-      .catch(function () {
-        grid.innerHTML = '<p class="product-empty">' + esc(LABELS[lang].empty) + '</p>';
-      });
-  }
-
-  /* ---------- mailto form: no server needed, opens visitor's email client ---------- */
-  document.querySelectorAll('form[data-form]').forEach(function (form) {
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      var data = new FormData(form);
-      var subject = (data.get('subject') || 'Website enquiry').toString().trim();
-      var lines = [];
-      data.forEach(function (value, key) {
-        if (key === 'subject') return;
-        if (value instanceof File) {
-          if (value.name) lines.push(key + ': ' + value.name + ' (please attach this file in your email)');
-          return;
-        }
-        if (value) lines.push(key + ': ' + value);
-      });
-      var body = lines.join('\n') + '\n\nSent from ' + window.location.href;
-      var mailto = 'mailto:chenleiming830@gmail.com?subject=' + encodeURIComponent(subject) +
-                   '&body=' + encodeURIComponent(body);
-      var status = form.querySelector('.form-status');
-      if (status) {
-        status.textContent = form.getAttribute('data-sent-text') || 'Your email client will open now. Please press send.';
-      }
-      window.location.href = mailto;
-    });
+/* ================= 產品列表 ================= */
+function drawBrands(){
+  const html=brands.map(([b,n])=>{
+    const key=b===activeBrand?' class="on"':'';
+    return `<li><a href="#" data-b="${b}"${key}>${trBrand(b)} <span>(${n})</span></a></li>`;
+  }).join('');
+  ['brandList','brandList2'].forEach(id=>{
+    const el=document.getElementById(id);if(!el)return;el.innerHTML=html;
+    el.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();activeBrand=a.dataset.b;applyLang()});
   });
-})();
+  document.getElementById('listTitle').textContent=trBrand(activeBrand);
+  document.getElementById('listCrumb').textContent=trBrand(activeBrand);
+}
+function drawGrid(){
+  const list=products.filter(p=>activeBrand==='所有產品'||p.brand===activeBrand);
+  document.getElementById('cnt').textContent=list.length;
+  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div><div class="act">${T('navQuote')} ›</div></div>`).join('');
+  document.querySelectorAll('#grid .card').forEach(c=>c.onclick=()=>openDetail(+c.dataset.i));
+}
 
-/* copy WeChat ID on icon click */
-document.querySelectorAll('.copy-wechat').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var text = b.getAttribute('data-wechat') || '';
-    var done = function () {
-      var tip = b.parentNode.querySelector('.wechat-tip');
-      if (tip) { tip.textContent = b.getAttribute('data-copied') || 'Copied!'; setTimeout(function () { tip.textContent = ''; }, 2000); }
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, done);
-    else done();
+/* ================= 詳情頁 ================= */
+function openDetail(i,keepView){
+  activeIdx=i;const p=products[i];
+  document.getElementById('dcrumb').textContent=pName(p);
+  document.getElementById('dcrumbBrand').textContent=trBrand(p.brand);
+  document.getElementById('dtitle').textContent=`${pName(p)} · ${p.pn}`;
+  document.getElementById('bigpic').innerHTML=productImg(i);
+  document.getElementById('thumbs').innerHTML=[0,1,2,3].map(k=>`<div class="${k===0?'on':''}" data-k="${k}">${productImg((i+k)%products.length)}</div>`).join('');
+  document.querySelectorAll('#thumbs div').forEach(d=>d.onclick=()=>{
+    document.querySelectorAll('#thumbs div').forEach(x=>x.classList.remove('on'));d.classList.add('on');
+    document.getElementById('bigpic').innerHTML=productImg(+d.dataset.k);
   });
-});
+  document.getElementById('dspec').innerHTML=`<tr><th colspan="2" style="background:#0e489b;color:#fff">${T('specHead')} · ${trBrand(p.brand)}</th></tr>`+
+    Object.entries(p.fields).map(([k,v])=>{
+      const val=(k==='產品名稱'&&lang==='en')?p.nameEn:trVal(v);
+      return `<tr><th>${T('spec_'+(k==='產品名稱'?'productName':k==='零件號'?'partNo':k==='頻率'?'frequency':k==='機型'?'model':k==='重量'?'weight':'condition'))}</th><td class="${k==='產品名稱'?'big':''}">${val}</td></tr>`;
+    }).join('');
+  document.getElementById('ddesc').textContent=T('descTpl')(pName(p),p.pn,trVal(p.fields['機型']),trVal(p.fields['頻率']));
+  document.getElementById('drel').innerHTML=products.filter((_,k)=>k!==i).slice(0,4).map(r=>`<tr><td>${pName(r)}</td><td>${pName(r).split(' ').pop()}</td><td>${r.pn}</td></tr>`).join('');
+  if(!keepView)show('detail');
+}
+
+/* ================= Hero：僅地球儀自轉（CSS 動畫），無產品輪播 ================= */
+
+/* ================= 通用流動軌道 ================= */
+let flowHandles=[];
+function makeFlow(trackId,prevId,nextId,step,millis){
+  const track=document.getElementById(trackId);if(!track)return;
+  const total=track.children.length/2;let idx=0,timer=null;
+  const move=()=>track.style.transform=`translateX(-${idx*step}px)`;
+  /* 卡片複製一份：走到第 total 格時回到 0，畫面位置相同，不會跳動 */
+  const go=d=>{idx+=d;if(idx>total)idx=0;if(idx<0)idx=total;move()};
+  const prev=document.getElementById(prevId),next=document.getElementById(nextId),body=track.parentElement;
+  prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+  const start=()=>{clearInterval(timer);timer=setInterval(()=>go(1),millis)};
+  body.onmouseenter=()=>clearInterval(timer);
+  body.onmouseleave=start;
+  start();
+  flowHandles.push(()=>{clearInterval(timer);prev.onclick=null;next.onclick=null;body.onmouseenter=null;body.onmouseleave=null});
+}
+function stopFlows(){flowHandles.forEach(f=>f());flowHandles=[]}
+
+function initFeature(){
+  const cards=products.map((p,i)=>`<div class="fc-card" data-i="${i}"><div class="img">${productImg(i)}</div><div class="nm">${pName(p)}</div><span class="more">${T('viewMore')}</span></div>`).join('');
+  const track=document.getElementById('featTrack');track.innerHTML=cards+cards;
+  track.querySelectorAll('.fc-card').forEach(c=>c.onclick=()=>openDetail(+c.dataset.i));
+  makeFlow('featTrack','featPrev','featNext',182,3000);
+}
+function initRel(){
+  const track=document.getElementById('relTrack');if(!track)return;
+  const cards=products.map((p,i)=>`<div class="rf-card" data-i="${i}"><div class="img">${productImg(i)}</div><div class="nm">${pName(p)}</div><span class="more">${T('viewMore')} ›</span></div>`).join('');
+  track.innerHTML=cards+cards;
+  track.querySelectorAll('.rf-card').forEach(c=>c.onclick=()=>openDetail(+c.dataset.i));
+  makeFlow('relTrack','relPrev','relNext',148,3200);
+}
+
+/* ================= 操作步驟說明 ================= */
+const GUIDE={
+ zh:{
+  cmpHead:['模組','鳴品現狀','改造目標'],
+  cmp:[['導覽列','深藏青底、白色文字、右側 English 框','首頁／關於我們／產品／聯絡我們／索取報價五頁頂部橫向排列、各自獨立頁面；藍色漸層僅用於產品頁'],
+       ['產品篩選','頁面上方膠囊按鈕「全部品牌／華為」','左側 210px 品牌分類欄，品牌名 + 數量'],
+       ['產品卡片','大卡片：圖片 + 多項規格 + 翻新標籤 + 橙色 CTA','緊湊目錄卡片：圖片 + 型號 + 料號，一屏 12+ 產品'],
+       ['詳情頁','無統一參數模板','主圖 + 縮圖 + 參數表 + 描述 + 相關產品流動'],
+       ['首頁精選／Hero','靜態區塊','精選產品流動 + 漸變藍地球儀自轉（僅地球儀轉動，不帶產品旋轉）'],
+       ['聯絡我們頁','無主視覺','頁面上方加入握手橫幅圖，原有聯絡文字與區塊不變'],
+       ['狀態用語','全新 / 翻新 / 開箱級','全新 / 翻新 / 原厂（「關於我們」註冊資訊）']],
+  h2:'七個核心改動',mods:[
+    ['① 品牌分類側欄','左欄 210px、深藍標題「所有產品」、虛線分隔、品牌數量；點擊即過濾。'],
+    ['② 緊湊產品卡片','四欄網格，卡片只留圖片、兩行型號與料號；規格移到詳情頁。'],
+    ['③ 詳情頁相關產品流動','描述下方加一列可流動卡片：圖片、產品名、藍色「查看更多」，兩側箭頭可翻頁。'],
+    ['④ 首頁動態區','Hero 改為漸變藍主調（深藍→亮藍）：地球儀持續自轉（點陣大陸 + 發光節點 + 網路連線），不带產品轉動；「精選」淡藍面板內產品卡自動流動。'],
+    ['⑤ 移除首頁供應品牌','刪除 Hero 右側「供應品牌／知名品牌，單一窗口」卡片；其餘文案、描述、頁尾與商標聲明維持原樣。'],
+    ['⑥ 聯絡頁握手橫幅','把最後一張握手圖片放在「聯絡我們」頁面上方，作為滿寬橫幅；原有公司地址、郵件、報價說明完全不變。'],
+    ['⑦ 狀態用語更新','「關於我們」註冊資訊的狀態由「全新 / 翻新 / 開箱級」改為「全新 / 翻新 / 原厂」；英文為 New / refurbished / original。其餘文案、描述、頁尾與商標聲明一律不變。']],
+  h3:'實際操作步驟（在現有建站平台）',steps:[
+    '先備份：導出產品頁、詳情頁與首頁模板。',
+    '導覽列：建立首頁／關於我們／產品／聯絡我們／索取報價五個獨立頁面，頂部橫向排列；除產品頁與詳情頁外，其餘頁面沿用原樣式與原文案。',
+    '首頁移除「供應品牌」：刪除 Hero 右側整塊 hero-card／品牌卡（含「知名品牌，單一窗口」與品牌列表）；保證 Hero 文案、「關於我們」段落、商標聲明、聯絡與頁尾文字完全不變（唯一例外：狀態欄改為「全新 / 翻新 / 原厂」）。',
+    '只改產品頁模組：主體改為「左 210px 品牌欄 + 右產品網格」；後台按品牌聚合輸出「品牌名 (數量)」。',
+    '精簡卡片：移除卡內規格，僅保留圖片、型號（兩行截斷）與料號。',
+    '詳情頁：建立「欄位名 → 值」參數表模板；在描述下方插入相關產品 Carousel，設定自動播放 + 循環 + hover 暫停。',
+    '首頁：在 Hero 與關於我們之間插入「精選」Carousel；Hero 改用深藍到亮藍的漸層，加入 CSS/SVG 地球儀（點陣大陸 + 經緯線 + 發光節點橫向捲動）持續自轉，不放置任何環繞產品圖，文字與按鈕維持原樣。',
+    '雙語：在導覽列放語系切換（繁中／English），所有標題按字典切换；產品型號與料號保持原文。',
+    '聯絡我們頁：在標題上方插入握手橫幅圖（原圖不裁剪文字，滿寬自適應）；聯絡方式與文字保持原樣。',
+    '手機適配：左欄改下拉、網格改兩欄，確認滑動與連結。',
+    '替換線上站（自有主機／cPanel，域名與香港主機分離）：① 先備份 public_html 與資料庫；② 依上面模組改好五個獨立頁面並上傳（或上傳本演示拆分出的 HTML/CSS/JS）；③ 確認 index.html 為首頁、其餘頁命名 about/products/contact/quote；④ 檢查域名 A 記錄指向香港主機、SSL 憑證有效、必要的 301 跳轉；⑤ 清快取後用桌面與手機實測五頁、雙語與所有 Carousel。',
+    '替換線上站（WordPress／Wix／Shoplazza 等建站平台）：① 先在後台建立首頁／關於我們／產品／聯絡我們／索取報價五頁並設好頂部導覽；② 把本頁「關鍵 CSS」貼入自訂 HTML/CSS 區塊，或直接用內建 Carousel／跑馬燈元件（開自動播放＋循環＋滑過暫停）；③ 產品頁套兩欄模板、詳情頁在描述下方加相關產品 Carousel；④ 聯絡頁上傳握手圖、狀態欄改為「全新 / 翻新 / 原厂」；⑤ 用語系外掛對應繁中／英文後再 published。'],
+  h4:'關鍵 CSS（可直接貼用）',
+  code:`.sk-main{display:grid;grid-template-columns:210px 1fr;gap:12px}
+.brand-list li{border-bottom:1px dashed #d9e0ea}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fc-track,.rf-track{display:flex;gap:12px;transition:transform .5s ease}
+.fc-card{width:170px;flex:none;text-align:center}
+.mp-hero{background:linear-gradient(118deg,#071e4d,#0b3f86 38%,#1269be 68%,#073c7e)}
+.globe .map-strip{animation:globeSpin 20s linear infinite}
+@keyframes globeSpin{from{transform:translateX(0)}to{transform:translateX(-400px)}}
+.globe-node{fill:#b6f6ff;animation:nodePulse 4s ease-in-out infinite}
+@keyframes nodePulse{0%,100%{opacity:.45;r:3}50%{opacity:1;r:5}}
+/* 不加入任何產品 orbit 卡片：Hero 只有地球儀轉動 */`,
+  note:'本演示頁可直接點上方標籤切換「首頁／關於我們／產品列表／聯絡我們／索取報價／產品詳情／操作步驟」，並用右上角語系切換查看雙語效果。若建站平台不支援自訂 CSS，請改用內建 Carousel／跑馬燈元件，開啟自動播放、循環、滑過暫停即可。線上 mingpinintl.com 尚未被改動；若要我直接替換，請告知目前用的建站平台或提供主機／後台存取方式。'
+ },
+ en:{
+  cmpHead:['Module','Current Mingpin site','Target'],
+  cmp:[['Navigation','Dark navy bar, English button','Home / About Us / Products / Contact Us / Request a Quote as five separate pages in a horizontal top bar; blue gradient only on product pages'],
+       ['Product filter','Pill buttons at top','210px brand sidebar with name + count'],
+       ['Product cards','Large cards with full specs','Compact catalogue cards: image + model + part number, 12+ per screen'],
+       ['Detail page','No unified spec template','Main image + thumbnails + spec table + description + related carousel'],
+       ['Home featured / Hero','Static blocks','Scrolling featured products + gradient-blue rotating globe only (no product images orbiting)'],
+       ['Hero brand card','“Brands we supply / Trusted names, one source” card','Removed; all other copy and descriptions unchanged'],
+       ['Contact page','No hero visual','Full-width handshake banner above the title; all contact copy unchanged'],
+       ['Condition wording','New / refurbished / open-box','New / refurbished / original (About Us registration info)']],
+  h2:'Seven core changes',mods:[
+    ['1. Brand sidebar','210px left column, blue “All Products” header, dashed separators, brand counts; click to filter.'],
+    ['2. Compact cards','Four-column grid with image, two-line model name and part number only; specs move to detail.'],
+    ['3. Related carousel','Below the description: sliding cards with image, name and blue “View more”; arrows for manual browsing.'],
+    ['4. Dynamic homepage','Gradient-blue Hero (deep navy to bright blue): a CSS/SVG globe rotates continuously with dot-matrix continents, glowing nodes and network lines — no product images orbit around it. The featured panel scrolls product cards automatically.'],
+    ['5. Remove hero brand card','Delete the “Brands we supply / Trusted names, one source” card on the right of the Hero. All other copy, descriptions, footer and trademark notice stay exactly as they are.'],
+    ['6. Handshake banner','Place the supplied handshake image as a full-width banner at the top of the Contact Us page; keep the address, email and quote text exactly as they are.'],
+    ['7. Condition wording','On the About Us registration card, change Condition from “New / refurbished / open-box” to “New / refurbished / original”. All other copy, descriptions, footer and trademark notice stay exactly as they are.']],
+  h3:'Implementation steps (on your current builder)',steps:[
+    'Back up the product, detail and homepage templates first.',
+    'Navigation: create five separate pages — Home / About Us / Products / Contact Us / Request a Quote — in a horizontal top bar. All pages except Products and product detail keep the original style and copy.',
+    'Homepage: delete the entire hero-card / brand card on the right of the Hero (including “Brands we supply”, “Trusted names, one source” and the brand list). Keep the Hero copy, About paragraphs, trademark notice, contact block and footer text untouched — the only exception is the Condition field, which changes to “New / refurbished / original”.',
+    'Change only the product page: two-column layout with a 210px brand sidebar; aggregate counts in the backend.',
+    'Simplify cards: keep image, two-line model and part number; move specs to the detail page.',
+    'Detail page: build a key-value spec table, then add a related-products carousel after the description (autoplay + loop + hover pause).',
+    'Homepage: insert a featured carousel between Hero and About; rebuild the Hero with a deep-to-bright blue gradient and a CSS/SVG globe (dot-matrix continents + meridians + glowing nodes scrolling horizontally) that rotates continuously — do not add any orbiting product images; keep text/buttons unchanged.',
+    'Bilingual: add a language switch (繁中／English); translate labels via a dictionary, leave model and part numbers as-is.',
+    'Contact page: insert the handshake image as a full-width banner above the heading; keep all contact details unchanged.',
+    'Mobile: collapse the sidebar into a dropdown and use two grid columns; test sliding and links.',
+    'Going live (own hosting / cPanel; domain and Hong Kong hosting kept separate): 1) back up public_html and the database; 2) modify or upload the five separate pages as described above; 3) set index.html as the homepage and name the others about / products / contact / quote; 4) confirm the domain A record points to the Hong Kong host, SSL is valid, and 301s are correct; 5) clear cache and test all five pages, both languages and every carousel on desktop and mobile.',
+    'Going live (WordPress / Wix / Shoplazza-style builders): 1) create the five separate pages and arrange the top navigation; 2) paste the key CSS below into custom HTML/CSS blocks, or use the built-in Carousel / Marquee widget with autoplay, loop and pause-on-hover; 3) apply the two-column product template and add the related-products carousel below the description; 4) upload the handshake image on Contact and update the Condition wording; 5) map the 繁中／English switch in your translation plugin, then publish.'],
+  h4:'Key CSS (copy-ready)',
+  code:`.sk-main{display:grid;grid-template-columns:210px 1fr;gap:12px}
+.brand-list li{border-bottom:1px dashed #d9e0ea}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fc-track,.rf-track{display:flex;gap:12px;transition:transform .5s ease}
+.fc-card{width:170px;flex:none;text-align:center}
+.mp-hero{background:linear-gradient(118deg,#071e4d,#0b3f86 38%,#1269be 68%,#073c7e)}
+.globe .map-strip{animation:globeSpin 20s linear infinite}
+@keyframes globeSpin{from{transform:translateX(0)}to{transform:translateX(-400px)}}
+.globe-node{fill:#b6f6ff;animation:nodePulse 4s ease-in-out infinite}
+@keyframes nodePulse{0%,100%{opacity:.45;r:3}50%{opacity:1;r:5}}
+/* 不加入任何產品 orbit 卡片：Hero 只有地球儀轉動 */`,
+  note:'Use the tabs above to preview Home / About / Products / Contact / Quote / Product detail / Steps, and the language button to switch between Traditional Chinese and English. If your builder has no custom CSS, use its built-in Carousel / Marquee widget with autoplay, loop and pause-on-hover. The live mingpinintl.com has NOT been changed yet — tell me your builder or provide hosting/back-office access if you want me to apply it directly.'
+ }
+};
+function renderGuide(){
+  const g=GUIDE[lang];
+  const gb=document.getElementById('guideBody');if(!gb)return;
+  gb.innerHTML=
+    `<h3>${lang==='zh'?'一、現狀與目標差異':'1. Current state vs target'}</h3>
+     <table class="cmp"><thead><tr>${g.cmpHead.map(h=>`<th>${h}</th>`).join('')}</tr></thead>
+     <tbody>${g.cmp.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>
+     <h3>${g.h2}</h3><div class="mod">${g.mods.map(m=>`<div class="box"><b>${m[0]}</b><span>${m[1]}</span></div>`).join('')}</div>
+     <h3>${g.h3}</h3><ol>${g.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+     <h3>${g.h4}</h3><pre>${g.code}</pre>
+     <div class="note">${g.note}</div>`;
+}
+
+/* ================= GitHub Pages / Cloudflare Pages router: path -> language / view ================= */
+function viewPath(v,l){
+  const map={home:'',about:'about.html',list:'products.html',contact:'contact.html',quote:'quote.html',detail:'product.html'};
+  const base=l==='zh'?'/tc/':'/';
+  let p=base+(map[v]||'');
+  if(v==='detail'&&typeof activeIdx==='number')p+='?p='+activeIdx;
+  return p;
+}
+function routeFromPath(){
+  const raw=location.pathname.replace(/\/+$/,'')||'';
+  lang=raw.startsWith('/tc')?'zh':'en';
+  let rest=raw.replace(/^\/tc/,'')||'';
+  rest=rest.replace(/\.html$/,'');
+  let v='home';
+  if(/^\/about$/.test(rest))v='about';
+  else if(/^\/products$/.test(rest))v='list';
+  else if(/^\/contact$/.test(rest))v='contact';
+  else if(/^\/quote$/.test(rest))v='quote';
+  else if(/^\/product$/.test(rest))v='detail';
+  const q=new URLSearchParams(location.search).get('p');
+  if(q!==null&&/^\d+$/.test(q))activeIdx=Math.max(0,Math.min(+q,products.length-1));
+  return v;
+}
+window.addEventListener('popstate',()=>{curView=routeFromPath();applyLang();show(curView,false)});
+stopFlows();
+curView=routeFromPath();
+applyLang();
+show(curView,false);
