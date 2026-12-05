@@ -245,3 +245,49 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 @keyframes globeSpinImg{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 .contact-banner{max-height:250px;object-fit:cover;object-position:center}
 @media(max-width:760px){.globe-stage{right:-160px;width:330px;height:330px;opacity:.7;transform:translateY(-50%) scale(.85)}}
+
+/* ===== 聯絡人卡片（Seeker 參考） ===== */
+.sk-contact-layout{display:grid;grid-template-columns:210px 1fr;gap:16px;margin-top:18px}
+.sk-contact-side{background:#0b3d91;border-radius:4px;overflow:hidden;align-self:start}
+.sk-side-title{background:#062c6b;color:#fff;font-size:13px;font-weight:700;padding:12px 14px}
+.sk-side-list{list-style:none;margin:0;padding:8px 0}
+.sk-side-list li{border-bottom:1px solid rgba(255,255,255,.12)}
+.sk-side-list a{display:block;padding:9px 14px;color:#fff;font-size:12px;text-decoration:none}
+.sk-side-list a:hover{background:#1a56ad}
+.sk-contact-main{min-width:0}
+.cp-card{background:#fff;border:1px solid #dbe4ef;border-radius:4px;padding:18px 20px}
+.cp-company b{display:block;font-size:14px;color:#152b47}
+.cp-company span{display:block;font-size:12px;color:#6d7c8f;margin-top:3px}
+.cp-person-head{font-size:14px;font-weight:700;color:#152b47;margin:16px 0 10px;padding:10px 12px;background:#eef4fb;border-left:3px solid #0b3d91}
+.cp-row{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:8px 12px;font-size:12px;border-bottom:1px dashed #e3e9f1}
+.cp-row b{color:#6d7c8f;font-weight:400}
+.cp-row span{color:#152b47;font-weight:600}
+.cp-icons{display:flex;align-items:center;gap:8px;margin-top:14px}
+.cp-ico{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700}
+.cp-ico.mail{background:#1a73c8}
+.cp-ico.wc{background:#22b14c}
+.cp-ico.wa{background:#25d366}
+.cp-icons-txt{font-size:12px;color:#6d7c8f;margin-left:4px}
+/* ===== 索取報價表單（Seeker 816） ===== */
+.qf-form{background:#fff;border:1px solid #dbe4ef;border-radius:4px;padding:20px 22px;margin-top:18px}
+.qf-row{display:grid;grid-template-columns:88px 1fr auto auto;gap:10px;align-items:center;margin-bottom:16px;font-size:12px}
+.qf-label{color:#152b47;font-weight:700;white-space:nowrap}
+.qf-star{color:#e33;margin-right:2px}
+.qf-row input[type=email],.qf-row input[type=text]{width:100%;max-width:430px;border:1px solid #b9c6d6;border-radius:3px;padding:8px 10px;font-size:12px;font-family:inherit}
+.qf-hint{color:#e33;font-size:11px}
+.qf-req{color:#e33;font-size:11px;white-space:nowrap}
+.qf-value{color:#152b47;font-size:12px}
+.qf-editor{grid-column:2 / -1}
+.qf-toolbar{display:flex;flex-wrap:wrap;gap:3px;border:1px solid #c9d4e2;border-bottom:none;background:#f2f5f9;padding:5px 8px}
+.qf-toolbar span,.qf-toolbar b,.qf-toolbar i,.qf-toolbar u,.qf-toolbar s{min-width:24px;height:22px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #d3dce7;background:#fff;color:#334;font-size:12px}
+.qf-editor textarea{width:100%;height:170px;border:1px solid #c9d4e2;padding:10px;font-size:12px;resize:vertical;font-family:inherit;line-height:1.7}
+.qf-limit{color:#8895a6;font-size:11px;margin-top:4px}
+.qf-options{border-top:1px solid #e3e9f1;padding-top:14px;margin-top:6px;font-size:12px}
+.qf-opt-title{font-size:13px;font-weight:700;color:#152b47;margin-bottom:8px}
+.qf-plus{color:#0b3d91;margin-right:5px}
+.qf-opt-line{color:#6d7c8f;margin-bottom:10px}
+.qf-check{display:block;margin:8px 0;color:#33475f}
+.qf-check input{margin-right:6px}
+.qf-send{display:block;margin:18px auto 0;background:#e07b18;color:#fff;border:none;border-radius:3px;padding:10px 38px;font-size:14px;font-weight:700;cursor:pointer}
+.qf-send:hover{background:#c96a0e}
+@media(max-width:760px){.sk-contact-layout{grid-template-columns:1fr}.qf-row{grid-template-columns:1fr;gap:6px}.qf-editor{grid-column:1}.cp-row{grid-template-columns:110px 1fr}}
