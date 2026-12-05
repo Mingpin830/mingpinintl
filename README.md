@@ -26,12 +26,12 @@ Mingpin830/mingpinintl/
 ## 网站现状
 
 - **五大版块**：首页 / 关于我们 / 产品 / 联系我们 / 索取报价，每个版块可独立浏览。
-- **索取报价**：Seeker 816 风格表单（From / To / Subject / Message、格式工具栏、附件、24 小时回复与订阅勾选）。点击产品卡的「索取報價」会自动把型号带入主题。提交后会打开邮件软件。
+- **索取报价**： 表单（From / To / Subject / Message、格式工具栏、附件、24 小时回复与订阅勾选）。点击产品卡的「索取報價」会自动把型号带入主题。提交后会打开邮件软件。
 - **收件邮箱**：`chenleiming830@gmail.com`
 - **电话 / WhatsApp / 微信**：`+86 133 1642 1111`
 - **回复时间**：24 小时内回复
 - **注册地址**：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室 / `ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT`
-- **联络我们页**握手图横幅正常展示（顶部完整显示），联系人卡片（Mr. Ray / Sales Manager / WhatsApp / WeChat / Email）左移到左间，下方放WhatsApp/ WeChat/Email的小小图标；右侧空出的区域放咨询表单：公司名、地址、查询邮件、WhatsApp、微信、咨询说明 + textarea + 字数统计（0/3000）+ 橙色「立即聯繫」按钮，
+- **联络我们页**![Uploading handshake.png…]()握手图横幅正常展示（顶部完整显示），联系人卡片（Mr. Ray / Sales Manager / WhatsApp / WeChat / Email）左移到左间，下方放WhatsApp/ WeChat/Email的小小图标；右侧空出的区域放咨询表单：公司名、地址、查询邮件、WhatsApp、微信、咨询说明 + textarea + 字数统计（0/3000）+ 橙色「立即聯繫」按钮，
 
 ## 两种语言
 
