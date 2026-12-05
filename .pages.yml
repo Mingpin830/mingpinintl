@@ -2,17 +2,13 @@ i18n:
   default: zh
   locales:
     - code: zh
-      label: 繁體中文
+      label: 中文
     - code: en
       label: English
 
-media:
-  input: images/products
-  output: /images/products
-
 content:
   - name: products
-    label: 產品管理
+    label: 產品列表
     type: file
     path: data/products.json
     list: true
@@ -22,7 +18,7 @@ content:
       fields: [id, name]
     fields:
       - name: id
-        label: 產品編號 SKU
+        label: 產品型號 SKU
         type: string
         required: true
       - name: category
@@ -32,7 +28,7 @@ content:
         label: 品牌
         type: string
       - name: brandEn
-        label: 品牌(英文)
+        label: 品牌 (英文)
         type: string
       - name: filterKey
         label: 篩選標籤
@@ -41,17 +37,17 @@ content:
         label: 型號
         type: string
       - name: condition
-        label: 機況
+        label: 狀態
         type: select
         options:
-          values: [全新, 翻新, 二手]
+          values: [翻新]
       - name: stock
         label: 庫存狀態
         type: select
         options:
-          values: [有現貨, 需尋源, 待確認]
+          values: [有現貨]
       - name: name
-        label: 產品名稱（雙語）
+        label: 網頁標題（英文）
         type: string
         localized: true
         required: true
@@ -61,11 +57,11 @@ content:
         list: true
         fields:
           - name: label
-            label: 項目（雙語）
+            label: 規格（英文）
             type: string
             localized: true
           - name: value
-            label: 數值（雙語）
+            label: 數值（英文）
             type: string
             localized: true
       - name: images
@@ -73,10 +69,10 @@ content:
         type: image
         list: true
       - name: priceOption
-        label: 價格方式
+        label: 價格選項
         type: select
         options:
-          values: [可面議, 具體價格]
+          values: [可拆封]
       - name: price
         label: 價格（USD）
         type: string
@@ -84,10 +80,9 @@ content:
         label: 排序
         type: number
       - name: featured
-        label: 推薦
+        label: 精選
         type: boolean
 
 settings:
   content:
     merge: true
-
