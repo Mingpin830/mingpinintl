@@ -1,27 +1,59 @@
 [
   {
     "name": {
-      "zh": "RRU3255 射頻單元"
+      "zh": "RRU5904"
     },
     "specs": [
       {
         "label": {
-          "zh": "02310KNX"
+          "zh": "產品名稱"
         },
         "value": {
-          "zh": ""
+          "zh": "華為 RRU5904 射頻拉遠單元"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號"
+        },
+        "value": {
+          "zh": "02311UWH"
+        }
+      },
+      {
+        "label": {
+          "zh": "頻率"
+        },
+        "value": {
+          "zh": "1800MHz（多模 GSM / LTE FDD）"
+        }
+      },
+      {
+        "label": {
+          "zh": "類型"
+        },
+        "value": {
+          "zh": "4T4R（4×60W）"
+        }
+      },
+      {
+        "label": {
+          "zh": "重量"
+        },
+        "value": {
+          "zh": "約18kg"
         }
       }
     ],
     "images": [],
     "featured": false,
-    "id": "MP-TX-1001",
+    "id": "MP-TX-1002",
     "brand": "華為",
     "brandEn": "Huawei",
-    "model": "RRU3255 Remote Radio Unit",
+    "model": "RRU5904 Remote Radio Unit",
     "condition": "翻新",
     "stock": "有現貨",
     "priceOption": "可面議",
-    "category": "電信網路"
+    "category": "電信設備"
   }
 ]
