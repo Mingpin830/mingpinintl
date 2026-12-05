@@ -68,14 +68,14 @@ content:
         label: 產品圖片
         type: image
         list: true
-      - name: priceOption
+      - name: price
         label: 價格選項
         type: select
         options:
-          values: [可拆封]
-      - name: price
+          values: [可面議]
+      - name: sortOrder
         label: 價格（USD）
-        type: string
+        type: select
       - name: sortOrder
         label: 排序
         type: number
