@@ -63,7 +63,7 @@ content:
         list: true
         fields:
           - name: label
-            label: 規格（英文）
+            label: 类型（英文）
             type: string
             localized: true
           - name: value
