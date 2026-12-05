@@ -13,19 +13,64 @@
       "en": "Huawei RRU5904 Remote Radio Unit"
     },
     "specs": [
-      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 RRU5904 射頻拉遠單元", "en": "Huawei RRU5904 Remote Radio Unit" } },
-      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "02311UWH", "en": "02311UWH" } },
-      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "1800MHz（多模 GSM / LTE FDD）", "en": "1800MHz (Multi-Mode GSM / LTE FDD)" } },
-      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "4T4R（4×60W）", "en": "4T4R (4×60W)" } },
-      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約18kg", "en": "Approx. 18kg" } }
+      {
+        "label": {
+          "zh": "產品名稱",
+          "en": "Product Name"
+        },
+        "value": {
+          "zh": "華為 RRU5904 射頻拉遠單元",
+          "en": "Huawei RRU5904 Remote Radio Unit"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號",
+          "en": "Part Number"
+        },
+        "value": {
+          "zh": "02311UWH",
+          "en": "02311UWH"
+        }
+      },
+      {
+        "label": {
+          "zh": "頻率",
+          "en": "Frequency"
+        },
+        "value": {
+          "zh": "1800MHz（多模 GSM / LTE FDD）",
+          "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
+        }
+      },
+      {
+        "label": {
+          "zh": "類型",
+          "en": "Type"
+        },
+        "value": {
+          "zh": "4T4R（4×60W）",
+          "en": "4T4R (4×60W)"
+        }
+      },
+      {
+        "label": {
+          "zh": "重量",
+          "en": "Weight"
+        },
+        "value": {
+          "zh": "約18kg",
+          "en": "Approx. 18kg"
+        }
+      }
     ],
     "images": [
-      "images/RRU5904_02311UWH_front_refurbished_clean.png",
-      "images/RRU5904_02311UWH_side_refurbished_clean.png"
+      "/images/rru5904-02311uwh-side-refurbished-clean.png",
+      "/images/rru5904-02311uwh-front-refurbished-clean.png"
     ],
     "priceOption": "可面議",
     "price": "可面議",
-    "sortOrder": 2,
-    "featured": false
+    "featured": false,
+    "sortOrder": 1
   }
 ]
