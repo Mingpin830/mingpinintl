@@ -1,3 +1,9 @@
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+
 i18n:
   default: zh
   locales:
@@ -28,7 +34,7 @@ content:
         label: 品牌
         type: string
       - name: brandEn
-        label: 品牌 (英文)
+        label: 品牌（英文）
         type: string
       - name: filterKey
         label: 篩選標籤
@@ -68,14 +74,16 @@ content:
         label: 產品圖片
         type: image
         list: true
-      - name: price
+      - name: priceOption
         label: 價格選項
         type: select
         options:
           values: [可面議]
-      - name: sortOrder
+      - name: price
         label: 價格（USD）
         type: select
+        options:
+          values: [可面議]
       - name: sortOrder
         label: 排序
         type: number
