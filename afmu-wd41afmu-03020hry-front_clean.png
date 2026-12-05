@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mingpin International Trade Co., Limited | Telecom &amp; IT Equipment Supplier</title>
+  <meta name="description" content="Independent supplier of telecom and IT equipment: ZTE, Huawei, Ericsson, Nokia, Cisco, Dell, H3C, Lenovo and memory from SK hynix, Samsung and Micron. Request a quote.">
+  <link rel="canonical" href="https://mingpinintl.com/">
+  <link rel="alternate" hreflang="en" href="https://mingpinintl.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://mingpinintl.com/tc/">
+  <link rel="alternate" hreflang="x-default" href="https://mingpinintl.com/">
+  <link rel="icon" href="/mingpin_logo_en.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Mingpin International Trade Co., Limited",
+    "url": "https://mingpinintl.com/",
+    "email": "chenleiming830@gmail.com",
+    "telephone": "+8613316421111"
+  }
+  </script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Mingpin home">
+        <img class="logo-img" src="/mingpin_logo_en.png" alt="Mingpin International">
+        <span class="logo-text">Mingpin Intl<small>Trade Co., Limited</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#top">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#quote">Request a Quote</a>
+        <a class="nav-lang" href="/tc/">繁體中文</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('mainNav').classList.toggle('open')">&#9776;</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent equipment supplier &middot; Hong Kong</p>
+        <h1>Telecom &amp; IT equipment,<br>sourced with confidence.</h1>
+        <p class="lede">We supply new, refurbished and open-box network equipment, servers, storage, switches and memory modules for operators, integrators and resellers worldwide.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quote">Request a quote</a>
+          <a class="btn btn-ghost" href="#products">Browse products</a>
+        </div>
+        <p class="trust">Response within 24 hours &middot; WhatsApp supported &middot; Worldwide shipping</p>
+      </div>
+      <div class="hero-side">
+        <div class="hero-card">
+          <span class="card-kicker">Brands we supply</span>
+          <strong>Trusted names, one source</strong>
+          <p>ZTE &middot; Huawei &middot; Ericsson &middot; Nokia</p>
+          <p>Cisco &middot; Dell &middot; H3C &middot; Lenovo</p>
+          <p>SK hynix &middot; Samsung &middot; Micron</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>About Us</h2>
+        <p class="section-sub">Mingpin International Trade Co., Limited is a Hong Kong-registered telecom equipment supplier with deep expertise in sourcing and supporting legacy and installed-base hardware. With warehouses in mainland China and Hong Kong, we supply new and refurbished telecom and IT equipment to carriers, system integrators and resellers &mdash; matching buyers to the exact models, conditions and lead times they need.</p>
+        <p>Working hand in hand with operators and end users, we acquire, redeploy, resell and recycle telecom assets to extend the life of existing networks. This circular approach maximises returns, lowers operating costs and helps organisations honour their environmental commitments.</p>
+        <p>Our customers span the globe &mdash; from multinational enterprises and fixed and mobile operators to leading equipment manufacturers and channel partners worldwide. All brand names and trademarks shown on this site remain the property of their respective owners and are used only to identify and describe the products we supply. We are an independent supplier and are not affiliated with, endorsed or sponsored by, or authorised by those owners. See our <a href="/trademark.html">Trademark Notice</a> for details.</p>
+        <a class="btn btn-primary" href="#quote">Ask us for a quote</a>
+      </div>
+      <div class="fact-box">
+        <div><span>Legal entity</span><strong>Mingpin International Trade Co., Limited</strong></div>
+        <div><span>Business</span><strong>Telecom &amp; IT equipment trading</strong></div>
+        <div><span>Condition</span><strong>New / refurbished / open-box</strong></div>
+        <div><span>Response</span><strong>Within 24 hours</strong></div>
+        <div><span>Payment</span><strong>To be confirmed</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="section section-light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Products</h2>
+          <p class="section-sub">Filter by brand and send us the part number for a live quote. Stock changes daily &mdash; if you cannot see your model, just ask.</p>
+        </div>
+        <a class="btn btn-ghost" href="#quote" style="color:var(--blue);border-color:var(--blue)">Request a quote &rarr;</a>
+      </div>
+      <div class="filter-bar" aria-label="Filter products by brand">
+        <button class="filter-btn active" data-filter="all">All brands</button>
+        <button class="filter-btn" data-filter="ZTE">ZTE</button>
+        <button class="filter-btn" data-filter="Huawei">Huawei</button>
+        <button class="filter-btn" data-filter="Ericsson">Ericsson</button>
+        <button class="filter-btn" data-filter="Nokia">Nokia</button>
+        <button class="filter-btn" data-filter="Cisco">Cisco</button>
+        <button class="filter-btn" data-filter="Dell">Dell</button>
+        <button class="filter-btn" data-filter="H3C">H3C</button>
+        <button class="filter-btn" data-filter="Memory">Memory</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-brand="ZTE">
+          <div class="product-thumb"><span>ZTE</span></div>
+          <div class="product-body">
+            <h3>BBU8200 Baseband Unit</h3>
+            <p class="product-meta">Part no. ZTE-BBU8200-A</p>
+            <span class="badge refurb">Refurbished</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="ZTE BBU8200 (ZTE-BBU8200-A)">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Huawei">
+          <div class="product-thumb"><span>HUAWEI</span></div>
+          <div class="product-body">
+            <h3>RRU3255 Radio Unit</h3>
+            <p class="product-meta">Part no. HW-RRU3255-C</p>
+            <span class="badge">Good used</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Huawei RRU3255 (HW-RRU3255-C)">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Ericsson">
+          <div class="product-thumb"><span>ERICSSON</span></div>
+          <div class="product-body">
+            <h3>Radio 2217 B3</h3>
+            <p class="product-meta">Part no. ERI-RRU2217-B</p>
+            <span class="badge refurb">Refurbished</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Ericsson Radio 2217 B3 (ERI-RRU2217-B)">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Nokia">
+          <div class="product-thumb"><span>NOKIA</span></div>
+          <div class="product-body">
+            <h3>AirScale Radio</h3>
+            <p class="product-meta">Part no. NOK-ASIA-F</p>
+            <span class="badge new">New</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Nokia AirScale Radio (NOK-ASIA-F)">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Cisco">
+          <div class="product-thumb"><span>CISCO</span></div>
+          <div class="product-body">
+            <h3>Catalyst 9300-24T-E</h3>
+            <p class="product-meta">Part no. C9300-24T-E</p>
+            <span class="badge refurb">Refurbished</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Cisco Catalyst 9300-24T-E">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Dell">
+          <div class="product-thumb"><span>DELL</span></div>
+          <div class="product-body">
+            <h3>PowerEdge R740 Server</h3>
+            <p class="product-meta">Part no. PE-R740-2</p>
+            <span class="badge">Good used</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Dell PowerEdge R740 (PE-R740-2)">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="H3C">
+          <div class="product-thumb"><span>H3C</span></div>
+          <div class="product-body">
+            <h3>S6520-30C Switch</h3>
+            <p class="product-meta">Part no. S6520-30C-EI</p>
+            <span class="badge new">New</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="H3C S6520-30C-EI">Get a quote</a>
+        </article>
+        <article class="product-card" data-brand="Memory">
+          <div class="product-thumb"><span>MEMORY</span></div>
+          <div class="product-body">
+            <h3>Samsung DDR4 RDIMM 32GB</h3>
+            <p class="product-meta">Part no. M393A4K40</p>
+            <span class="badge new">New</span>
+          </div>
+          <a class="btn btn-primary" href="#quote" data-model="Samsung DDR4 RDIMM 32GB (M393A4K40)">Get a quote</a>
+        </article>
+      </div>
+      <p class="product-empty" style="display:none">No matching products. Send us your part number and we will source it for you.</p>
+      <p class="note">Brand names are used descriptively only. We are an independent supplier and are not affiliated with or authorised by the trademark owners.</p>
+    </div>
+  </section>
+
+<section id="contact" class="section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p class="section-sub">Talk to our sales manager directly. We reply within 24 hours.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Mingpin International Trade Co., Limited</h3>
+          <dl>
+            <dt>Registered address</dt><dd>ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT</dd>
+            <dt>Business hours</dt><dd>Monday - Friday, 09:00 - 18:00 (GMT+8)</dd>
+            <dt>Response time</dt><dd>Within 24 hours</dd>
+          </dl>
+          <div class="contact-person">
+            <h4>Contact Person</h4>
+            <dl class="person-list">
+              <dt>Contact Person</dt><dd><strong>Mr. Ray</strong></dd>
+              <dt>Job Title</dt><dd>Sales Manager</dd>
+              <dt>WhatsApp</dt><dd><a href="https://wa.me/8613316421111" target="_blank" rel="noopener">+86 133 1642 1111</a></dd>
+              <dt>WeChat</dt><dd>clm0755clm</dd>
+              <dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection#07646f62696b626e6a6e69603f343747606a666e6b2964686a"><span class="__cf_email__" data-cfemail="f99a919c97959c909490979ec1cac9b99e94989095d79a9694">[email&#160;protected]</span></a></dd>
+            </dl>
+            <div class="contact-icons">
+              <a href="/cdn-cgi/l/email-protection#75161d101b19101c181c1b124d4645351218141c195b161a18" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+              <button type="button" class="copy-wechat" data-wechat="clm0755clm" data-copied="Copied!" title="Click to copy WeChat ID" aria-label="WeChat"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55L2.5 19l3.85-1.91c.77.23 1.58.35 2.44.35h.6c-.05-.34-.08-.69-.08-1.04 0-3.87 3.41-7.01 7.62-7.01h.43C15.87 5.02 12.85 2.188 8.691 2.188zM6.07 7.31a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2zm5.24 0a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2z"/><path d="M24 13.84c0-3.13-3.05-5.67-6.81-5.67s-6.81 2.54-6.81 5.67 3.05 5.67 6.81 5.67c.77 0 1.52-.1 2.22-.29l3.27 1.63-.91-2.7c1.39-1.04 2.23-2.57 2.23-4.31zm-9.1-1.7a.95.95 0 1 1 0-1.9.95.95 0 0 1 0 1.9zm4.58 0a.95.95 0 1 1 0-1.9.95.95 0 0 1 0 1.9z"/></svg></button>
+              <a href="https://wa.me/8613316421111" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+              <span class="wechat-tip" aria-live="polite"></span>
+            </div>
+          </div>
+          <a class="btn btn-primary" href="#quote" style="margin-top:20px">Request a quote</a>
+        </div>
+        <form class="form-card" data-form="contact" data-sent-text="Your email client will open. Please press send.">
+          <h3>Send us a message</h3>
+          <div class="form-grid">
+            <div class="full"><label for="cName">Your name *</label><input id="cName" name="Name" type="text" required></div>
+            <div><label for="cEmail">Email *</label><input id="cEmail" name="Email" type="email" required></div>
+            <div><label for="cCompany">Company</label><input id="cCompany" name="Company" type="text"></div>
+            <div class="full"><label for="cSubject">Subject</label><input id="cSubject" name="subject" type="text" value="Website enquiry"></div>
+            <div class="full"><label for="cMessage">Message *</label><textarea id="cMessage" name="Message" required></textarea></div>
+          </div>
+          <p class="form-status"></p>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="section section-light">
+    <div class="container">
+      <h2>Request a Quote</h2>
+      <p class="section-sub">The more detail you give us, the faster we can confirm stock and price.</p>
+      <div class="quote-grid">
+        <aside class="quote-side">
+          <h3>What happens next?</h3>
+          <ul>
+            <li>Send us the model or part number, quantity and preferred condition.</li>
+            <li>We check live stock and send a quotation within 24 hours.</li>
+            <li>We confirm payment terms, lead time and shipping before you order.</li>
+          </ul>
+          <p class="side-cta">Prefer email? Write to <a href="/cdn-cgi/l/email-protection#214249444f4d44484c484f4619121161464c40484d0f424e4c" style="color:#fff;text-decoration:underline"><span class="__cf_email__" data-cfemail="53303b363d3f363a3e3a3d346b606313343e323a3f7d303c3e">[email&#160;protected]</span></a>.</p>
+        </aside>
+        <form class="seeker-form" data-form="quote" data-sent-text="Your email client will open with the quote details. Please press send.">
+          <input type="hidden" id="quoteModel" name="Model" value="">
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qFrom">From:</label>
+            <input class="seeker-input short" id="qFrom" name="Email" type="email" placeholder="Please enter your email ID." required>
+            <span class="seeker-hint">Please enter your email ID.</span>
+            <span class="seeker-required">* Required</span>
+          </div>
+          <div class="seeker-row">
+            <span class="seeker-label">To:</span>
+            <span class="seeker-to"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="89eae1ece7e5ece0e4e0e7eeb1bab9c9eee4e8e0e5a7eae6e4">[email&#160;protected]</a> &nbsp;Mr. &nbsp;(MINGPIN INTERNATIONAL TRADE CO., LIMITED)</span>
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="qSubject">Subject:</label>
+            <input class="seeker-input wide" id="qSubject" name="subject" type="text" value="Please send me your price list">
+          </div>
+          <div class="seeker-row">
+            <label class="seeker-label required" for="quoteMessage">Message:</label>
+            <div class="seeker-editor">
+              <div class="editor-toolbar"><span>B</span><span><i>I</i></span><span><u>U</u></span><span><s>S</s></span><span>X&#8322;</span><span>X&#8314;</span><span>&#9776;</span><span>&#9636;</span><span>&#9779;</span><span>&#9778;</span><span>&#9780;</span><span>&#8857;</span><span>&#8635;</span><span>&#8634;</span></div>
+              <textarea id="quoteMessage" name="Message" placeholder="For best results, we suggest including:&#10;- A short introduction&#10;- Required specifications&#10;- Target price / minimum order quantity"></textarea>
+            </div>
+          </div>
+          <p class="seeker-note">Your message must be between 20–3000 characters.</p>
+          <div class="seeker-checks">
+            <label><input type="checkbox" name="Contact details"> Contact details &amp; optional information</label>
+            <p class="seeker-filehint">&#128196; Each file must be 10 MB or less.</p>
+            <input class="seeker-file" type="file" name="Attachment" multiple>
+            <label><input type="checkbox" name="24h reply" checked> Please reply to me within 24 hours.</label>
+            <label><input type="checkbox" name="Subscribe"> Please send me the latest products and supplier information twice a week.</label>
+          </div>
+          <p class="form-status"></p>
+          <div class="seeker-submit"><button class="btn btn-primary" type="submit">&#9993; Send</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-company">Mingpin International Trade Co., Limited</p>
+      <p>Registered address: ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT</p>
+      <p>Email: <a href="/cdn-cgi/l/email-protection#187b707d76747d717571767f202b28587f75797174367b7775"><span class="__cf_email__" data-cfemail="96f5fef3f8faf3fffbfff8f1aea5a6d6f1fbf7fffab8f5f9fb">[email&#160;protected]</span></a> &middot; Tel / WhatsApp / WeChat: +86 133 1642 1111</p>
+      <p class="footer-links">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/trademark.html">Trademark Notice</a>
+        <a href="/tc/">繁體中文</a>
+      </p>
+      <p class="copyright">© <span id="year">2026</span> Mingpin International Trade Co., Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/8613316421111" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/main.js"></script>
+</body>
+</html>
