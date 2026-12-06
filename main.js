@@ -1,4 +1,40 @@
 
+
+
+/* ---------- 聯絡頁諮詢表單 ---------- */
+function sendInquiry(){
+  const t=document.getElementById('inqText');
+  if(!t)return false;
+  const msg=t.value.trim();
+  if(msg.length<5){alert(T('inqPh'));t.focus();return false}
+  window.location.href='mailto:chenleiming830@gmail.com?subject='+encodeURIComponent(T('contactTitle')+' - Mingpin')+'&body='+encodeURIComponent(msg);
+  alert(T('inqDone'));
+  return false;
+}
+document.addEventListener('input',e=>{
+  if(e.target&&e.target.id==='inqText'){
+    const c=document.getElementById('inqCount');
+    if(c)c.textContent=Math.min(e.target.value.length,3000);
+  }
+});
+
+/* ---------- 報價表單發送到官網郵箱 ---------- */
+function sendQuote(e){
+  e.preventDefault();
+  const em=document.getElementById('qfEmail');
+  if(!em||!em.value.trim()){alert(T('qfFromHint'));if(em)em.focus();return false}
+  const subj=document.getElementById('qfSubject').value.trim()||'Please send me your price list';
+  let msg=document.getElementById('qfMessage').value.trim();
+  const hint=T('qfMsgPh');
+  if(msg===hint||msg==='')msg='';
+  msg+='\n\n---\nFrom: '+em.value.trim();
+  if(document.getElementById('qfReply')&&document.getElementById('qfReply').checked)msg+='\nPlease reply within 24 hours.';
+  if(document.getElementById('qfWeekly')&&document.getElementById('qfWeekly').checked)msg+='\nPlease send product updates twice a week.';
+  window.location.href='mailto:chenleiming830@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(msg);
+  alert(T('qfDone'));
+  return false;
+}
+
 /* ================= 雙語字典 ================= */
 const I18N={
  zh:{
@@ -18,6 +54,40 @@ const I18N={
   detailDesc:'詳細描述',relatedTable:'相關產品',relatedFlow:'相關產品 · 流動瀏覽',
   colName:'產品名稱',colModel:'型號',colPn:'料號',partNoPrefix:'料號',
   spec_productName:'產品名稱',spec_partNo:'零件號',spec_frequency:'頻率',spec_model:'機型',spec_weight:'重量',spec_condition:'狀態',
+  cpPersonHead:'Contact Person · 聯絡人',
+  cpIconsTxt:'郵箱 / 微信 / WhatsApp',
+  sideProductsTitle:'產品分類',
+  sideAll:'所有產品',
+  sideHW:'華為 HW',
+  sideNokia:'諾基亞 Nokia',
+  sideZTE:'中興 ZTE',
+  sideALU:'阿爾卡特朗訊',
+  sideMarconi:'馬可尼 Marconi',
+  qfFrom:'來自：',
+  qfFromPh:'請輸入您的電子郵ID',
+  qfFromHint:'請輸入您的電子郵ID。',
+  qfRequired:'必填',
+  qfTo:'收件人：',
+  qfMr:'先生',
+  qfSubjectLabel:'主題：',
+  qfMsgLabel:'信息：',
+  qfMsgPh:'為了獲得最佳效果，我們建議包含以下細節：\n-自我介紹\n-所需規格\n-諮詢價格/最小訂購量',
+  qfMsgLimit:'您的消息必須在20-3000字符之間！',
+  qfContactOpt:'聯繫方式及可選詳情',
+  qfFileLimit:'每個文件大小最多為10M。',
+  qfReply24:'請在24小時內回覆我。',
+  qfWeekly:'請每週給我兩次發送最新產品和供應商信息的郵件。',
+  qfSend:'發送',
+  qfDone:'郵件客戶端已開啟，請檢查寄件內容後發送。',
+  inqAddrLabel:'地址：',
+  inqEmailLabel:'查詢郵件：',
+  inqWhatsLabel:'WhatsApp：',
+  inqWechatLabel:'微信：',
+  inqContactLabel:'聯繫我們：',
+  inqContactVal:'請直接向我們發送您的諮詢',
+  inqPh:'請將您的諮詢發送至鳴品國際貿易有限公司。',
+  inqSend:'立即聯繫',
+  inqDone:'郵件客戶端已開啟，請檢查寄件內容後發送。',
   specHead:'產品規格',descTpl:(n,pn,model,freq)=>`${n}。料號 ${pn}，適用於 ${model}，頻率範圍 ${freq}。庫存每日變動，如未見所需型號，歡迎直接查詢；所有產品均有翻新質保，出貨前逐台測試。`
  },
  en:{
@@ -25,7 +95,7 @@ const I18N={
   salesSupport:'Sales & Support:',searchPh:'Search products...',brandZh:'Mingpin Intl',allProducts:'All Products',
   totalPrefix:'',totalSuffix:'products · browse by brand',gridView:'Grid',listView:'List',
   heroH1a:'Telecom & IT equipment,',heroH1b:'sourced with confidence.',heroBrowse:'Browse Products',
-  heroLead:'We supply new, refurbished and open-box network equipment, servers, storage, switches and memory modules for operators, integrators and resellers worldwide.',
+  heroLead:'We supply new, refurbished and original network equipment, servers, storage, switches and memory modules for operators, integrators and resellers worldwide.',
   heroTag1:'Independent equipment supplier · Hong Kong',heroTag2:'Independent equipment supplier · Hong Kong',heroTag3:'Independent equipment supplier · Hong Kong',heroTag4:'Independent equipment supplier · Hong Kong',
   trusted:'Brands we supply',oneWindow:'Trusted names, one source',brandListText:'ZTE · Huawei · Ericsson · Nokia\nCisco · Dell · H3C · Lenovo\nSK hynix · Samsung · Micron',featured:'Featured',viewMoreLink:'View more>>',
   viewMore:'View more',flowTip:'Products scroll automatically; hover to pause. Use arrows to browse, click a card for details.',
@@ -37,6 +107,40 @@ const I18N={
   detailDesc:'Detailed Description',relatedTable:'Related Products',relatedFlow:'Related Products · Slide View',
   colName:'Product',colModel:'Model',colPn:'Part No.',partNoPrefix:'P/N',
   spec_productName:'Product Name',spec_partNo:'Part No.',spec_frequency:'Frequency',spec_model:'Type',spec_weight:'Weight',spec_condition:'Condition',
+  cpPersonHead:'Contact Person',
+  cpIconsTxt:'Email / WeChat / WhatsApp',
+  sideProductsTitle:'Product Categories',
+  sideAll:'All Products',
+  sideHW:'Huawei HW',
+  sideNokia:'Nokia',
+  sideZTE:'ZTE',
+  sideALU:'Alcatel-Lucent',
+  sideMarconi:'Marconi',
+  qfFrom:'From:',
+  qfFromPh:'Please enter your email ID',
+  qfFromHint:'Please enter your email ID.',
+  qfRequired:'Required',
+  qfTo:'To:',
+  qfMr:'Mr.',
+  qfSubjectLabel:'Subject:',
+  qfMsgLabel:'Message:',
+  qfMsgPh:'For best results, please include:\n- Self introduction\n- Required specifications\n- Target price / minimum order quantity',
+  qfMsgLimit:'Your message must be between 20 and 3000 characters.',
+  qfContactOpt:'Contact & optional details',
+  qfFileLimit:'Maximum 10MB per file.',
+  qfReply24:'Please reply to me within 24 hours.',
+  qfWeekly:'Please email me latest products and supplier information twice a week.',
+  qfSend:'Send',
+  qfDone:'Your mail client has opened. Please review and send the message.',
+  inqAddrLabel:'Address:',
+  inqEmailLabel:'Email:',
+  inqWhatsLabel:'WhatsApp:',
+  inqWechatLabel:'WeChat:',
+  inqContactLabel:'Contact us:',
+  inqContactVal:'Please send your enquiry directly to us.',
+  inqPh:'Please send your enquiry to Mingpin International Trade Co., Limited.',
+  inqSend:'Contact now',
+  inqDone:'Your mail client has opened. Please review and send the message.',
   specHead:'Specifications',descTpl:(n,pn,model,freq)=>`${n}. Part number ${pn}, type: ${model}, frequency: ${freq}. Stock changes daily – contact us if your model is not listed. All products are refurbished with warranty and tested before shipment.`
  }
 };
@@ -213,7 +317,7 @@ const GUIDE={
        ['詳情頁','無統一參數模板','主圖 + 縮圖 + 參數表 + 描述 + 相關產品流動'],
        ['首頁精選／Hero','靜態區塊','精選產品流動 + 漸變藍地球儀自轉（僅地球儀轉動，不帶產品旋轉）'],
        ['聯絡我們頁','無主視覺','頁面上方加入握手橫幅圖，原有聯絡文字與區塊不變'],
-       ['狀態用語','全新 / 翻新 / 開箱級','全新 / 翻新 / 原厂（「關於我們」註冊資訊）']],
+       ['狀態用語','全新 / 翻新 / 原厂','全新 / 翻新 / 原厂（「關於我們」註冊資訊）']],
   h2:'七個核心改動',mods:[
     ['① 品牌分類側欄','左欄 210px、深藍標題「所有產品」、虛線分隔、品牌數量；點擊即過濾。'],
     ['② 緊湊產品卡片','四欄網格，卡片只留圖片、兩行型號與料號；規格移到詳情頁。'],
@@ -221,7 +325,7 @@ const GUIDE={
     ['④ 首頁動態區','Hero 改為漸變藍主調（深藍→亮藍）：地球儀持續自轉（點陣大陸 + 發光節點 + 網路連線），不带產品轉動；「精選」淡藍面板內產品卡自動流動。'],
     ['⑤ 移除首頁供應品牌','刪除 Hero 右側「供應品牌／知名品牌，單一窗口」卡片；其餘文案、描述、頁尾與商標聲明維持原樣。'],
     ['⑥ 聯絡頁握手橫幅','把最後一張握手圖片放在「聯絡我們」頁面上方，作為滿寬橫幅；原有公司地址、郵件、報價說明完全不變。'],
-    ['⑦ 狀態用語更新','「關於我們」註冊資訊的狀態由「全新 / 翻新 / 開箱級」改為「全新 / 翻新 / 原厂」；英文為 New / refurbished / original。其餘文案、描述、頁尾與商標聲明一律不變。']],
+    ['⑦ 狀態用語更新','「關於我們」註冊資訊的狀態由「全新 / 翻新 / 原厂」改為「全新 / 翻新 / 原厂」；英文為 New / refurbished / original。其餘文案、描述、頁尾與商標聲明一律不變。']],
   h3:'實際操作步驟（在現有建站平台）',steps:[
     '先備份：導出產品頁、詳情頁與首頁模板。',
     '導覽列：建立首頁／關於我們／產品／聯絡我們／索取報價五個獨立頁面，頂部橫向排列；除產品頁與詳情頁外，其餘頁面沿用原樣式與原文案。',
@@ -258,7 +362,7 @@ const GUIDE={
        ['Home featured / Hero','Static blocks','Scrolling featured products + gradient-blue rotating globe only (no product images orbiting)'],
        ['Hero brand card','“Brands we supply / Trusted names, one source” card','Removed; all other copy and descriptions unchanged'],
        ['Contact page','No hero visual','Full-width handshake banner above the title; all contact copy unchanged'],
-       ['Condition wording','New / refurbished / open-box','New / refurbished / original (About Us registration info)']],
+       ['Condition wording','New / refurbished / original','New / refurbished / original (About Us registration info)']],
   h2:'Seven core changes',mods:[
     ['1. Brand sidebar','210px left column, blue “All Products” header, dashed separators, brand counts; click to filter.'],
     ['2. Compact cards','Four-column grid with image, two-line model name and part number only; specs move to detail.'],
@@ -266,7 +370,7 @@ const GUIDE={
     ['4. Dynamic homepage','Gradient-blue Hero (deep navy to bright blue): a CSS/SVG globe rotates continuously with dot-matrix continents, glowing nodes and network lines — no product images orbit around it. The featured panel scrolls product cards automatically.'],
     ['5. Remove hero brand card','Delete the “Brands we supply / Trusted names, one source” card on the right of the Hero. All other copy, descriptions, footer and trademark notice stay exactly as they are.'],
     ['6. Handshake banner','Place the supplied handshake image as a full-width banner at the top of the Contact Us page; keep the address, email and quote text exactly as they are.'],
-    ['7. Condition wording','On the About Us registration card, change Condition from “New / refurbished / open-box” to “New / refurbished / original”. All other copy, descriptions, footer and trademark notice stay exactly as they are.']],
+    ['7. Condition wording','On the About Us registration card, change Condition from “New / refurbished / original” to “New / refurbished / original”. All other copy, descriptions, footer and trademark notice stay exactly as they are.']],
   h3:'Implementation steps (on your current builder)',steps:[
     'Back up the product, detail and homepage templates first.',
     'Navigation: create five separate pages — Home / About Us / Products / Contact Us / Request a Quote — in a horizontal top bar. All pages except Products and product detail keep the original style and copy.',

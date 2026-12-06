@@ -1,78 +1,55 @@
-# 鳴品國際貿易有限公司 · 靜態官網（2026-12-06 更新版）
+# 鳴品國際貿易有限公司 · 静态官网
 
-純靜態官網源文件，部署在 Cloudflare Pages（`mingpinintl.com`），連接 GitHub 倉庫 `Mingpin830/mingpinintl`。無需服務器、無需香港 IP、無需備案；提交到 `main` 分支後自動發布。
+纯静态官网源文件，已部署到 Cloudflare Pages（`mingpinintl.com`），连接 GitHub 仓库 `Mingpin830/mingpinintl`。无需服务器、无需香港 IP、无需备案；提交到 `main` 分支后会自动重新发布。
 
-本文件夾 `12.666` 是**可直接上傳的完整替換包**——把裡面全部內容覆蓋到倉庫根目錄即可。
-
----
-
----
-
-## 二、文件結構（與倉庫一一對應）
+## 当前文件结构
 
 ```
 Mingpin830/mingpinintl/
-├── index.html         英文首頁
-├── about.html         英文關於我們
-├── products.html      英文產品列表
-├── product.html       英文產品詳情
-├── contact.html       英文聯絡我們（Seeker 816 模式）
-├── quote.html         英文索取報價（獨立表單頁）
-├── privacy.html       英文私隱政策
-├── trademark.html     英文商標聲明
-├── style.css          全站樣式（含 Seeker 816 表單/聯絡頁樣式）
-├── main.js            交互腳本（篩選、輪播、雙語、留言/報價發郵件）
-├── _redirects         Cloudflare 跳轉規則
-├── .pages.yml         Pages 配置
-├── mingpin_logo_en.png / mingpin_logo_zh.png   圓形 Logo（必須在根目錄）
-├── images/            圖片目錄（6 張）
-│   ├── globe.png      首頁地球儀
-│   ├── handshake.png  聯絡頁握手橫幅
-│   └── *-clean.png    產品圖
-├── data/products.json 產品數據
-└── tc/                繁體中文版（8 個 HTML，與根目錄同名對應）
-    └── index/about/products/product/contact/quote/privacy/trademark.html
+├── index.html            英文首页（/ 和 /en/ 都指向此文件）
+├── style.css             全站样式
+├── main.js               交互脚本（产品筛选、型号带入报价、邮件提交、年份）
+├── privacy.html          英文私隐政策
+├── trademark.html        英文商标声明
+├── mingpin_logo_en.png   英文版圆形 Logo
+├── mingpin_logo_zh.png   繁中版圆形 Logo
+├── tc/                   繁体中文版
+│   ├── index.html
+│   ├── privacy.html
+│   └── trademark.html
+└── README.md             本说明
 ```
 
-> 注意：Logo 在**根目錄**，引用路徑 `/mingpin_logo_*.png`；移動到 `images/` 會破圖。
-> 頁面裡所有圖片用**絕對路徑** `/images/xxx.png`，所以 `images/` 必須在根目錄。
+> 注意：两个 Logo 在仓库**根目录**，页面引用路径是 `/mingpin_logo_en.png` 和 `/mingpin_logo_zh.png`。不要移到 `images/` 子目录，否则会破图。
 
----
+## 网站现状
 
-## 三、雙語說明
+- **五大版块**：首页 / 关于我们 / 产品 / 联系我们 / 索取报价。「交付能力」「选购指南」已按要求删除。
+- **索取报价**：Seeker 816 风格表单（From / To / Subject / Message、格式工具栏、附件、24 小时回复与订阅勾选）。点击产品卡的「索取報價」会自动把型号带入主题。提交后会打开邮件软件。
+- **收件邮箱**：`chenleiming830@gmail.com`
+- **电话 / WhatsApp / 微信**：`+86 133 1642 1111`（香港号码占位已移除）
+- **回复时间**：24 小时内回复
+- **注册地址**：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室 / `ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT`
+- **公司编号 / 商业登记证号码**：已按要求从所有页面移除，不再有 `[待填寫]` 占位符。
 
-- 英文：`https://mingpinintl.com/`　繁中：`https://mingpinintl.com/tc/`
-- 每種語言是**獨立的 HTML 文件**；右上角按鈕切換，並有 hreflang 標註。
-- 修改文字要**同時改兩處**：根目錄文件（英文）與 `tc/` 同名文件（繁中）。
-- 字典在 `main.js` 的 `I18N` 物件（`zh` / `en` 兩段），帶 `data-i` 的元素由它統一翻譯。
+## 两种语言
 
----
+- 英文：`https://mingpinintl.com/` 或 `https://mingpinintl.com/en/`
+- 繁中：`https://mingpinintl.com/tc/`
+- 两个语言是**独立的 HTML 文件**，页面右上角可互相切换，并用 hreflang 标注，Google 会识别为同一网站的两个语言版本。
+- 如果打开英文站却看到简体中文，那是**浏览器自动翻译**造成的，不是网站问题。关闭浏览器翻译，或用无痕窗口打开 `https://mingpinintl.com/en/` 确认。
 
-## 四、如何上傳更新（GitHub 網頁）
+## 部署与发布
 
-1. 打開 `https://github.com/Mingpin830/mingpinintl/upload/main`（**末尾必須帶 `/main`**，否則 HTTP 400）。
-   或從倉庫主頁點 **Add file → Upload files**。
-2. 打開本文件夾 `12.666`，`Ctrl+A` 全選**裡面的內容**（外層文件夾不要選）。
-3. 拖進上傳框，確認列表顯示 `images/globe.png`、`tc/contact.html` 等**帶目錄的路徑**；同名文件會提示覆蓋，確認即可。
-4. 提交信息填：`更新聯絡頁 Seeker 816 模式與報價頁`，保持「Commit directly to the main branch」，點 **Commit changes**。
-5. Cloudflare → Workers & Pages → `mingpinintl` → Deployments，等最新一條為 **Success**（約 1–2 分鐘）。
-6. 打開 `https://mingpinintl.com/tc/contact.html`，按 `Ctrl+F5` 強制刷新確認。
+- Cloudflare → Workers 和 Pages → 项目 `mingpinintl`，已连接 GitHub 仓库 `Mingpin830/mingpinintl`。
+- 生产分支：`main`。GitHub 一提交就自动部署，约 1–2 分钟生效。
+- 自定义域：`mingpinintl.com`、`www.mingpinintl.com`，SSL 均已启用。
+- 发布后在 Cloudflare 项目的 Deployments 看最新一条是否为「成功」。
 
----
+## 后续怎么改内容
 
-## 五、常見問題
-
-- **頁面變純文字／黑三角**：新版 `style.css` 或 `images/` 沒上傳成功。重新上傳 `style.css` 與整個 `images/` 文件夾。
-- **圖片顯示「合作愉快」佔位文字**：`images/handshake.png` 路徑不對或沒上傳。直接訪問 `https://mingpinintl.com/images/handshake.png` 應顯示圖片。
-- **HTTP ERROR 400**：上傳網址少了 `/main`，或瀏覽器快取問題。用 Add file → Upload files 進入，或換無痕窗口。
-- **線上出錯想還原**：Cloudflare Deployments 找到舊的成功部署點 **Rollback**；本地備份在桌面 `12.5/` 文件夾。
-
----
-
-## 六、關鍵資訊
-
-- 收件郵箱：`chenleiming830@gmail.com`
-- WhatsApp／電話：`+86 133 1642 1111`
-- WeChat：`lm0755cim`
-- 聯絡人：Mr. Ray（Sales Manager）
-- 回复時間：24 小時內
+1. 在仓库里点文件名 → 右上角铅笔图标 ✏️ → 修改 → `Commit changes`；
+   或点 `Add file → Upload files`，上传**同名文件**覆盖。
+2. 等 Cloudflare 部署成功后，用 `Ctrl+F5` 强制刷新浏览器确认。
+3. 改文字要**同时改两个语言**：根目录文件（英文）和 `tc/` 里的对应文件（繁中）。
+4. 加产品：在对应语言的 `index.html` 产品区复制一张产品卡，改图片、型号和料号即可。
