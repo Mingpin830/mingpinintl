@@ -8,7 +8,7 @@
 body{font-family:Arial,"Microsoft YaHei","PingFang TC","Noto Sans TC",sans-serif;color:var(--sk-text);background:#e9eef5;font-size:13px;line-height:1.55}
 a{color:var(--sk-link);text-decoration:none}
 a:hover{text-decoration:underline}
-.wrap{max-width:1000px;margin:0 auto}
+.wrap{max-width:1680px;margin:0 auto;padding:0 20px}
 
 /* 演示控制條 */
 .demo-bar{background:#202b3a;color:#fff;padding:9px 16px;font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -41,7 +41,7 @@ a:hover{text-decoration:underline}
 .sk-search input{border:0;outline:0;padding:3px 9px;width:100%;font-size:11px;color:#333}
 .sk-search button{border:0;background:#1b5fb8;color:#fff;padding:0 9px;cursor:pointer;font-size:12px}
 .sk-header{background:linear-gradient(180deg,#1558b0,#0e489b);border-bottom:3px solid #0a3878}
-.sk-header .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 0 0;gap:12px;flex-wrap:wrap}
+.sk-header .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 20px 0;gap:12px;flex-wrap:wrap}
 .sk-logo{display:flex;align-items:center;gap:9px;background:#fff;padding:6px 12px;border-radius:3px;text-decoration:none}
 .sk-logo:hover{text-decoration:none}
 .sk-logo-mark{width:34px;height:34px;border-radius:50%;background:#0e489b;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:bold;line-height:1.15;text-align:center}
@@ -56,7 +56,7 @@ a:hover{text-decoration:underline}
 
 .crumb{background:#fff;border-bottom:1px solid var(--sk-line);color:#666;font-size:11px;padding:7px 10px}
 .crumb a{color:var(--sk-link)}
-.sk-main{background:#fff;border:1px solid var(--sk-line);border-top:0;padding:10px;display:grid;grid-template-columns:210px 1fr;gap:12px;min-height:520px}
+.sk-main{background:#fff;border:1px solid var(--sk-line);border-top:0;padding:10px 10px 10px 18px;display:grid;grid-template-columns:210px 1fr;gap:12px}
 .side-title{background:linear-gradient(180deg,#1558b0,#0e489b);color:#fff;font-weight:bold;font-size:13px;padding:8px 10px;display:flex;align-items:center;gap:6px}
 .side-title:before{content:"";border-left:6px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent}
 .brand-list{list-style:none;border:1px solid var(--sk-line);border-top:0}
@@ -86,7 +86,7 @@ a:hover{text-decoration:underline}
 /* 詳情頁 */
 .detail-head{font-size:14px;font-weight:bold;color:#0e489b;line-height:1.5;margin:0 0 8px}
 .detail-top{display:grid;grid-template-columns:300px 1fr;gap:14px;border:1px solid var(--sk-line);padding:10px;margin-bottom:12px}
-.bigpic{height:230px;border:1px solid var(--sk-line);background:#f7f9fc;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bigpic{height:200px;border:1px solid var(--sk-line);background:#f7f9fc;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .bigpic img{max-width:94%;max-height:94%;object-fit:contain}
 .bigpic svg{width:80%;height:80%}
 .thumbs{display:flex;gap:5px;margin-top:6px}
@@ -136,7 +136,7 @@ a:hover{text-decoration:underline}
 .globe-node:nth-child(3n){animation-delay:-3s}
 @keyframes nodePulse{0%,100%{opacity:.45;r:3}50%{opacity:1;r:5}}
 .globe-link{stroke:#9fe9ff;stroke-width:1;fill:none;opacity:.55;stroke-dasharray:3 4;animation:dash 12s linear infinite}
-.mp-hero .wrap{position:relative;z-index:3;padding:50px 0 46px;min-height:430px;display:flex;align-items:center}
+.mp-hero .wrap{position:relative;z-index:3;padding:50px 20px 46px;min-height:430px;display:flex;align-items:center}
 .mp-hero .wrap>div{max-width:520px}
 .hero-tag{display:inline-block;font-size:11px;color:#cfeaff;border:1px solid rgba(125,208,255,.6);background:rgba(6,38,91,.48);padding:3px 9px;border-radius:12px;margin-bottom:12px}
 .mp-hero h1{font-size:33px;line-height:1.35;letter-spacing:1px;margin-bottom:16px;font-weight:700;color:#fff;text-shadow:0 3px 16px rgba(0,17,48,.35)}
@@ -150,7 +150,7 @@ a:hover{text-decoration:underline}
 /* Hero 不含產品輪播：僅地球儀持續自轉，無箭頭／圓點 */
 
 /* 首頁「精選」產品流動專區 */
-.feature-band{background:#fff;padding:24px 0 10px}
+.feature-band{background:#fff;padding:16px 0 6px}
 .feature-panel{background:#cbdcf6;border:1px solid #b9cdf0;border-radius:3px;padding:12px 14px 16px}
 .feature-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .feature-head h3{font-size:15px;color:#16294a;font-weight:bold}
@@ -170,7 +170,7 @@ a:hover{text-decoration:underline}
 .flow-tip{text-align:center;color:#7b8fa8;font-size:10px;margin-top:9px}
 
 /* 詳情頁相關產品流動 */
-.rel-flow{margin:12px 0 6px}
+.rel-flow{margin:8px 0 4px}
 .rel-flow .rf-body{position:relative;background:#fff;border:1px solid var(--sk-line);padding:6px 30px}
 .rf-track{gap:8px}
 .rf-card{width:140px;flex:none;border:1px solid #e6ebf2;padding:5px;text-align:center;cursor:pointer}
@@ -182,9 +182,10 @@ a:hover{text-decoration:underline}
 .rf-arrow.prev{left:4px}.rf-arrow.next{right:4px}
 
 /* 關於我們／聯絡我們（原樣式） */
-.mp-about,.mp-contact{background:#fff;padding:34px 0}
+.mp-about,.mp-contact{background:#fff;padding:18px 0}
 .mp-contact{background:#f7f9fc;border-top:1px solid #e3e9f1}
 .mp-about .wrap{display:grid;grid-template-columns:1fr 330px;gap:40px}
+.mp-about .mp-infocard{align-self:start}
 .mp-about h2,.mp-contact h2{font-size:23px;color:#152b47;margin-bottom:14px;font-weight:700}
 .mp-about p{font-size:12px;color:#55657a;line-height:2;margin-bottom:12px}
 .mp-infocard{background:#f5f7fa;border:1px solid #e3e9f1;border-radius:6px;padding:18px 20px;font-size:11px;color:#55657a}
@@ -196,7 +197,7 @@ a:hover{text-decoration:underline}
 .contact-grid b{display:block;color:#152b47;margin-bottom:4px}
 .contact-banner{display:block;width:100%;max-height:250px;object-fit:cover;border-radius:4px;margin-bottom:20px;border:1px solid #dbe4ef;box-shadow:0 4px 14px rgba(16,42,78,.12)}
 .mp-float{position:fixed;right:18px;bottom:22px;background:#25d366;color:#fff;border-radius:22px;padding:9px 16px;font-size:12px;font-weight:bold;box-shadow:0 5px 16px rgba(0,0,0,.25);z-index:9}
-.mp-foot{background:#0c1f37;color:#7f96b4;text-align:center;font-size:10px;padding:16px}
+.mp-foot{background:#0c1f37;color:#7f96b4;text-align:center;font-size:10px;padding:11px}
 footer{text-align:center;color:#8894a5;font-size:11px;padding:18px 0}
 
 /* 改造說明 */
@@ -237,7 +238,7 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 
 /* ===== 用戶提供的真實圖片：首頁地球儀 + 聯絡頁握手 ===== */
 .mp-hero{background:linear-gradient(118deg,#061a3c 0%,#0a3470 40%,#0e56a3 70%,#062a5c 100%)}
-.globe-stage{right:-30px;top:50%;width:440px;height:440px;transform:translateY(-50%);z-index:1}
+.globe-stage{right:10px;top:50%;width:470px;height:470px;transform:translateY(-50%);z-index:1}
 .globe-halo,.binary,.globe-stage>svg{display:none}
 .hero-globe{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center;
   box-shadow:inset -26px -22px 52px rgba(3,26,72,.55),0 18px 48px rgba(0,12,40,.55),0 0 34px rgba(57,178,255,.32);
@@ -292,25 +293,86 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 .qf-send:hover{background:#c96a0e}
 @media(max-width:760px){.sk-contact-layout{grid-template-columns:1fr}.qf-row{grid-template-columns:1fr;gap:6px}.qf-editor{grid-column:1}.cp-row{grid-template-columns:110px 1fr}}
 
-/* ===== 聯絡頁 Seeker 816 咨询表单（v3） ===== */
-.ct-crumb{font-size:11px;color:#8895a6;margin-bottom:12px}
+/* ===== Seeker 816 聯絡頁模式 ===== */
+.ct-crumb{font-size:11px;color:#8895a6;margin:0 0 12px}
 .ct-crumb a{color:#0b3d91;text-decoration:none}
-.ct-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
-.ct-left,.ct-right{min-width:0}
-.cp-mini-icons{display:flex;align-items:center;gap:7px;margin-top:12px}
-.cp-mini{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;text-decoration:none}
-.cp-mini.mail{background:#1a73c8}
-.cp-mini.wc{background:#22b14c}
-.cp-mini.wa{background:#25d366}
-.cp-mini-txt{font-size:11px;color:#8895a6;margin-left:2px}
-.ct-right{background:#fff;border:1px solid #dbe4ef;border-radius:4px;padding:16px 18px}
-.ct-inq-head{font-size:14px;color:#152b47;font-weight:700;border-bottom:1px solid #e3e9f1;padding-bottom:10px;margin-bottom:12px}
-.ct-diamond{color:#0b3d91;margin-right:6px}
-.ct-inq-line{font-size:12px;padding:4px 0;color:#152b47}
-.ct-inq-line b{color:#6d7c8f;font-weight:400;display:inline-block;min-width:70px}
-.ct-inq-text{width:100%;height:150px;border:1px solid #c9d4e2;border-radius:2px;padding:10px;font-size:12px;resize:vertical;font-family:inherit;line-height:1.7;margin-top:10px}
-.ct-inq-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
-.ct-inq-count{font-size:11px;color:#8895a6}
-.ct-inq-send{background:#e07b18;color:#fff;border:none;border-radius:3px;padding:9px 22px;font-size:13px;font-weight:700;cursor:pointer}
-.ct-inq-send:hover{background:#c96a0e}
-@media(max-width:760px){.ct-cols{grid-template-columns:1fr}}
+.sk-contact-layout{display:grid;grid-template-columns:190px 1fr;gap:16px;margin-top:6px}
+.sk-contact-side{background:#0b3d91;border-radius:3px;overflow:hidden;align-self:start}
+.sk-side-title{background:#062c6b;color:#fff;font-size:13px;font-weight:700;padding:11px 14px}
+.sk-side-list{list-style:none;margin:0;padding:6px 0}
+.sk-side-list li{border-bottom:1px dashed rgba(255,255,255,.22)}
+.sk-side-list a{display:block;padding:8px 14px;color:#fff;font-size:12px;text-decoration:none}
+.sk-side-list a:hover{background:#1a56ad}
+.sk-contact-main{min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ct-company{background:#fff;border:1px solid #dbe4ef;border-radius:3px;padding:16px 18px;align-self:start}
+.ct-company-title{font-size:14px;font-weight:700;color:#0b3d91;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #e3e9f1}
+.ct-info{font-size:12px;line-height:1.9;color:#33475f}
+.ct-info b{display:inline-block;min-width:76px;color:#6d7c8f;font-weight:400}
+.ct-mini{display:flex;align-items:center;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid #e3e9f1}
+.ct-mi{width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;text-decoration:none}
+.ct-mi.mail{background:#1a73c8}
+.ct-mi.wc{background:#22b14c}
+.ct-mi.wa{background:#25d366}
+.ct-mi-txt{font-size:11px;color:#8895a6;margin-left:3px}
+.ct-message{background:#fff;border:1px solid #dbe4ef;border-radius:3px;padding:16px 18px}
+.ct-msg-title{font-size:12px;color:#33475f;margin-bottom:10px;font-weight:700}
+.ct-message textarea{width:100%;height:180px;border:1px solid #c9d4e2;padding:10px;font-size:12px;font-family:inherit;line-height:1.6;resize:vertical}
+.ct-msg-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.ct-count{font-size:11px;color:#8895a6}
+.ct-send{background:#e07b18;color:#fff;border:none;border-radius:2px;padding:7px 20px;font-size:12px;font-weight:700;cursor:pointer}
+.ct-send:hover{background:#c96a0e}
+@media(max-width:860px){.sk-contact-layout{grid-template-columns:1fr}.sk-contact-main{grid-template-columns:1fr}}
+
+
+/* ============ 12.8 依截圖標註新增 ============ */
+/* 關於我們：全球供貨圖（第三段右下方，非橫幅） */
+.about-global{float:right;width:210px;margin:6px 0 6px 18px;text-align:center;background:#f5f9ff;border:1px solid #dbe4ef;border-radius:3px;padding:8px}
+.about-global img{display:block;width:100%;height:auto;border-radius:2px}
+.about-global span{display:block;font-size:10px;color:#0b3d91;margin-top:6px;line-height:1.5}
+@media(max-width:760px){.about-global{float:none;width:100%;max-width:260px;margin:10px auto}}
+
+/* 聯絡頁：右側公司地址 + 主題欄 + 咨詢框 */
+.ct-right{display:flex;flex-direction:column;gap:16px;min-width:0}
+.ct-person{background:#fff;border:1px solid #dbe4ef;border-radius:3px;padding:16px 18px;align-self:start}
+.ct-person .ct-company-title{font-size:14px;font-weight:700;color:#0b3d91;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #e3e9f1}
+.ct-subject{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ct-subject label{font-size:12px;color:#6d7c8f;white-space:nowrap}
+.ct-subject input{flex:1;min-width:0;border:1px solid #c9d4e2;padding:7px 9px;font-size:12px;font-family:inherit;border-radius:2px}
+.ct-mi svg{width:13px;height:13px;display:block}
+.ct-message textarea{margin-top:2px}
+
+
+/* ============ v5：清除空白 + 模組重排 ============ */
+/* 關於頁：第三段文字在左、全球供貨圖在右 */
+.about-p3row{display:flex;gap:24px;align-items:flex-start}
+.about-p3row p{flex:1;min-width:0;margin-bottom:0}
+.about-p3row .about-global{float:none;width:66%;flex:none;margin:0;padding:8px;background:#f5f9ff;border:1px solid #dbe4ef;border-radius:3px}
+.about-p3row .about-global img{width:100%;height:auto;border-radius:3px;display:block}
+.about-p3row .about-global span{display:block;font-size:11px;color:#0b3d91;margin-top:6px;text-align:center}
+@media(max-width:900px){.about-p3row{display:block}.about-p3row .about-global{width:100%;max-width:none;margin:12px 0}}
+
+/* 聯絡頁：左側品類 + 左下聯絡人；右側公司資訊 + 主題 + 內容 */
+.sk-contact-layout{grid-template-columns:230px 1fr;gap:20px;padding-left:10px}
+.sk-contact-side{background:#0b3d91;border-radius:3px;overflow:hidden;align-self:start}
+.sk-contact-main{display:block}
+.ct-person{background:#fff;border-top:1px solid #dbe4ef;padding:14px 16px}
+.ct-person .ct-company-title{font-size:13px;color:#0b3d91;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #e3e9f1}
+.ct-person .ct-info{font-size:11px;line-height:1.8;color:#33475f}
+.ct-person .ct-info b{min-width:66px;color:#6d7c8f;font-weight:400}
+.ct-person .ct-mini{margin-top:10px;padding-top:8px;border-top:1px solid #e3e9f1}
+.ct-company{margin-bottom:16px}
+.ct-content-label{font-size:12px;color:#6d7c8f;margin:2px 0 6px}
+.ct-message textarea{height:210px}
+@media(max-width:900px){.sk-contact-layout{grid-template-columns:1fr}.ct-person{margin-bottom:16px}}
+
+
+/* ============ v6：最终微调（放大供货图 / 左栏右移 / 清除空白） ============ */
+.about-p3row .about-global{width:66%!important;max-width:none!important}
+.about-p3row p{flex:1 1 34%!important;min-width:0}
+.sk-main{padding-left:18px!important}
+.sk-contact-layout{padding-left:10px!important}
+.mp-about .mp-infocard{align-self:start}
+.mp-about,.mp-contact{padding-top:18px!important;padding-bottom:18px!important}
+.feature-band{padding-top:16px!important;padding-bottom:6px!important}
+.rel-flow{margin-top:8px!important;margin-bottom:4px!important}
+.bigpic{height:200px!important}

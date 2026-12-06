@@ -1,29 +1,11 @@
 
 
-
-/* ---------- 聯絡頁諮詢表單 ---------- */
-function sendInquiry(){
-  const t=document.getElementById('inqText');
-  if(!t)return false;
-  const msg=t.value.trim();
-  if(msg.length<5){alert(T('inqPh'));t.focus();return false}
-  window.location.href='mailto:chenleiming830@gmail.com?subject='+encodeURIComponent(T('contactTitle')+' - Mingpin')+'&body='+encodeURIComponent(msg);
-  alert(T('inqDone'));
-  return false;
-}
-document.addEventListener('input',e=>{
-  if(e.target&&e.target.id==='inqText'){
-    const c=document.getElementById('inqCount');
-    if(c)c.textContent=Math.min(e.target.value.length,3000);
-  }
-});
-
 /* ---------- 報價表單發送到官網郵箱 ---------- */
 function sendQuote(e){
   e.preventDefault();
   const em=document.getElementById('qfEmail');
   if(!em||!em.value.trim()){alert(T('qfFromHint'));if(em)em.focus();return false}
-  const subj=document.getElementById('qfSubject').value.trim()||'Please send me your price list';
+  const subj=document.getElementById('qfSubject').value.trim()||'Can you provide me a quote';
   let msg=document.getElementById('qfMessage').value.trim();
   const hint=T('qfMsgPh');
   if(msg===hint||msg==='')msg='';
@@ -34,6 +16,24 @@ function sendQuote(e){
   alert(T('qfDone'));
   return false;
 }
+
+
+/* ---------- 聯絡頁留言：發送到官網郵箱 + 字數計數 ---------- */
+function sendContact(e){
+  e.preventDefault();
+  const t=document.getElementById('ctText');
+  const msg=t?t.value.trim():'';
+  if(!msg){alert(T('ctMsgPh'));if(t)t.focus();return false}
+  const si=document.getElementById('ctSubject');
+  const subj=(si&&si.value.trim())?si.value.trim():T('ctMailSubject');
+  const body=msg+'\n\n---\nMr. Ray · Sales Manager\nWhatsApp: +86 133 1642 1111';
+  window.location.href='mailto:chenleiming830@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  return false;
+}
+(function(){
+  const t=document.getElementById('ctText'),c=document.getElementById('ctCount');
+  if(t&&c)t.addEventListener('input',()=>{c.textContent=t.value.length});
+})();
 
 /* ================= 雙語字典 ================= */
 const I18N={
@@ -79,16 +79,28 @@ const I18N={
   qfWeekly:'請每週給我兩次發送最新產品和供應商信息的郵件。',
   qfSend:'發送',
   qfDone:'郵件客戶端已開啟，請檢查寄件內容後發送。',
-  inqAddrLabel:'地址：',
-  inqEmailLabel:'查詢郵件：',
-  inqWhatsLabel:'WhatsApp：',
-  inqWechatLabel:'微信：',
-  inqContactLabel:'聯繫我們：',
-  inqContactVal:'請直接向我們發送您的諮詢',
-  inqPh:'請將您的諮詢發送至鳴品國際貿易有限公司。',
-  inqSend:'立即聯繫',
-  inqDone:'郵件客戶端已開啟，請檢查寄件內容後發送。',
-  specHead:'產品規格',descTpl:(n,pn,model,freq)=>`${n}。料號 ${pn}，適用於 ${model}，頻率範圍 ${freq}。庫存每日變動，如未見所需型號，歡迎直接查詢；所有產品均有翻新質保，出貨前逐台測試。`
+  ctAddrL:'地址：',
+  ctWorkL:'工作時間：',
+  ctWorkV:'08:30-17:30（北京時間）',
+  ctTelL:'商務電話：',
+  ctFaxL:'傳真：',
+  ctPersonL:'聯絡人：',
+  ctPersonTitle:'聯絡人 · Mr. Ray',
+  ctJobL:'職位：',
+  ctJobV:'銷售經理',
+  ctWebsiteL:'公司網址：',
+  ctContentL:'咨询内容：',
+  ctAddrTitle:'· 公司地址',
+  ctSubjectL:'主题：',
+  ctSubjectPh:'請輸入主題...',
+  aboutGlobalCap:'全球供貨網絡 · Global Supply Network',
+  ctMsgTitle:'聯絡我們：請直接向我們發送您的咨詢',
+  ctMsgPh:'請輸入您的咨詢內容...',
+  ctSend:'立即聯繫',
+  ctMailSubject:'聯絡我們 · 網站留言',
+  sideEric:'愛立信 ERICSSON',
+  sideSiem:'西門子 SIEMENS',
+  specHead:'產品規格',descTpl:(n,pn,model,freq)=>`${n}。料號 ${pn}，適用於 ${model}，頻率範圍 ${freq}。`
  },
  en:{
   navHome:'Home',navAbout:'About Us',navProducts:'Products',navContact:'Contact Us',navQuote:'Request a Quote',
@@ -132,16 +144,28 @@ const I18N={
   qfWeekly:'Please email me latest products and supplier information twice a week.',
   qfSend:'Send',
   qfDone:'Your mail client has opened. Please review and send the message.',
-  inqAddrLabel:'Address:',
-  inqEmailLabel:'Email:',
-  inqWhatsLabel:'WhatsApp:',
-  inqWechatLabel:'WeChat:',
-  inqContactLabel:'Contact us:',
-  inqContactVal:'Please send your enquiry directly to us.',
-  inqPh:'Please send your enquiry to Mingpin International Trade Co., Limited.',
-  inqSend:'Contact now',
-  inqDone:'Your mail client has opened. Please review and send the message.',
-  specHead:'Specifications',descTpl:(n,pn,model,freq)=>`${n}. Part number ${pn}, type: ${model}, frequency: ${freq}. Stock changes daily – contact us if your model is not listed. All products are refurbished with warranty and tested before shipment.`
+  ctAddrL:'Address:',
+  ctWorkL:'Working hours:',
+  ctWorkV:'08:30-17:30 (Beijing time)',
+  ctTelL:'Business phone:',
+  ctFaxL:'Fax:',
+  ctPersonL:'Contact person:',
+  ctPersonTitle:'Contact Person · Mr. Ray',
+  ctJobL:'Job title:',
+  ctJobV:'Sales Manager',
+  ctWebsiteL:'Website:',
+  ctContentL:'Inquiry content:',
+  ctAddrTitle:'· Company Address',
+  ctSubjectL:'Subject:',
+  ctSubjectPh:'Please enter the subject...',
+  aboutGlobalCap:'Global Supply Network',
+  ctMsgTitle:'Contact us: send us your enquiry directly',
+  ctMsgPh:'Please enter your enquiry...',
+  ctSend:'Send now',
+  ctMailSubject:'Contact Us · Website enquiry',
+  sideEric:'Ericsson',
+  sideSiem:'Siemens',
+  specHead:'Specifications',descTpl:(n,pn,model,freq)=>`${n}. Part number ${pn}, suitable for ${model}, frequency range ${freq}.`
  }
 };
 let lang='zh', curView='home', activeBrand='所有產品', activeIdx=0;
@@ -263,8 +287,7 @@ function openDetail(i,keepView){
     document.querySelectorAll('#thumbs div').forEach(x=>x.classList.remove('on'));d.classList.add('on');
     document.getElementById('bigpic').innerHTML=productImg(+d.dataset.k);
   });
-  document.getElementById('dspec').innerHTML=`<tr><th colspan="2" style="background:#0e489b;color:#fff">${T('specHead')} · ${trBrand(p.brand)}</th></tr>`+
-    Object.entries(p.fields).map(([k,v])=>{
+  document.getElementById('dspec').innerHTML=Object.entries(p.fields).map(([k,v])=>{
       const val=(k==='產品名稱'&&lang==='en')?p.nameEn:trVal(v);
       return `<tr><th>${T('spec_'+(k==='產品名稱'?'productName':k==='零件號'?'partNo':k==='頻率'?'frequency':k==='機型'?'model':k==='重量'?'weight':'condition'))}</th><td class="${k==='產品名稱'?'big':''}">${val}</td></tr>`;
     }).join('');
