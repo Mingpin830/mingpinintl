@@ -46,7 +46,7 @@
 ### 4. 聯絡我們（contact.html / tc/contact.html）
 - 頁面上方：**放置雙方握手圖片**（`images/handshake.png`，完整顯示不裁切）。
 - 左側：**產品品類欄**（所有產品 / 愛立信 / 諾基亞 / 華為 / 中興  / 阿爾卡特 ）。
-- 中間：**改為聯絡人卡片**（Mr. Ray · Sales Manager，WhatsApp / WeChat / Email）。
+- 中間：**改為聯絡方式**（Mr. Ray · Sales Manager，WhatsApp / WeChat / Email）。
 - 右側：**改為公司名称、注册地址、网址依次往下排列**，下方**新增主題欄**（Subject 輸入框），下方**保留咨詢框**（textarea + 字數 0/3000 + 橙色「立即聯繫」按鈕）。
 - 底部三個圖示：**改為對應的小圖示**。
 - 點擊「立即聯繫」會開啟郵件軟體，Subject 欄內容會帶入郵件主題，寄至 `chenleiming830@gmail.com`。
