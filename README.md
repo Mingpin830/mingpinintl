@@ -21,10 +21,10 @@
 
 ### 4. 聯絡我們（contact.html / tc/contact.html）
 - 頁面上方：**放置雙方握手圖片**（`images/handshake.png`，完整顯示不裁切）。
-- 左側：**產品品類欄**（所有產品 / 愛立信 / 諾基亞 / 華為 / 中興 / 西門子 / 阿爾卡特 / 馬可尼）。
-- 中間：**改為聯絡人卡片**（Mr. Ray · Sales Manager，WhatsApp / WeChat / Email）。
-- 右側：**改為公司地址欄**，下方**新增主題欄**（Subject 輸入框），下方**保留咨詢框**（textarea + 字數 0/3000 + 橙色「立即聯繫」按鈕）。
-- 底部三個圖示：**改為對應的小小圖示**（信封 / 微信 / WhatsApp 的 SVG 圖示）。
+- 左側：**產品品類欄**（所有產品 / 愛立信 / 諾基亞 / 華為 / 中興 / 西門子 / 阿爾卡特 ）。
+- 左下方：**聯絡人卡片**（Mr. Ray · Sales Manager，职位，WhatsApp / WeChat / Email）。
+- 右側：**增加公司名称和地址欄**，下方**新增主題欄**（Subject 輸入框），下方**保留咨詢框**（textarea + 字數 0/3000 + 橙色「立即聯繫」按鈕）。
+- 底部三個小小圖示：对应联络人卡片下方（信封 / 微信 / WhatsApp 的 SVG 圖示）。
 - 點擊「立即聯繫」會開啟郵件軟體，Subject 欄內容會帶入郵件主題，寄至 `chenleiming830@gmail.com`。
 
 ### 5. 索取報價（quote.html / tc/quote.html）
