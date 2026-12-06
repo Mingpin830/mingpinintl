@@ -31,7 +31,7 @@ Mingpin830/mingpinintl/
 - **电话 / WhatsApp / 微信**：`+86 133 1642 1111`
 - **回复时间**：24 小时内回复
 - **注册地址**：新界葵青葵昌道26至38號 華美工業大廈A座23樓06室 / `ROOM 06 BLK A 23/F, HOOVER IND BLDG, 26-38 KWAI CHEONG RD KWAI CHUNG, NT`
-- **联络我们页**![Uploading handshake.png…]()握手图横幅正常展示（顶部完整显示），联系人卡片（Mr. Ray / Sales Manager / WhatsApp / WeChat / Email）左移到左间，下方放WhatsApp/ WeChat/Email的小小图标；右侧空出的区域放咨询表单：公司名、地址、查询邮件、WhatsApp、微信、咨询说明 + textarea + 字数统计（0/3000）+ 橙色「立即聯繫」按钮，
+- **联络我们页**![Uploading handshake.png…]()握手图横幅正常展示（顶部完整显示），下方放WhatsApp/ WeChat/Email的小小图标；右侧空出的区域放咨询表单：公司名、地址、查询邮件、WhatsApp、微信、咨询说明 + textarea + 字数统计（0/3000）+ 橙色「立即聯繫」按钮，
 
 ## 两种语言
 
