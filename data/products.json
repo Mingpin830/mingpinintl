@@ -127,7 +127,7 @@
     "condition": "翻新",
     "stock": "有現貨",
     "name": {
-      "zh": "華為 WD2M1EPM 電源系統監控模組",
+      "zh": "PMU 電源系統監控模組（PMU 01B 插板，型號 WD2M1EPM）",
       "en": "Huawei WD2M1EPM Power System Monitor Module"
     },
     "specs": [
@@ -153,37 +153,17 @@
       },
       {
         "label": {
-          "zh": "頻率",
-          "en": "Frequency"
-        },
-        "value": {
-          "zh": "不適用（電源監控模組）",
-          "en": "N/A (power monitoring module)"
-        }
-      },
-      {
-        "label": {
-          "zh": "類型",
-          "en": "Type"
-        },
-        "value": {
-          "zh": "電源系統監控模組（PMU）",
-          "en": "Power System Monitor Module (PMU)"
-        }
-      },
-      {
-        "label": {
           "zh": "重量",
           "en": "Weight"
         },
         "value": {
-          "zh": "約0.5kg（暫估，出貨前實測）",
+          "zh": "2.6 kg",
           "en": "Approx. 0.5kg (estimate, verify before shipping)"
         }
       }
     ],
     "images": [
-      "/images/pmu-wd2m1epm-2317275-front_clean.png"
+      "/images/pum.png"
     ],
     "priceOption": "可面議",
     "price": "可面議",
@@ -250,14 +230,12 @@
           "en": "Weight"
         },
         "value": {
-          "zh": "約0.5kg（暫估，出貨前實測）",
+          "zh": "",
           "en": "Approx. 0.5kg (estimate, verify before shipping)"
         }
       }
     ],
-    "images": [
-      "/images/afmu-wd41afmu-03020hry-front_clean.png"
-    ],
+    "images": [],
     "priceOption": "可面議",
     "price": "可面議",
     "featured": false,
