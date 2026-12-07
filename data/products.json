@@ -13,11 +13,56 @@
       "en": "Huawei RRU5904 Remote Radio Unit"
     },
     "specs": [
-      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 RRU5904 射頻拉遠單元", "en": "Huawei RRU5904 Remote Radio Unit" } },
-      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "02311UWH", "en": "02311UWH" } },
-      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "1800MHz（多模 GSM / LTE FDD）", "en": "1800MHz (Multi-Mode GSM / LTE FDD)" } },
-      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "4T4R（4×60W）", "en": "4T4R (4×60W)" } },
-      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約18kg", "en": "Approx. 18kg" } }
+      {
+        "label": {
+          "zh": "產品名稱",
+          "en": "Product Name"
+        },
+        "value": {
+          "zh": "華為 RRU5904 射頻拉遠單元",
+          "en": "Huawei RRU5904 Remote Radio Unit"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號",
+          "en": "Part Number"
+        },
+        "value": {
+          "zh": "02311UWH",
+          "en": "02311UWH"
+        }
+      },
+      {
+        "label": {
+          "zh": "頻率",
+          "en": "Frequency"
+        },
+        "value": {
+          "zh": "1800MHz（多模 GSM / LTE FDD）",
+          "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
+        }
+      },
+      {
+        "label": {
+          "zh": "類型",
+          "en": "Type"
+        },
+        "value": {
+          "zh": "4T4R（4×60W）",
+          "en": "4T4R (4×60W)"
+        }
+      },
+      {
+        "label": {
+          "zh": "重量",
+          "en": "Weight"
+        },
+        "value": {
+          "zh": "約18kg",
+          "en": "Approx. 18kg"
+        }
+      }
     ],
     "images": [
       "/images/rru5904-02311uwh-side-refurbished-clean.png",
@@ -34,23 +79,36 @@
     "brand": "華為",
     "brandEn": "Huawei",
     "filterKey": "RTN950",
-    "model": "SL91ISM6 Versatile Dual IF Board",
+    "model": "03022VHK",
     "condition": "翻新",
     "stock": "有現貨",
     "name": {
-      "zh": "華為 SL91ISM6 萬能雙中頻板",
+      "zh": "多功能雙中頻板（ISM6，型號 SL91ISM6，適用 OptiX RTN 950 室內單元）",
       "en": "Huawei SL91ISM6 Versatile Dual IF Board"
     },
     "specs": [
-      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）", "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)" } },
-      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "03022VHK", "en": "03022VHK" } },
-      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "中頻處理板（RTN 950 系統）", "en": "IF processing board (for RTN 950 system)" } },
-      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "IDU 萬能雙中頻板", "en": "IDU Versatile Dual IF Board" } },
-      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約0.5kg（暫估，出貨前實測）", "en": "Approx. 0.5kg (estimate, verify before shipping)" } }
+      {
+        "label": {
+          "zh": "產品名稱",
+          "en": "Product Name"
+        },
+        "value": {
+          "zh": "華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
+          "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號",
+          "en": "Part Number"
+        },
+        "value": {
+          "zh": "03022VHK",
+          "en": "03022VHK"
+        }
+      }
     ],
-    "images": [
-      "/images/ismb-rtn950-03022vhk-front_clean.png"
-    ],
+    "images": [],
     "priceOption": "可面議",
     "price": "可面議",
     "featured": false,
@@ -70,11 +128,56 @@
       "en": "Huawei WD2M1EPM Power System Monitor Module"
     },
     "specs": [
-      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）", "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)" } },
-      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "02317275", "en": "02317275" } },
-      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "不適用（電源監控模組）", "en": "N/A (power monitoring module)" } },
-      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "電源系統監控模組（PMU）", "en": "Power System Monitor Module (PMU)" } },
-      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約0.5kg（暫估，出貨前實測）", "en": "Approx. 0.5kg (estimate, verify before shipping)" } }
+      {
+        "label": {
+          "zh": "產品名稱",
+          "en": "Product Name"
+        },
+        "value": {
+          "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）",
+          "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號",
+          "en": "Part Number"
+        },
+        "value": {
+          "zh": "02317275",
+          "en": "02317275"
+        }
+      },
+      {
+        "label": {
+          "zh": "頻率",
+          "en": "Frequency"
+        },
+        "value": {
+          "zh": "不適用（電源監控模組）",
+          "en": "N/A (power monitoring module)"
+        }
+      },
+      {
+        "label": {
+          "zh": "類型",
+          "en": "Type"
+        },
+        "value": {
+          "zh": "電源系統監控模組（PMU）",
+          "en": "Power System Monitor Module (PMU)"
+        }
+      },
+      {
+        "label": {
+          "zh": "重量",
+          "en": "Weight"
+        },
+        "value": {
+          "zh": "約0.5kg（暫估，出貨前實測）",
+          "en": "Approx. 0.5kg (estimate, verify before shipping)"
+        }
+      }
     ],
     "images": [
       "/images/pmu-wd2m1epm-2317275-front_clean.png"
@@ -98,11 +201,56 @@
       "en": "Huawei WD41AFMU Filter Monitor Unit"
     },
     "specs": [
-      { "label": { "zh": "產品名稱", "en": "Product Name" }, "value": { "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）", "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)" } },
-      { "label": { "zh": "零件號", "en": "Part Number" }, "value": { "zh": "03020HRY", "en": "03020HRY" } },
-      { "label": { "zh": "頻率", "en": "Frequency" }, "value": { "zh": "不適用（機櫃監控模組）", "en": "N/A (cabinet monitoring module)" } },
-      { "label": { "zh": "類型", "en": "Type" }, "value": { "zh": "濾波器監控單元（AFMU）", "en": "Filter Monitor Unit (AFMU)" } },
-      { "label": { "zh": "重量", "en": "Weight" }, "value": { "zh": "約0.5kg（暫估，出貨前實測）", "en": "Approx. 0.5kg (estimate, verify before shipping)" } }
+      {
+        "label": {
+          "zh": "產品名稱",
+          "en": "Product Name"
+        },
+        "value": {
+          "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）",
+          "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
+        }
+      },
+      {
+        "label": {
+          "zh": "零件號",
+          "en": "Part Number"
+        },
+        "value": {
+          "zh": "03020HRY",
+          "en": "03020HRY"
+        }
+      },
+      {
+        "label": {
+          "zh": "頻率",
+          "en": "Frequency"
+        },
+        "value": {
+          "zh": "不適用（機櫃監控模組）",
+          "en": "N/A (cabinet monitoring module)"
+        }
+      },
+      {
+        "label": {
+          "zh": "類型",
+          "en": "Type"
+        },
+        "value": {
+          "zh": "濾波器監控單元（AFMU）",
+          "en": "Filter Monitor Unit (AFMU)"
+        }
+      },
+      {
+        "label": {
+          "zh": "重量",
+          "en": "Weight"
+        },
+        "value": {
+          "zh": "約0.5kg（暫估，出貨前實測）",
+          "en": "Approx. 0.5kg (estimate, verify before shipping)"
+        }
+      }
     ],
     "images": [
       "/images/afmu-wd41afmu-03020hry-front_clean.png"
