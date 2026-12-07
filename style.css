@@ -458,3 +458,75 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 .desc-2col{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;width:100%!important;max-width:100%!important;gap:8px!important}
 .desc-2col .dcol{flex:none!important;width:100%!important;min-width:0!important;max-width:100%!important;overflow:hidden}
 .content{min-width:0}
+
+/* ============================================================
+   13.2 依 2026-12-07 截圖標註調整
+   ① 全站內容最大寬度 1480px（列表／詳情／聯絡不再兩側留白）
+   ② 產品描述／卡片純白呈現，取消多餘框線與色彩
+   ③ 價格改索引方式，價格旁【索取報價】可點擊；卡片按鈕改【查看更多】
+   ④ 聯絡頁左卡加寬、刪 icon 旁文字；右公司區去框線、表單右側收窄
+   ⑤ 詳情頁去框線、設備圖純白、相關產品標題精簡
+   ⑥ 關於頁新增「為什麼選擇我們」；供貨圖去標題與外框
+   ⑦ 首頁精選下方提示文字刪除
+   ============================================================ */
+.wrap{max-width:1480px!important;width:100%!important;margin:0 auto!important}
+
+/* 首頁：精選提示已移除，卡片純白 */
+.fc-card{border:0!important;background:#fff!important;box-shadow:none!important;padding:7px!important}
+.fc-card .img{background:#fff!important;border:0!important}
+.fc-arrow,.rf-arrow{border:1px solid #e4e9f0!important;background:#fff!important}
+
+/* 產品列表：純白卡片 + 價格索引 + 查看更多 */
+.sk-main{background:#fff!important;border:0!important;padding:10px 0!important;gap:18px!important}
+.content h2{border-bottom:0!important;color:#222!important;padding-bottom:0!important}
+.card{border:0!important;background:#fff!important;padding:8px!important;box-shadow:none!important}
+.card:hover{border:0!important;box-shadow:none!important}
+.card .pic{background:#fff!important;border:0!important}
+.card .name,.card .pn{color:#333!important}
+.card .price-line{font-size:10px;color:#777;margin-top:4px;line-height:1.5}
+.card .price-line a,.spec-quote,.q-price{color:#333!important;text-decoration:underline!important;margin-left:5px}
+.card .act{color:#555!important;font-weight:400!important;margin-top:4px!important}
+
+/* 產品詳情：去框線、去色彩、純白文字與圖片 */
+.detail-head{color:#222!important}
+.detail-top{border:0!important;padding:0!important;gap:18px!important;grid-template-columns:320px 1fr!important}
+.detail-top .spec{margin-left:0!important}
+.bigpic{border:0!important;background:#fff!important;height:240px!important}
+.thumbs div{border:0!important;background:#fff!important}
+.thumbs div.on{border:0!important;outline:2px solid #bbb!important}
+.spec-line{border:0!important;background:#fff!important;color:#333!important;padding:6px 4px!important}
+.spec-line b{color:#555!important;font-weight:600!important}
+.spec-line.big{color:#222!important}
+.sec-title{background:#fff!important;border-left:0!important;color:#222!important;padding:4px 0!important;margin:10px 0 5px!important}
+.desc{color:#333!important}
+.desc-2col .dr{border:0!important;background:#fff!important;min-height:32px}
+.desc-2col .dr:last-child{border:0!important}
+.desc-2col .dr b{background:#fff!important;color:#666!important;padding:6px 8px!important}
+.desc-2col .dr span{color:#222!important;padding:6px 8px!important}
+.equip-pics img{border:0!important;background:#fff!important;max-width:760px!important;max-height:none!important;width:auto!important;border-radius:0!important}
+.rel-flow .rf-body{border:0!important;background:#fff!important}
+.rf-card{border:0!important;background:#fff!important;padding:5px!important}
+.rf-card .img{background:#fff!important}
+.rf-card .more{background:#fff!important;color:#555!important;padding:2px 9px!important}
+
+/* 聯絡頁：左卡加寬、右公司去框線、表單右側收窄 160px */
+.sk-contact-layout{grid-template-columns:280px 1fr!important;gap:20px!important;padding-left:0!important}
+.sk-contact-side,.ct-person{border:0!important;background:#fff!important}
+.ct-person{padding:14px!important}
+.ct-person .ct-company-title,.ct-company .ct-company-title{border-bottom:0!important;padding-bottom:4px!important;color:#222!important}
+.ct-person .ct-info b,.ct-company .ct-info b{color:#666!important}
+.ct-person .ct-mini{border-top:0!important;padding-top:6px!important}
+.ct-company{border:0!important;background:#fff!important;padding:0!important;margin-bottom:18px!important}
+.ct-message{width:calc(100% - 160px)!important;max-width:900px!important}
+
+/* 關於頁：新增選擇理由 + 供貨圖純白無標題 */
+.why-us{background:#fff;border:0;margin-bottom:18px;padding:0}
+.why-us h2{font-size:23px;color:#152b47;margin-bottom:10px;font-weight:700}
+.why-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px}
+.why-list li{position:relative;padding-left:18px;font-size:12px;color:#55657a;line-height:1.9}
+.why-list li:before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:#0b3d91}
+.about-p3row .about-global{width:64%!important;background:#fff!important;border:0!important;padding:0!important;margin:0!important}
+.about-p3row .about-global img{border:0!important;border-radius:0!important}
+.about-p3row .about-global span{display:none!important}
+@media(max-width:900px){.why-list{grid-template-columns:1fr}.ct-message{width:100%!important}}
+@media(max-width:760px){.detail-top{grid-template-columns:1fr!important}.sk-contact-layout{grid-template-columns:1fr!important}}

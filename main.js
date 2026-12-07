@@ -46,12 +46,13 @@ const I18N={
   heroTag1:'獨立設備供應商 · 香港',heroTag2:'獨立設備供應商 · 香港',heroTag3:'獨立設備供應商 · 香港',heroTag4:'獨立設備供應商 · 香港',
   trusted:'值得信賴',oneWindow:'知名品牌，單一窗口',brandListText:'ZTE · Huawei · Ericsson · Nokia\nCisco · Dell · H3C · Lenovo\nSK hynix · Samsung · Micron',featured:'精選',viewMoreLink:'查看更多>>',
   viewMore:'查看更多',flowTip:'產品自動流動，滑鼠移入暫停；點箭頭可手動瀏覽，點擊卡片查看詳情',
+  whyUsTitle:'為什麼選擇我們',whyUs1:'全新、原厂與翻新設備並供，依預算與交期靈活搭配。',whyUs2:'香港與中國大陸設有倉庫，庫存就近調度、交期更穩定。',whyUs3:'依型號、料號與機況精準匹配，降低停機與相容風險。',whyUs4:'知名品牌單一窗口採購，簡化詢價、對帳與售後流程。',whyUs5:'24 小時內回覆庫存與報價，並提供持續技術支援。',
   aboutTitle:'關於我們',aboutP1:'鳴品國際貿易有限公司為香港註冊的電信設備供應商，深耕傳統及現役網路設備的供應與持續支援，於中國大陸及香港設有倉庫。我們為營運商、系統整合商及經銷商提供全新與翻新電信及 IT 硬體，並協助採購客戶精準匹配指定型號、機況與交期。',
   aboutP2:'我們與營運商及終端用戶緊密合作，透過收購、重新部署、轉售與回收電信資產，延長既有網路的使用週期。此一循環模式不僅為客戶創造最大收益、降低營運成本，更協助機構實踐環境永續承諾。',
   aboutP3:'客戶網絡遍布全球，涵蓋大型跨國企業、固定與行動營運商、領先設備製造商，以及各地渠道合作夥伴。本網站所列品牌及商標均屬其各自權利人所有，僅用於識別及描述本公司供應的產品；本公司為獨立供應商，與相關權利人並無授權、贊助、認可或隸屬關係。',
   regInfo:'公司詳情',companyName:'公司名稱',companyVal:'鳴品國際貿易有限公司',mainBiz:'主要業務',mainBizVal:'電信與 IT 設備買賣',region:'所在地區',regionVal:'香港 / 中國大陸',condition:'狀態',conditionVal:'全新 / 翻新 / 原厂',
   contactTitle:'聯絡我們',contactCompany:'鳴品國際貿易有限公司',contactAddr:'香港新界葵涌葵昌路26-38號豪華工業大廈23樓A座06室',contactEmailLabel:'查詢郵件',contactQuoteLabel:'索取報價',contactQuoteVal:'提供型號、料號與數量，我們將盡快回覆報價與庫存。',
-  detailDesc:'詳細描述',relatedTable:'相關產品',relatedFlow:'相關產品 · 流動瀏覽',
+  detailDesc:'詳細描述',relatedTable:'相關產品',relatedFlow:'相關產品',
   colName:'產品名稱',colModel:'型號',colPn:'料號',partNoPrefix:'料號',
   spec_productName:'產品名稱',spec_partNo:'零件號',spec_frequency:'頻率',spec_model:'機型',spec_weight:'重量',spec_condition:'狀態',
   cpPersonHead:'Contact Person · 聯絡人',
@@ -115,12 +116,13 @@ const I18N={
   heroTag1:'Independent equipment supplier · Hong Kong',heroTag2:'Independent equipment supplier · Hong Kong',heroTag3:'Independent equipment supplier · Hong Kong',heroTag4:'Independent equipment supplier · Hong Kong',
   trusted:'Brands we supply',oneWindow:'Trusted names, one source',brandListText:'ZTE · Huawei · Ericsson · Nokia\nCisco · Dell · H3C · Lenovo\nSK hynix · Samsung · Micron',featured:'Featured',viewMoreLink:'View more>>',
   viewMore:'View more',flowTip:'Products scroll automatically; hover to pause. Use arrows to browse, click a card for details.',
+  whyUsTitle:'Why Choose Us',whyUs1:'New, original and refurbished equipment to fit your budget and lead time.',whyUs2:'Warehouses in Hong Kong and mainland China for local stock and stable delivery.',whyUs3:'Exact model, part number and condition matching to reduce downtime and compatibility risk.',whyUs4:'One sourcing window for trusted brands, simplifying enquiry, invoicing and after-sales.',whyUs5:'Quotes, stock and pricing replied to within 24 hours, with ongoing technical support.',
   aboutTitle:'About Us',aboutP1:'Mingpin International Trade Co., Limited is a Hong Kong-registered telecom equipment supplier with deep expertise in sourcing and supporting legacy and installed-base hardware. With warehouses in mainland China and Hong Kong, we supply new and refurbished telecom and IT equipment to carriers, system integrators and resellers — matching buyers to the exact models, conditions and lead times they need.',
   aboutP2:'Working hand in hand with operators and end users, we acquire, redeploy, resell and recycle telecom assets to extend the life of existing networks. This circular approach maximises returns, lowers operating costs and helps organisations honour their environmental commitments.',
   aboutP3:'Our customers span the globe — from multinational enterprises and fixed and mobile operators to leading equipment manufacturers and channel partners worldwide. All brand names and trademarks shown on this site remain the property of their respective owners and are used only to identify and describe the products we supply. We are an independent supplier and are not affiliated with, endorsed or sponsored by, or authorised by those owners.',
   regInfo:'Company Details',companyName:'Legal entity',companyVal:'Mingpin International Trade Co., Limited',mainBiz:'Business',mainBizVal:'Telecom & IT equipment trading',region:'Locations',regionVal:'Hong Kong / Mainland China',condition:'Condition',conditionVal:'New / refurbished / original',
   contactTitle:'Contact Us',contactCompany:'Mingpin International Trade Co., Limited',contactAddr:'Room 06, Block A, 23/F, Hoover Ind. Bldg, 26-38 Kwai Cheong Rd, Kwai Chung, NT, Hong Kong',contactEmailLabel:'Enquiries',contactQuoteLabel:'Request a Quote',contactQuoteVal:'Send us the model, part number and quantity; we will reply with pricing and stock shortly.',
-  detailDesc:'Detailed Description',relatedTable:'Related Products',relatedFlow:'Related Products · Slide View',
+  detailDesc:'Detailed Description',relatedTable:'Related Products',relatedFlow:'Related Products',
   colName:'Product',colModel:'Model',colPn:'Part No.',partNoPrefix:'P/N',
   spec_productName:'Product Name',spec_partNo:'Part No.',spec_frequency:'Frequency',spec_model:'Type',spec_weight:'Weight',spec_condition:'Condition',
   cpPersonHead:'Contact Person',
@@ -281,8 +283,11 @@ function drawBrands(){
 function drawGrid(){
   const list=products.filter(p=>activeBrand==='所有產品'||p.brand===activeBrand);
   document.getElementById('cnt').textContent=list.length;
-  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div><div class="act">${T('navQuote')} ›</div></div>`).join('');
-  document.querySelectorAll('#grid .card').forEach(c=>c.onclick=()=>openDetail(+c.dataset.i));
+  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div><div class="price-line">${T('specPrice')}<a href="#" class="q-price" data-go="quote">${T('specPriceVal')}</a></div><div class="act">${T('viewMore')} ›</div></div>`).join('');
+  document.querySelectorAll('#grid .card').forEach(c=>c.onclick=e=>{
+    if(e.target.closest('.q-price')){e.preventDefault();show('quote');return}
+    openDetail(+c.dataset.i)
+  });
 }
 
 
@@ -311,7 +316,7 @@ function openDetail(i,keepView){
     '<div class="spec-line big">'+specName+'</div>'+
     '<div class="spec-line"><b>'+T('specModel')+'</b>'+shortModel(p)+'</div>'+
     '<div class="spec-line"><b>'+T('specQty')+'</b>'+T('specQtyVal')+'</div>'+
-    '<div class="spec-line"><b>'+T('specPrice')+'</b>'+T('specPriceVal')+'</div>'+
+    '<div class="spec-line"><b>'+T('specPrice')+'</b><a href="#" class="spec-quote" onclick="event.preventDefault();show(\'quote\')">'+T('specPriceVal')+'</a></div>'+
     '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
   document.getElementById('ddesc').innerHTML=T('descTpl')(
     trBrand(p.brand),pName(p),p.pn,trVal(p.fields['頻率']),trVal(p.fields['機型']),trVal(p.fields['重量']),trVal(p.fields['狀態']));
