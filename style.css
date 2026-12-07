@@ -376,3 +376,85 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 .feature-band{padding-top:16px!important;padding-bottom:6px!important}
 .rel-flow{margin-top:8px!important;margin-bottom:4px!important}
 .bigpic{height:200px!important}
+
+
+/* ============ v7：LOGO / 联络页 / 详情页 / 清除空白 ============ */
+/* 页头 LOGO 图片 */
+.hdr-logo{display:block;height:38px;width:auto;max-width:180px}
+.site-head .hdr-logo{background:#fff;border-radius:3px;padding:2px}
+.sk-header .hdr-logo{height:40px}
+
+/* 联络页：左侧联络方式（无产品分类） */
+.sk-contact-layout{grid-template-columns:210px 1fr!important;gap:18px!important;padding-left:10px!important}
+.sk-contact-side{background:#fff!important;border:1px solid #dbe4ef;border-radius:3px}
+.ct-person{background:#fff!important;border:0!important;padding:16px!important}
+.ct-person .ct-company-title{color:#0b3d91!important;font-size:13px!important}
+.ct-company{padding:14px 16px!important;margin-bottom:14px!important}
+.ct-company .ct-info{font-size:11px;line-height:1.9;color:#33475f}
+.ct-company .ct-info b{min-width:70px;color:#6d7c8f;font-weight:400}
+.ct-message textarea{height:180px!important}
+
+/* 详情页：规格文本行（非表格）+ 详细描述表 + 设备详情图 */
+.spec-line{padding:7px 10px;border-bottom:1px solid #e3e9f1;font-size:12px;color:#33475f;line-height:1.7}
+.spec-line b{color:#0b3d91;font-weight:600;margin-right:8px}
+.spec-line.big{color:#c96a0e;font-weight:700;font-size:13px}
+.desc-tbl{width:100%;border-collapse:collapse;font-size:12px}
+.desc-tbl th,.desc-tbl td{border:1px solid #dbe4ef;padding:7px 10px;text-align:left}
+.desc-tbl th{background:#eef3fa;color:#0b3d91;font-weight:600;width:18%}
+.desc-tbl td{color:#33475f;width:82%}
+.equip-pics{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.equip-pics img{width:100%;max-width:560px;height:auto;max-height:420px;object-fit:contain;display:block;border:1px solid #e3e9f1;border-radius:2px}
+.rel-flow{width:100%!important;max-width:100%!important;overflow:hidden}
+.rel-flow .rf-body{padding:6px 30px!important}
+.detail-top>div:first-child{margin-left:10px}
+
+/* 清除多余空白 */
+.mp-hero .wrap{padding-top:36px!important;padding-bottom:30px!important}
+.mp-about,.mp-contact{padding-top:14px!important;padding-bottom:14px!important}
+.feature-band{padding-top:12px!important;padding-bottom:4px!important}
+.mp-foot{padding:9px 0!important}
+.sk-main{padding-top:8px!important;padding-bottom:4px!important}
+.sec-title{margin:10px 0 5px!important}
+.mp-infocard{padding:14px 16px!important}
+.mp-infocard .row{padding:6px 0!important}
+@media(max-width:900px){.sk-contact-layout{grid-template-columns:1fr!important}}
+
+/* v7 微调：规格区右移 20px */
+.detail-top .spec{margin-left:20px}
+
+/* v7: 设备详情图限高 */
+.equip-pics img{max-height:360px!important;object-fit:contain}
+
+/* 13.1 精修：规格数量行 + 详细描述两栏三列 + 图片放大 */
+.desc-tbl2{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.desc-tbl2 th,.desc-tbl2 td{border:1px solid #dbe4ef;padding:7px 10px;text-align:left;word-break:break-all}
+.desc-tbl2 th{background:#eef3fa;color:#0b3d91;font-weight:600;width:15%!important}
+.desc-tbl2 td{color:#33475f;width:35%!important}
+.desc-tbl2 tr>*:nth-child(1),.desc-tbl2 tr>*:nth-child(3){width:15%!important}
+.desc-tbl2 tr>*:nth-child(2),.desc-tbl2 tr>*:nth-child(4){width:35%!important}
+.img-zoom{display:none;position:fixed;inset:0;background:rgba(8,18,36,.9);z-index:9999;align-items:center;justify-content:center;padding:40px;cursor:zoom-out}
+.img-zoom.on{display:flex}
+.img-zoom img{max-width:94vw;max-height:92vh;object-fit:contain;background:#fff;border-radius:3px}
+.img-zoom .iz-close{position:absolute;top:22px;right:36px;color:#fff;font-size:36px;cursor:pointer;line-height:1}
+.zoomable{cursor:zoom-in}
+
+/* 13.1: 详细描述两栏并排 */
+.desc-2col{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.desc-2col .desc-tbl{width:100%;margin:0}
+.desc-2col .desc-tbl th{width:34%}
+.desc-2col .desc-tbl td{width:66%}
+@media(max-width:700px){.desc-2col{grid-template-columns:1fr}}
+
+/* 13.1: 详细描述两栏（div版） */
+.desc-2col{display:flex!important;gap:12px;align-items:flex-start}
+.desc-2col .dcol{flex:1 1 50%;min-width:0}
+.desc-2col .dr{display:flex;border:1px solid #dbe4ef;border-bottom:0;min-height:32px;font-size:12px;line-height:1.6}
+.desc-2col .dr:last-child{border-bottom:1px solid #dbe4ef}
+.desc-2col .dr b{flex:0 0 38%;background:#eef3fa;color:#0b3d91;padding:7px 9px;font-weight:600}
+.desc-2col .dr span{flex:1;padding:7px 9px;color:#33475f;word-break:break-all}
+@media(max-width:700px){.desc-2col{flex-direction:column}}
+
+/* 13.1 修正：强制两栏不溢出 */
+.desc-2col{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;width:100%!important;max-width:100%!important;gap:8px!important}
+.desc-2col .dcol{flex:none!important;width:100%!important;min-width:0!important;max-width:100%!important;overflow:hidden}
+.content{min-width:0}

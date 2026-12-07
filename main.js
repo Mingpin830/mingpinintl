@@ -49,8 +49,8 @@ const I18N={
   aboutTitle:'關於我們',aboutP1:'鳴品國際貿易有限公司為香港註冊的電信設備供應商，深耕傳統及現役網路設備的供應與持續支援，於中國大陸及香港設有倉庫。我們為營運商、系統整合商及經銷商提供全新與翻新電信及 IT 硬體，並協助採購客戶精準匹配指定型號、機況與交期。',
   aboutP2:'我們與營運商及終端用戶緊密合作，透過收購、重新部署、轉售與回收電信資產，延長既有網路的使用週期。此一循環模式不僅為客戶創造最大收益、降低營運成本，更協助機構實踐環境永續承諾。',
   aboutP3:'客戶網絡遍布全球，涵蓋大型跨國企業、固定與行動營運商、領先設備製造商，以及各地渠道合作夥伴。本網站所列品牌及商標均屬其各自權利人所有，僅用於識別及描述本公司供應的產品；本公司為獨立供應商，與相關權利人並無授權、贊助、認可或隸屬關係。',
-  regInfo:'註冊資訊',companyName:'公司名稱',companyVal:'鳴品國際貿易有限公司',mainBiz:'主要業務',mainBizVal:'電信與 IT 設備買賣',region:'所在地區',regionVal:'香港 / 中國大陸',condition:'狀態',conditionVal:'全新 / 翻新 / 原厂',
-  contactTitle:'聯絡我們',contactCompany:'鳴品國際貿易有限公司',contactAddr:'香港 · 中國大陸倉庫',contactEmailLabel:'查詢郵件',contactQuoteLabel:'索取報價',contactQuoteVal:'提供型號、料號與數量，我們將盡快回覆報價與庫存。',
+  regInfo:'公司詳情',companyName:'公司名稱',companyVal:'鳴品國際貿易有限公司',mainBiz:'主要業務',mainBizVal:'電信與 IT 設備買賣',region:'所在地區',regionVal:'香港 / 中國大陸',condition:'狀態',conditionVal:'全新 / 翻新 / 原厂',
+  contactTitle:'聯絡我們',contactCompany:'鳴品國際貿易有限公司',contactAddr:'香港新界葵涌葵昌路26-38號豪華工業大廈23樓A座06室',contactEmailLabel:'查詢郵件',contactQuoteLabel:'索取報價',contactQuoteVal:'提供型號、料號與數量，我們將盡快回覆報價與庫存。',
   detailDesc:'詳細描述',relatedTable:'相關產品',relatedFlow:'相關產品 · 流動瀏覽',
   colName:'產品名稱',colModel:'型號',colPn:'料號',partNoPrefix:'料號',
   spec_productName:'產品名稱',spec_partNo:'零件號',spec_frequency:'頻率',spec_model:'機型',spec_weight:'重量',spec_condition:'狀態',
@@ -81,7 +81,6 @@ const I18N={
   qfDone:'郵件客戶端已開啟，請檢查寄件內容後發送。',
   ctAddrL:'地址：',
   ctWorkL:'工作時間：',
-  ctWorkV:'08:30-17:30（北京時間）',
   ctTelL:'商務電話：',
   ctFaxL:'傳真：',
   ctPersonL:'聯絡人：',
@@ -97,10 +96,15 @@ const I18N={
   ctMsgTitle:'聯絡我們：請直接向我們發送您的咨詢',
   ctMsgPh:'請輸入您的咨詢內容...',
   ctSend:'立即聯繫',
+  ctContactWay:'聯絡方式',ctWorkL:'工作時間：',ctWorkV:'早上 9:00-19:00（北京時間）',
+  ctReplyL:'回覆：',ctReplyV:'我們會在24小時內回覆。',
+  founded:'成立年份',foundedVal:'2023年',equipTitle:'設備詳情',
+  dBrand:'品牌：',dName:'產品名稱：',dPN:'PN：',dFreq:'頻率：',dType:'類型：',dWeight:'重量：',dCond:'狀況：',
+  specModel:'型號：',specQty:'數量：',specQtyVal:'1 台',specPack:'包裝：',specPackVal:'標準包裝',specPrice:'價格：',specPriceVal:'索取報價',
   ctMailSubject:'聯絡我們 · 網站留言',
   sideEric:'愛立信 ERICSSON',
   sideSiem:'西門子 SIEMENS',
-  specHead:'產品規格',descTpl:(n,pn,model,freq)=>`${n}。料號 ${pn}，適用於 ${model}，頻率範圍 ${freq}。`
+  specHead:'產品規格',descTpl:(b,n,pn,f,t,w,c)=>`<div class="desc-2col"><div class="dcol"><div class="dr"><b>${T('dBrand')}</b><span>${b}</span></div><div class="dr"><b>${T('dName')}</b><span>${n}</span></div><div class="dr"><b>${T('dPN')}</b><span>${pn}</span></div><div class="dr"><b>${T('dFreq')}</b><span>${f}</span></div></div><div class="dcol"><div class="dr"><b>${T('dType')}</b><span>${t}</span></div><div class="dr"><b>${T('dWeight')}</b><span>${w}</span></div><div class="dr"><b>${T('dCond')}</b><span>${c}</span></div></div></div>`
  },
  en:{
   navHome:'Home',navAbout:'About Us',navProducts:'Products',navContact:'Contact Us',navQuote:'Request a Quote',
@@ -114,8 +118,8 @@ const I18N={
   aboutTitle:'About Us',aboutP1:'Mingpin International Trade Co., Limited is a Hong Kong-registered telecom equipment supplier with deep expertise in sourcing and supporting legacy and installed-base hardware. With warehouses in mainland China and Hong Kong, we supply new and refurbished telecom and IT equipment to carriers, system integrators and resellers — matching buyers to the exact models, conditions and lead times they need.',
   aboutP2:'Working hand in hand with operators and end users, we acquire, redeploy, resell and recycle telecom assets to extend the life of existing networks. This circular approach maximises returns, lowers operating costs and helps organisations honour their environmental commitments.',
   aboutP3:'Our customers span the globe — from multinational enterprises and fixed and mobile operators to leading equipment manufacturers and channel partners worldwide. All brand names and trademarks shown on this site remain the property of their respective owners and are used only to identify and describe the products we supply. We are an independent supplier and are not affiliated with, endorsed or sponsored by, or authorised by those owners.',
-  regInfo:'Registration',companyName:'Legal entity',companyVal:'Mingpin International Trade Co., Limited',mainBiz:'Business',mainBizVal:'Telecom & IT equipment trading',region:'Locations',regionVal:'Hong Kong / Mainland China',condition:'Condition',conditionVal:'New / refurbished / original',
-  contactTitle:'Contact Us',contactCompany:'Mingpin International Trade Co., Limited',contactAddr:'Hong Kong · Mainland China warehouses',contactEmailLabel:'Enquiries',contactQuoteLabel:'Request a Quote',contactQuoteVal:'Send us the model, part number and quantity; we will reply with pricing and stock shortly.',
+  regInfo:'Company Details',companyName:'Legal entity',companyVal:'Mingpin International Trade Co., Limited',mainBiz:'Business',mainBizVal:'Telecom & IT equipment trading',region:'Locations',regionVal:'Hong Kong / Mainland China',condition:'Condition',conditionVal:'New / refurbished / original',
+  contactTitle:'Contact Us',contactCompany:'Mingpin International Trade Co., Limited',contactAddr:'Room 06, Block A, 23/F, Hoover Ind. Bldg, 26-38 Kwai Cheong Rd, Kwai Chung, NT, Hong Kong',contactEmailLabel:'Enquiries',contactQuoteLabel:'Request a Quote',contactQuoteVal:'Send us the model, part number and quantity; we will reply with pricing and stock shortly.',
   detailDesc:'Detailed Description',relatedTable:'Related Products',relatedFlow:'Related Products · Slide View',
   colName:'Product',colModel:'Model',colPn:'Part No.',partNoPrefix:'P/N',
   spec_productName:'Product Name',spec_partNo:'Part No.',spec_frequency:'Frequency',spec_model:'Type',spec_weight:'Weight',spec_condition:'Condition',
@@ -146,7 +150,6 @@ const I18N={
   qfDone:'Your mail client has opened. Please review and send the message.',
   ctAddrL:'Address:',
   ctWorkL:'Working hours:',
-  ctWorkV:'08:30-17:30 (Beijing time)',
   ctTelL:'Business phone:',
   ctFaxL:'Fax:',
   ctPersonL:'Contact person:',
@@ -162,10 +165,15 @@ const I18N={
   ctMsgTitle:'Contact us: send us your enquiry directly',
   ctMsgPh:'Please enter your enquiry...',
   ctSend:'Send now',
+  ctContactWay:'Contact Details',ctWorkL:'Working hours:',ctWorkV:'9:00-19:00 daily (Beijing time)',
+  ctReplyL:'Reply:',ctReplyV:'We will reply within 24 hours.',
+  founded:'Founded',foundedVal:'2023',equipTitle:'Equipment Details',
+  dBrand:'Brand:',dName:'Product:',dPN:'PN:',dFreq:'Frequency:',dType:'Type:',dWeight:'Weight:',dCond:'Condition:',
+  specModel:'Model:',specQty:'Quantity:',specQtyVal:'1 unit',specPack:'Package:',specPackVal:'Standard packaging',specPrice:'Price:',specPriceVal:'Request a quote',
   ctMailSubject:'Contact Us · Website enquiry',
   sideEric:'Ericsson',
   sideSiem:'Siemens',
-  specHead:'Specifications',descTpl:(n,pn,model,freq)=>`${n}. Part number ${pn}, suitable for ${model}, frequency range ${freq}.`
+  specHead:'產品規格',descTpl:(b,n,pn,f,t,w,c)=>`<div class="desc-2col"><div class="dcol"><div class="dr"><b>${T('dBrand')}</b><span>${b}</span></div><div class="dr"><b>${T('dName')}</b><span>${n}</span></div><div class="dr"><b>${T('dPN')}</b><span>${pn}</span></div><div class="dr"><b>${T('dFreq')}</b><span>${f}</span></div></div><div class="dcol"><div class="dr"><b>${T('dType')}</b><span>${t}</span></div><div class="dr"><b>${T('dWeight')}</b><span>${w}</span></div><div class="dr"><b>${T('dCond')}</b><span>${c}</span></div></div></div>`
  }
 };
 let lang='zh', curView='home', activeBrand='所有產品', activeIdx=0;
@@ -211,6 +219,7 @@ const products=[
  {name:'HW OptiX OSN 3500 風扇',nameEn:'HW OptiX OSN 3500 Fan Module',pn:'03030KGH',brand:'華為 HW',fields:{'產品名稱':'HW OptiX OSN 3500 風扇模組','零件號':'03030KGH','頻率':'不適用','機型':'風扇模組','重量':'約1.2kg','狀態':'翻新'}}
 ];
 const pName=p=>lang==='en'?p.nameEn:p.name;
+const shortModel=p=>{const m=(p.name||'').match(/[A-Za-z0-9]+/g);return m?m[0]:p.pn;};
 
 const realImgs=[
  '/images/rru5904-02311uwh-side-refurbished-clean.png',
@@ -218,7 +227,7 @@ const realImgs=[
  '/images/pmu-wd2m1epm-2317275-front_clean.png',
  '/images/afmu-wd41afmu-03020hry-front_clean.png'
 ];
-const productImg=i=>`<img src="${realImgs[i%realImgs.length]}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(deviceSvg(${i}%5)))">`;
+const productImg=i=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[i%realImgs.length]}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(deviceSvg(${i}%5)))">`;
 
 /* ================= 視圖與語言 ================= */
 function viewPath(v,l){
@@ -251,6 +260,7 @@ function applyLang(){
   document.querySelectorAll('[data-i]').forEach(el=>el.textContent=T(el.dataset.i));
   document.querySelectorAll('[data-ip]').forEach(el=>el.placeholder=T(el.dataset.ip));
   document.querySelectorAll('[data-lang]').forEach(b=>b.textContent=lang==='zh'?'English':'繁體中文');
+  document.querySelectorAll('[data-logo]').forEach(el=>el.src=lang==='zh'?'/mingpin_logo_zh.png':'/mingpin_logo_en.png');
   drawBrands();drawGrid();initFeature();initRel();renderGuide();
   if(curView==='detail')openDetail(activeIdx,true);
 }
@@ -275,6 +285,15 @@ function drawGrid(){
   document.querySelectorAll('#grid .card').forEach(c=>c.onclick=()=>openDetail(+c.dataset.i));
 }
 
+
+/* ---------- 图片点击放大查看 ---------- */
+function zoomImg(el){
+  var ov=document.getElementById('imgZoom');
+  if(!ov){ov=document.createElement('div');ov.id='imgZoom';ov.className='img-zoom';ov.onclick=function(){this.classList.remove('on')};document.body.appendChild(ov)}
+  ov.innerHTML='<span class="iz-close">&times;</span><img src="'+el.src+'" alt="">';
+  ov.classList.add('on');
+}
+
 /* ================= 詳情頁 ================= */
 function openDetail(i,keepView){
   activeIdx=i;const p=products[i];
@@ -287,12 +306,16 @@ function openDetail(i,keepView){
     document.querySelectorAll('#thumbs div').forEach(x=>x.classList.remove('on'));d.classList.add('on');
     document.getElementById('bigpic').innerHTML=productImg(+d.dataset.k);
   });
-  document.getElementById('dspec').innerHTML=Object.entries(p.fields).map(([k,v])=>{
-      const val=(k==='產品名稱'&&lang==='en')?p.nameEn:trVal(v);
-      return `<tr><th>${T('spec_'+(k==='產品名稱'?'productName':k==='零件號'?'partNo':k==='頻率'?'frequency':k==='機型'?'model':k==='重量'?'weight':'condition'))}</th><td class="${k==='產品名稱'?'big':''}">${val}</td></tr>`;
-    }).join('');
-  document.getElementById('ddesc').textContent=T('descTpl')(pName(p),p.pn,trVal(p.fields['機型']),trVal(p.fields['頻率']));
-  document.getElementById('drel').innerHTML=products.filter((_,k)=>k!==i).slice(0,4).map(r=>`<tr><td>${pName(r)}</td><td>${pName(r).split(' ').pop()}</td><td>${r.pn}</td></tr>`).join('');
+  const specName=(lang==='en')?p.nameEn:trVal(p.fields['產品名稱']);
+  document.getElementById('dspec').innerHTML=
+    '<div class="spec-line big">'+specName+'</div>'+
+    '<div class="spec-line"><b>'+T('specModel')+'</b>'+shortModel(p)+'</div>'+
+    '<div class="spec-line"><b>'+T('specQty')+'</b>'+T('specQtyVal')+'</div>'+
+    '<div class="spec-line"><b>'+T('specPrice')+'</b>'+T('specPriceVal')+'</div>'+
+    '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
+  document.getElementById('ddesc').innerHTML=T('descTpl')(
+    trBrand(p.brand),pName(p),p.pn,trVal(p.fields['頻率']),trVal(p.fields['機型']),trVal(p.fields['重量']),trVal(p.fields['狀態']));
+  document.getElementById('dequip').innerHTML=[0,1].map(k=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[(i+k)%realImgs.length]}" alt="" loading="lazy">`).join('');
   if(!keepView)show('detail');
 }
 
