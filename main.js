@@ -229,7 +229,72 @@ const realImgs=[
  '/images/pmu-wd2m1epm-2317275-front_clean.png',
  '/images/afmu-wd41afmu-03020hry-front_clean.png'
 ];
-const productImg=i=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[i%realImgs.length]}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(deviceSvg(${i}%5)))">`;
+const productImg=i=>{var im=(products[i]&&products[i].images)||[];var src=im.length?im[0]:realImgs[i%realImgs.length];return `<img class="zoomable" onclick="zoomImg(this)" src="${src}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(deviceSvg(${i}%5)))">`};
+
+
+/* ===== CMS sync: load data/products.json edited by Pages CMS ===== */
+function cmsSpecValue(specs,zhLabel,enLabel,lang){
+  if(!Array.isArray(specs))return '';
+  for(var i=0;i<specs.length;i++){
+    var sp=specs[i]||{},l=sp.label||{},v=sp.value||{};
+    if((zhLabel&&l.zh===zhLabel)||(enLabel&&l.en===enLabel))return v[lang]||v.zh||v.en||'';
+  }
+  return '';
+}
+function cmsBrand(raw){
+  var b=String(raw.brand||raw.brandEn||'');
+  var map={'華為':'華為 HW','華為 HW':'華為 HW','Huawei':'華為 HW','中興':'中興','ZTE':'中興',
+    '愛立信':'ERICSSON','Ericsson':'ERICSSON','諾基亞':'諾基亞','Nokia':'諾基亞',
+    'Cisco':'Cisco','Dell':'Dell','H3C':'H3C','Lenovo':'Lenovo','Samsung':'Samsung',
+    'Micron':'Micron','SK hynix':'SK hynix'};
+  return map[b]||b;
+}
+function mapCmsProduct(raw){
+  var specs=raw.specs||[];
+  var nameZh=(raw.name&&raw.name.zh)||raw.model||raw.id||'';
+  var nameEn=(raw.name&&raw.name.en)||raw.model||nameZh;
+  var pn=cmsSpecValue(specs,'零件號','Part Number','zh')||raw.model||raw.id||'';
+  var fields={};
+  [['產品名稱','Product Name'],['零件號','Part Number'],['頻率','Frequency'],
+   ['機型','Model'],['重量','Weight'],['狀態','Condition']].forEach(function(pair){
+    var zh=cmsSpecValue(specs,pair[0],pair[1],'zh');
+    var en=cmsSpecValue(specs,pair[0],pair[1],'en');
+    if(pair[0]==='產品名稱'){zh=zh||nameZh;en=en||nameEn}
+    if(pair[0]==='零件號'){zh=zh||pn;en=en||pn}
+    if(pair[0]==='狀態'){zh=raw.condition||'翻新';en=raw.condition||'翻新'}
+    if(zh){fields[pair[0]]=zh;if(en&&en!==zh)VAL_EN[zh]=en}
+  });
+  var imgs=(raw.images||[]).filter(Boolean).map(function(u){return String(u).indexOf('/')===0?String(u):'/'+String(u)});
+  var brand=cmsBrand(raw);
+  if(!BRAND_EN[brand])BRAND_EN[brand]=raw.brandEn||brand;
+  return {name:nameZh,nameEn:nameEn,pn:pn,brand:brand,fields:fields,images:imgs,
+    id:raw.id,category:raw.category,model:raw.model,condition:raw.condition,stock:raw.stock,
+    priceOption:raw.priceOption,price:raw.price,sortOrder:raw.sortOrder||0,featured:!!raw.featured,
+    filterKey:raw.filterKey};
+}
+function rebuildCmsBrands(){
+  var counts={};
+  products.forEach(function(p){counts[p.brand]=(counts[p.brand]||0)+1});
+  brands.length=0;
+  brands.push(['所有產品',products.length]);
+  Object.keys(counts).forEach(function(b){brands.push([b,counts[b]])});
+}
+async function loadCmsProducts(){
+  try{
+    var res=await fetch('/data/products.json',{cache:'no-cache'});
+    if(!res.ok)return false;
+    var raw=await res.json();
+    if(!Array.isArray(raw)||!raw.length)return false;
+    raw.sort(function(a,b){return (Number(a.sortOrder)||0)-(Number(b.sortOrder)||0)});
+    var mapped=raw.map(mapCmsProduct);
+    products.length=0;
+    mapped.forEach(function(p){products.push(p)});
+    rebuildCmsBrands();
+    activeBrand='所有產品';
+    activeIdx=Math.max(0,Math.min(activeIdx,products.length-1));
+    return true;
+  }catch(e){console.warn('CMS products load failed, using built-in data',e);return false}
+}
 
 /* ================= 視圖與語言 ================= */
 function viewPath(v,l){
@@ -306,10 +371,11 @@ function openDetail(i,keepView){
   document.getElementById('dcrumbBrand').textContent=trBrand(p.brand);
   document.getElementById('dtitle').textContent=`${pName(p)} · ${p.pn}`;
   document.getElementById('bigpic').innerHTML=productImg(i);
-  document.getElementById('thumbs').innerHTML=[0,1,2,3].map(k=>`<div class="${k===0?'on':''}" data-k="${k}">${productImg((i+k)%products.length)}</div>`).join('');
+  var imgs=(p.images&&p.images.length)?p.images:[realImgs[i%realImgs.length]];
+  document.getElementById('thumbs').innerHTML=imgs.map((u,k)=>`<div class="${k===0?'on':''}" data-k="${k}"><img src="${u}" alt="" loading="lazy"></div>`).join('');
   document.querySelectorAll('#thumbs div').forEach(d=>d.onclick=()=>{
     document.querySelectorAll('#thumbs div').forEach(x=>x.classList.remove('on'));d.classList.add('on');
-    document.getElementById('bigpic').innerHTML=productImg(+d.dataset.k);
+    document.getElementById('bigpic').innerHTML=`<img class="zoomable" onclick="zoomImg(this)" src="${imgs[+d.dataset.k]}" alt="">`;
   });
   const specName=(lang==='en')?p.nameEn:trVal(p.fields['產品名稱']);
   document.getElementById('dspec').innerHTML=
@@ -320,7 +386,7 @@ function openDetail(i,keepView){
     '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
   document.getElementById('ddesc').innerHTML=T('descTpl')(
     trBrand(p.brand),pName(p),p.pn,trVal(p.fields['頻率']),trVal(p.fields['機型']),trVal(p.fields['重量']),trVal(p.fields['狀態']));
-  document.getElementById('dequip').innerHTML=[0].map(k=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[(i+k)%realImgs.length]}" alt="" loading="lazy">`).join('');
+  document.getElementById('dequip').innerHTML=imgs.map(u=>`<img class="zoomable" onclick="zoomImg(this)" src="${u}" alt="" loading="lazy">`).join('');
   if(!keepView)show('detail');
 }
 
@@ -487,7 +553,9 @@ function routeFromPath(){
   return v;
 }
 window.addEventListener('popstate',()=>{curView=routeFromPath();applyLang();show(curView,false)});
-stopFlows();
-curView=routeFromPath();
-applyLang();
-show(curView,false);
+loadCmsProducts().then(function(){
+  stopFlows();
+  curView=routeFromPath();
+  applyLang();
+  show(curView,false);
+});
