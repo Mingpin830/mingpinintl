@@ -95,18 +95,12 @@
         "value": {
           "zh": "SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
           "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
+     
         },
         "value": {
           "zh": "03022VHK",
           "en": "03022VHK"
-        }
-      }
+      
     ],
     "images": [
       "/images/产品图片/f60859ba-17b8-47c6-bb7a-c106b7d45674.png",
