@@ -98,7 +98,7 @@ const I18N={
   ctMsgPh:'請輸入您的咨詢內容...',
   ctSend:'立即聯繫',
   ctContactWay:'聯絡方式',ctWorkL:'工作時間：',ctWorkV:'早上 9:00-19:00（北京時間）',
-  ctReplyL:'回覆：',ctReplyV:'我們會在24小時內回覆。',
+  ctReplyL:'回覆：',ctReplyV:'我們會在24小時內回覆。',ctExtra1:'我們為香港註冊的獨立設備供應商，專注電信與 IT 設備供應。',ctExtra2:'庫存遍佈香港及中國大陸，可提供快速交付與技術支援。',
   founded:'成立年份',foundedVal:'2023年',equipTitle:'設備詳情',
   dBrand:'品牌：',dName:'產品名稱：',dPN:'PN：',dFreq:'頻率：',dType:'類型：',dWeight:'重量：',dCond:'狀況：',
   specModel:'型號：',specQty:'數量：',specQtyVal:'1 台',specPack:'包裝：',specPackVal:'標準包裝',specPrice:'價格：',specPriceVal:'索取報價',
@@ -168,7 +168,7 @@ const I18N={
   ctMsgPh:'Please enter your enquiry...',
   ctSend:'Send now',
   ctContactWay:'Contact Details',ctWorkL:'Working hours:',ctWorkV:'9:00-19:00 daily (Beijing time)',
-  ctReplyL:'Reply:',ctReplyV:'We will reply within 24 hours.',
+  ctReplyL:'Reply:',ctReplyV:'We will reply within 24 hours.',ctExtra1:'We are a Hong Kong-registered independent supplier focused on telecom and IT equipment.',ctExtra2:'Stock is held in Hong Kong and mainland China for fast delivery and technical support.',
   founded:'Founded',foundedVal:'2023',equipTitle:'Equipment Details',
   dBrand:'Brand:',dName:'Product:',dPN:'PN:',dFreq:'Frequency:',dType:'Type:',dWeight:'Weight:',dCond:'Condition:',
   specModel:'Model:',specQty:'Quantity:',specQtyVal:'1 unit',specPack:'Package:',specPackVal:'Standard packaging',specPrice:'Price:',specPriceVal:'Request a quote',
@@ -283,7 +283,7 @@ function drawBrands(){
 function drawGrid(){
   const list=products.filter(p=>activeBrand==='所有產品'||p.brand===activeBrand);
   document.getElementById('cnt').textContent=list.length;
-  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div><div class="price-line">${T('specPrice')}<a href="#" class="q-price" data-go="quote">${T('specPriceVal')}</a></div><div class="act">${T('viewMore')} ›</div></div>`).join('');
+  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="info"><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div></div><div class="act">${T('viewMore')} ›</div></div>`).join('');
   document.querySelectorAll('#grid .card').forEach(c=>c.onclick=e=>{
     if(e.target.closest('.q-price')){e.preventDefault();show('quote');return}
     openDetail(+c.dataset.i)
@@ -320,7 +320,7 @@ function openDetail(i,keepView){
     '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
   document.getElementById('ddesc').innerHTML=T('descTpl')(
     trBrand(p.brand),pName(p),p.pn,trVal(p.fields['頻率']),trVal(p.fields['機型']),trVal(p.fields['重量']),trVal(p.fields['狀態']));
-  document.getElementById('dequip').innerHTML=[0,1].map(k=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[(i+k)%realImgs.length]}" alt="" loading="lazy">`).join('');
+  document.getElementById('dequip').innerHTML=[0].map(k=>`<img class="zoomable" onclick="zoomImg(this)" src="${realImgs[(i+k)%realImgs.length]}" alt="" loading="lazy">`).join('');
   if(!keepView)show('detail');
 }
 

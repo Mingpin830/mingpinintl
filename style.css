@@ -530,3 +530,56 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 .about-p3row .about-global span{display:none!important}
 @media(max-width:900px){.why-list{grid-template-columns:1fr}.ct-message{width:100%!important}}
 @media(max-width:760px){.detail-top{grid-template-columns:1fr!important}.sk-contact-layout{grid-template-columns:1fr!important}}
+
+/* ============================================================
+   13.3 依 2026-12-07 第二輪截圖標註調整
+   ① 產品列表：卡片改「上圖 → 2~3行說明 → 膠囊查看更多」排列（參考剪貼板樣式）
+   ② 詳情頁：主圖加線框、兩處分隔線、設備圖只放一張、相關產品改淺藍底
+   ③ 聯絡頁：聯絡方式卡淺藍底、三處標籤文字加粗、公司資訊加兩句並去框外白底
+   ============================================================ */
+.grid{gap:12px!important}
+.card{border:1px solid #e6ebf2!important;border-radius:4px!important;padding:8px!important;box-shadow:0 1px 3px rgba(16,42,78,.06)!important;display:flex;flex-direction:column}
+.card:hover{border-color:#c9d8ea!important;box-shadow:0 3px 10px rgba(16,42,78,.1)!important}
+.card .pic{height:150px!important;background:#fff!important;border:0!important;margin-bottom:6px!important}
+.card .pic img{max-width:100%!important;max-height:100%!important;object-fit:contain!important}
+.card .info{flex:1;min-height:66px}
+.card .name{height:auto!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4!important;font-size:11px!important;text-align:left!important}
+.card .pn,.card .price-line{text-align:left!important;font-size:10px!important}
+.card .act{display:block!important;width:fit-content;margin:8px auto 2px!important;padding:3px 14px!important;border:1px solid #cbd5e1!important;border-radius:12px!important;background:#fff!important;color:#555!important;font-size:10px!important}
+
+/* 詳情頁：圖片線框 + 分隔線 + 單圖 + 淺藍相關產品 */
+.detail-top>div:first-child{border:1px solid #d7e3f2!important;padding:8px!important;border-radius:3px!important;margin-left:0!important}
+.bigpic{border:1px solid #d7e3f2!important;background:#fff!important}
+.thumbs div{border:1px solid #d7e3f2!important}
+.thumbs div.on{outline:2px solid #9dbce3!important;border-color:#9dbce3!important}
+.detail-top{border-top:0!important;border-bottom:1px dashed #9dbce3!important;padding-bottom:10px!important;margin-bottom:10px!important}
+.equip-pics{border-bottom:1px dashed #9dbce3!important;padding-bottom:10px!important;margin-bottom:10px!important}
+.equip-pics img{max-width:760px!important}
+.rel-flow .rf-body{background:#f6faff!important;border:1px solid #d7e7fb!important;border-radius:3px!important}
+.rf-card{background:#eef5ff!important;border:1px solid #d7e7fb!important;border-radius:3px!important}
+.rf-card .img{background:#eef5ff!important}
+.rf-card .more{background:#fff!important;border:1px solid #cbd5e1!important;border-radius:12px!important;color:#555!important}
+
+/* 聯絡頁：淺藍聯絡卡 + 三處標籤加粗 + 公司區兩句與去白底 */
+.sk-contact-side,.ct-person{background:#eaf3ff!important;border:1px solid #d7e7fb!important}
+.ct-person .ct-info b,.ct-company .ct-info b{font-weight:700!important;color:#33475f!important}
+.ct-subject label,.ct-content-label{font-weight:700!important;color:#33475f!important}
+.sk-contact-main{background:transparent!important}
+.ct-company{background:#fff!important;width:fit-content!important;max-width:100%!important;min-width:420px!important;padding:12px 16px!important;border:1px solid #e6ebf2!important}
+.ct-extra{font-size:11px;line-height:1.8;color:#55657a;margin-top:4px}
+@media(max-width:760px){.ct-company{min-width:0!important}}
+
+/* ============================================================
+   13.4 依 2026-12-07 第三輪截圖標註修正
+   ① 產品列表：刪除「共 N 個產品」計數文字與每張卡片的價格／索取報價行；圖片區改回淺灰底
+   ② 詳情頁：兩處分隔線改實線；內容區再拓寬
+   ③ 聯絡頁：握手橫幅下移約 5CM；公司名稱加淺藍底；刪除兩句新增簡介文字（HTML 已移除）
+   ============================================================ */
+.toolbar>span:first-child{display:none!important}
+.card .price-line{display:none!important}
+.card .pic{background:#f7f9fc!important}
+.detail-top{border-bottom:1px solid #9dbce3!important}
+.equip-pics{border-bottom:1px solid #9dbce3!important}
+#v-detail .sk-main{grid-template-columns:190px 1fr!important;gap:20px!important}
+.contact-banner{margin-top:38px!important}
+.ct-company .ct-company-title{background:#eaf3ff!important;padding:6px 10px!important;border-radius:2px!important;margin-bottom:10px!important}
