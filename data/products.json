@@ -1,5 +1,4 @@
 [
-  {
     "id": "MP-TX-1001",
     "category": "電信設備",
     "brand": "華為",
@@ -17,7 +16,6 @@
         "label": {
           "zh": "產品名稱",
           "en": "Product Name"
-        },
         "value": {
           "zh": "華為 RRU5904 射頻拉遠單元",
           "en": "Huawei RRU5904 Remote Radio Unit"
@@ -27,7 +25,6 @@
         "label": {
           "zh": "零件號",
           "en": "Part Number"
-        },
         "value": {
           "zh": "02311UWH",
           "en": "02311UWH"
@@ -37,7 +34,6 @@
         "label": {
           "zh": "頻率",
           "en": "Frequency"
-        },
         "value": {
           "zh": "1800MHz（多模 GSM / LTE FDD）",
           "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
@@ -47,7 +43,6 @@
         "label": {
           "zh": "類型",
           "en": "Type"
-        },
         "value": {
           "zh": "4T4R（4×60W）",
           "en": "4T4R (4×60W)"
@@ -91,7 +86,6 @@
         "label": {
           "zh": "產品名稱",
           "en": "Product Name"
-        },
         "value": {
           "zh": "SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
           "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
@@ -129,7 +123,6 @@
         "label": {
           "zh": "產品名稱",
           "en": "Product Name"
-        },
         "value": {
           "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）",
           "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)"
@@ -139,22 +132,13 @@
         "label": {
           "zh": "零件號",
           "en": "Part Number"
-        },
         "value": {
           "zh": "02317275",
           "en": "02317275"
         }
       },
       {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "2.6 kg",
-          "en": "Approx. 0.5kg (estimate, verify before shipping)"
-        }
-      }
+       
     ],
     "images": [
       "/images/产品图片/pum.png"
@@ -182,7 +166,6 @@
         "label": {
           "zh": "產品名稱",
           "en": "Product Name"
-        },
         "value": {
           "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）",
           "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
@@ -192,23 +175,13 @@
         "label": {
           "zh": "零件號",
           "en": "Part Number"
-        },
         "value": {
           "zh": "03020HRY",
           "en": "03020HRY"
         }
       },
       {
-        "label": {
-          "zh": "頻率",
-          "en": "Frequency"
-        },
-        "value": {
-          "zh": "不適用（機櫃監控模組）",
-          "en": "N/A (cabinet monitoring module)"
-        }
-      },
-      {
+      
         "label": {
           "zh": "類型",
           "en": "Type"
@@ -216,16 +189,7 @@
         "value": {
           "zh": "濾波器監控單元（AFMU）",
           "en": "Filter Monitor Unit (AFMU)"
-        }
-      },
-      {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "",
-          "en": "Approx. 0.5kg (estimate, verify before shipping)"
+       
         }
       }
     ],
