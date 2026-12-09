@@ -9,28 +9,18 @@
     "condition": "翻新",
     "stock": "有現貨",
     "name": {
-      "zh": "RRU5904 Remote Radio Unit",
+      "zh": "多模式 1800MHz（4*60W）RRU5904 -48V WD5MERUMH30 02311UWH",
       "en": "Huawei RRU5904 Remote Radio Unit"
     },
     "specs": [
       {
         "label": {
-          "zh": "產品名稱",
+          "zh": "零件号",
           "en": "Product Name"
         },
         "value": {
-          "zh": "華為 RRU5904 射頻拉遠單元",
-          "en": "Huawei RRU5904 Remote Radio Unit"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        },
-        "value": {
           "zh": "02311UWH",
-          "en": "02311UWH"
+          "en": "Huawei RRU5904 Remote Radio Unit"
         }
       },
       {
@@ -51,16 +41,6 @@
         "value": {
           "zh": "4T4R（4×60W）",
           "en": "4T4R (4×60W)"
-        }
-      },
-      {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "約18kg",
-          "en": "Approx. 18kg"
         }
       }
     ],
