@@ -59,7 +59,7 @@ const I18N={
   cpIconsTxt:'郵箱 / 微信 / WhatsApp',
   sideProductsTitle:'產品分類',
   sideAll:'所有產品',
-  sideHW:'華為 HW',
+  sideHW:'華為',
   sideNokia:'諾基亞 Nokia',
   sideZTE:'中興 ZTE',
   sideALU:'阿爾卡特朗訊',
@@ -129,7 +129,7 @@ const I18N={
   cpIconsTxt:'Email / WeChat / WhatsApp',
   sideProductsTitle:'Product Categories',
   sideAll:'All Products',
-  sideHW:'Huawei HW',
+  sideHW:'Huawei',
   sideNokia:'Nokia',
   sideZTE:'ZTE',
   sideALU:'Alcatel-Lucent',
@@ -181,7 +181,7 @@ const I18N={
 let lang='zh', curView='home', activeBrand='所有產品', activeIdx=0;
 const T=k=>I18N[lang][k]!==undefined?I18N[lang][k]:I18N.zh[k];
 
-const BRAND_EN={'所有產品':'All Products','華為 HW':'Huawei HW','諾基亞':'Nokia','中興':'ZTE','阿爾卡特朗訊':'Alcatel-Lucent','馬可尼':'Marconi'};
+const BRAND_EN={'所有產品':'All Products','華為':'Huawei','愛立信':'Ericsson','諾基亞':'Nokia','中興':'ZTE','阿爾卡特朗訊':'Alcatel-Lucent','馬可尼':'Marconi'};
 const trBrand=b=>lang==='en'?(BRAND_EN[b]||b):b;
 const VAL_EN={
  '不適用':'N/A','不適用（電源監控模組）':'N/A (power monitoring module)','不適用（濾波器監控模組）':'N/A (filter monitoring module)','不適用（機櫃監控模組）':'N/A (cabinet monitoring module)',
@@ -205,20 +205,20 @@ ${Array.from({length:11},(_,i)=>`<line x1="${28+i*6.2}" y1="22" x2="${28+i*6.2}"
 <rect x="82" y="26" width="10" height="6" fill="#8fc46a"/><rect x="82" y="36" width="10" height="4" fill="#e2b661"/>
 <text x="34" y="45" font-size="7" fill="#6d7683" font-family="Arial">HUAWEI</text></svg>`;
 
-const brands=[['所有產品',553],['ERICSSON',446],['諾基亞',320],['華為 HW',553],['中興',107],['NEC',174],['阿爾卡特朗訊',315],['馬可尼',47],['SEEKER',195],['Infinera',31],['Nortel',5],['CIENA',23],['Fibercore',38],['Delta',1],['OTN',1]];
+const brands=[['所有產品',0],['愛立信',0],['華為',0]];
 const products=[
- {name:'RRU5904 Remote Radio Unit',nameEn:'RRU5904 Remote Radio Unit',pn:'02311UWH',brand:'華為 HW',fields:{'產品名稱':'華為 RRU5904 射頻拉遠單元','零件號':'02311UWH','頻率':'1800MHz（多模 GSM / LTE FDD）','機型':'4T4R（4×60W）','重量':'約18kg','狀態':'翻新'}},
- {name:'華為 SL91ISM6 萬能雙中頻板',nameEn:'Huawei SL91ISM6 Universal Dual IF Board',pn:'03022VHK',brand:'華為 HW',fields:{'產品名稱':'華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）','零件號':'03022VHK','頻率':'中頻處理板（RTN 950 系統）','機型':'IDU 萬能雙中頻板','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
- {name:'華為 WD2M1EPM 電源系統監控模組',nameEn:'Huawei WD2M1EPM Power Monitoring Module',pn:'02317275',brand:'華為 HW',fields:{'產品名稱':'華為 WD2M1EPM 電源系統監控模組（PMU）','零件號':'02317275','頻率':'不適用（電源監控模組）','機型':'電源系統監控模組（PMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
- {name:'華為 WD41AFMU 濾波器監控單元',nameEn:'Huawei WD41AFMU Filter Monitoring Unit',pn:'03020HRY',brand:'華為 HW',fields:{'產品名稱':'華為 WD41AFMU 濾波器監控單元（AFMU）','零件號':'03020HRY','頻率':'不適用（機櫃監控模組）','機型':'濾波器監控單元（AFMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
- {name:'HW RRU5513 02312XPF 多模 B1B3',nameEn:'HW RRU5513 02312XPF Multi-mode B1B3',pn:'02312XPF',brand:'華為 HW',fields:{'產品名稱':'HW RRU5513 多模 B1B3','零件號':'02312XPF','頻率':'4T4R','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
- {name:'HW RRU5308 適用於 LTE 800MHz',nameEn:'HW RRU5308 for LTE 800MHz',pn:'02313LNA',brand:'華為 HW',fields:{'產品名稱':'HW RRU5308 適用於 LTE 800MHz','零件號':'02313LNA','頻率':'800MHz','機型':'遠端射頻單元','重量':'約16kg','狀態':'翻新'}},
- {name:'RRU3258 02312QFS LTE TDD',nameEn:'RRU3258 02312QFS LTE TDD',pn:'02312QFS',brand:'華為 HW',fields:{'產品名稱':'RRU3258 02312QFS（88, 2T2R）','零件號':'02312QFS','頻率':'2600MHz','機型':'LTE TDD','重量':'約14kg','狀態':'翻新'}},
- {name:'HW SMLU11C 02312LSH 光模組',nameEn:'HW SMLU11C 02312LSH Optical Module',pn:'02312LSH',brand:'華為 HW',fields:{'產品名稱':'HW SMLU11C 射頻電纜監控模組','零件號':'02312LSH','頻率':'不適用','機型':'監控模組','重量':'約0.3kg','狀態':'翻新'}},
- {name:'LTE 2600MHz（4X40W）RRU5531',nameEn:'LTE 2600MHz (4x40W) RRU5531',pn:'02312LR',brand:'華為 HW',fields:{'產品名稱':'硬件 RRU5531','零件號':'02312LR','頻率':'2600MHz（4X40W）','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
- {name:'HW RRU5507 WD2MZAANHBD',nameEn:'HW RRU5507 WD2MZAANHBD',pn:'02311SNY',brand:'華為 HW',fields:{'產品名稱':'HW RRU5507, WD2MZAANHBD, 02311SNY, TX1805-1880MHz-fx','零件號':'02311SNY','頻率':'1805-1880MHz / 1710-1785MHz','機型':'4T4R 40W','重量':'約18kg','狀態':'翻新'}},
- {name:'HW OptiX OSN 1500 板卡',nameEn:'HW OptiX OSN 1500 Board',pn:'03030NAB',brand:'華為 HW',fields:{'產品名稱':'HW OptiX OSN 1500 光傳輸板卡','零件號':'03030NAB','頻率':'不適用','機型':'SDH 板卡','重量':'約0.6kg','狀態':'翻新'}},
- {name:'HW OptiX OSN 3500 風扇',nameEn:'HW OptiX OSN 3500 Fan Module',pn:'03030KGH',brand:'華為 HW',fields:{'產品名稱':'HW OptiX OSN 3500 風扇模組','零件號':'03030KGH','頻率':'不適用','機型':'風扇模組','重量':'約1.2kg','狀態':'翻新'}}
+ {name:'RRU5904 Remote Radio Unit',nameEn:'RRU5904 Remote Radio Unit',pn:'02311UWH',brand:'華為',fields:{'產品名稱':'華為 RRU5904 射頻拉遠單元','零件號':'02311UWH','頻率':'1800MHz（多模 GSM / LTE FDD）','機型':'4T4R（4×60W）','重量':'約18kg','狀態':'翻新'}},
+ {name:'華為 SL91ISM6 萬能雙中頻板',nameEn:'Huawei SL91ISM6 Universal Dual IF Board',pn:'03022VHK',brand:'華為',fields:{'產品名稱':'華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）','零件號':'03022VHK','頻率':'中頻處理板（RTN 950 系統）','機型':'IDU 萬能雙中頻板','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'華為 WD2M1EPM 電源系統監控模組',nameEn:'Huawei WD2M1EPM Power Monitoring Module',pn:'02317275',brand:'華為',fields:{'產品名稱':'華為 WD2M1EPM 電源系統監控模組（PMU）','零件號':'02317275','頻率':'不適用（電源監控模組）','機型':'電源系統監控模組（PMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'華為 WD41AFMU 濾波器監控單元',nameEn:'Huawei WD41AFMU Filter Monitoring Unit',pn:'03020HRY',brand:'華為',fields:{'產品名稱':'華為 WD41AFMU 濾波器監控單元（AFMU）','零件號':'03020HRY','頻率':'不適用（機櫃監控模組）','機型':'濾波器監控單元（AFMU）','重量':'約0.5kg（暫估，出貨前實測）','狀態':'翻新'}},
+ {name:'HW RRU5513 02312XPF 多模 B1B3',nameEn:'HW RRU5513 02312XPF Multi-mode B1B3',pn:'02312XPF',brand:'華為',fields:{'產品名稱':'HW RRU5513 多模 B1B3','零件號':'02312XPF','頻率':'4T4R','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW RRU5308 適用於 LTE 800MHz',nameEn:'HW RRU5308 for LTE 800MHz',pn:'02313LNA',brand:'華為',fields:{'產品名稱':'HW RRU5308 適用於 LTE 800MHz','零件號':'02313LNA','頻率':'800MHz','機型':'遠端射頻單元','重量':'約16kg','狀態':'翻新'}},
+ {name:'RRU3258 02312QFS LTE TDD',nameEn:'RRU3258 02312QFS LTE TDD',pn:'02312QFS',brand:'華為',fields:{'產品名稱':'RRU3258 02312QFS（88, 2T2R）','零件號':'02312QFS','頻率':'2600MHz','機型':'LTE TDD','重量':'約14kg','狀態':'翻新'}},
+ {name:'HW SMLU11C 02312LSH 光模組',nameEn:'HW SMLU11C 02312LSH Optical Module',pn:'02312LSH',brand:'華為',fields:{'產品名稱':'HW SMLU11C 射頻電纜監控模組','零件號':'02312LSH','頻率':'不適用','機型':'監控模組','重量':'約0.3kg','狀態':'翻新'}},
+ {name:'LTE 2600MHz（4X40W）RRU5531',nameEn:'LTE 2600MHz (4x40W) RRU5531',pn:'02312LR',brand:'華為',fields:{'產品名稱':'硬件 RRU5531','零件號':'02312LR','頻率':'2600MHz（4X40W）','機型':'遠端射頻單元','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW RRU5507 WD2MZAANHBD',nameEn:'HW RRU5507 WD2MZAANHBD',pn:'02311SNY',brand:'華為',fields:{'產品名稱':'HW RRU5507, WD2MZAANHBD, 02311SNY, TX1805-1880MHz-fx','零件號':'02311SNY','頻率':'1805-1880MHz / 1710-1785MHz','機型':'4T4R 40W','重量':'約18kg','狀態':'翻新'}},
+ {name:'HW OptiX OSN 1500 板卡',nameEn:'HW OptiX OSN 1500 Board',pn:'03030NAB',brand:'華為',fields:{'產品名稱':'HW OptiX OSN 1500 光傳輸板卡','零件號':'03030NAB','頻率':'不適用','機型':'SDH 板卡','重量':'約0.6kg','狀態':'翻新'}},
+ {name:'HW OptiX OSN 3500 風扇',nameEn:'HW OptiX OSN 3500 Fan Module',pn:'03030KGH',brand:'華為',fields:{'產品名稱':'HW OptiX OSN 3500 風扇模組','零件號':'03030KGH','頻率':'不適用','機型':'風扇模組','重量':'約1.2kg','狀態':'翻新'}}
 ];
 const pName=p=>lang==='en'?p.nameEn:p.name;
 const shortModel=p=>{const m=(p.name||'').match(/[A-Za-z0-9]+/g);return m?m[0]:p.pn;};
@@ -243,8 +243,8 @@ function cmsSpecValue(specs,zhLabel,enLabel,lang){
 }
 function cmsBrand(raw){
   var b=String(raw.brand||raw.brandEn||'');
-  var map={'華為':'華為 HW','華為 HW':'華為 HW','Huawei':'華為 HW','中興':'中興','ZTE':'中興',
-    '愛立信':'ERICSSON','Ericsson':'ERICSSON','諾基亞':'諾基亞','Nokia':'諾基亞',
+  var map={'華為':'華為','華為 HW':'華為','Huawei':'華為','中興':'中興','ZTE':'中興',
+    '愛立信':'愛立信','Ericsson':'愛立信','諾基亞':'諾基亞','Nokia':'諾基亞',
     'Cisco':'Cisco','Dell':'Dell','H3C':'H3C','Lenovo':'Lenovo','Samsung':'Samsung',
     'Micron':'Micron','SK hynix':'SK hynix'};
   return map[b]||b;
@@ -259,6 +259,7 @@ function mapCmsProduct(raw){
    ['機型','Model'],['重量','Weight'],['狀態','Condition']].forEach(function(pair){
     var zh=cmsSpecValue(specs,pair[0],pair[1],'zh');
     var en=cmsSpecValue(specs,pair[0],pair[1],'en');
+    if(pair[0]==='機型'){zh=zh||cmsSpecValue(specs,'類型','Type','zh');en=en||cmsSpecValue(specs,'類型','Type','en')}
     if(pair[0]==='產品名稱'){zh=zh||nameZh;en=en||nameEn}
     if(pair[0]==='零件號'){zh=zh||pn;en=en||pn}
     if(pair[0]==='狀態'){zh=raw.condition||'翻新';en=raw.condition||'翻新'}
@@ -336,7 +337,7 @@ function applyLang(){
 function drawBrands(){
   const html=brands.map(([b,n])=>{
     const key=b===activeBrand?' class="on"':'';
-    return `<li><a href="#" data-b="${b}"${key}>${trBrand(b)} <span>(${n})</span></a></li>`;
+    return `<li><a href="#" data-b="${b}"${key}>${trBrand(b)}</a></li>`;
   }).join('');
   ['brandList','brandList2'].forEach(id=>{
     const el=document.getElementById(id);if(!el)return;el.innerHTML=html;
