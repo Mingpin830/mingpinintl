@@ -170,7 +170,7 @@
           "en": "Product Name"
         },
         "value": {
-          "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）",
+          "zh": "WD41AFMU 濾波器監控單元（AFMU）",
           "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
         }
       },
@@ -186,32 +186,12 @@
       },
       {
         "label": {
-          "zh": "頻率",
-          "en": "Frequency"
-        },
-        "value": {
-          "zh": "不適用（機櫃監控模組）",
-          "en": "N/A (cabinet monitoring module)"
-        }
-      },
-      {
-        "label": {
           "zh": "類型",
           "en": "Type"
         },
         "value": {
           "zh": "濾波器監控單元（AFMU）",
           "en": "Filter Monitor Unit (AFMU)"
-        }
-      },
-      {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "",
-          "en": "Approx. 0.5kg (estimate, verify before shipping)"
         }
       }
     ],
@@ -225,10 +205,35 @@
   },
   {
     "name": {
-      "zh": "原裝愛立信 Radio 2217 B20 KRC 161 549/1 射頻拉遠單元｜Band 20 800MHz 2T2R 2×40W −48VDC",
+      "zh": "原裝愛立信 Radio 2217 B20 KRC 161 549/1  ",
       "en": "Original Ericsson Radio 2217 B20 KRC 161 549/1 Remote Radio Unit | Band 20 800MHz 2T2R 2x40W -48VDC"
     },
-    "specs": [],
+    "specs": [
+      {
+        "label": {
+          "zh": "頻段"
+        },
+        "value": {
+          "zh": " KRC 161 549/1"
+        }
+      },
+      {
+        "label": {
+          "zh": "通道"
+        },
+        "value": {
+          "zh": "2T2R"
+        }
+      },
+      {
+        "label": {
+          "zh": "功率"
+        },
+        "value": {
+          "zh": "2×40W"
+        }
+      }
+    ],
     "images": [
       "/images/产品图片/Ericsson 产品/ericsson-radio-2217-b20-2.jpg"
     ],
@@ -237,6 +242,7 @@
     "category": "電信設備",
     "brand": "愛立信",
     "brandEn": "Ericsson",
-    "model": "KRC 161 549/1"
+    "model": "KRC 161 549/1",
+    "filterKey": "原裝愛立信 Radio 2217 B20 KRC 161 549/1  "
   }
 ]
