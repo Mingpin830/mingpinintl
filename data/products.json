@@ -1,202 +1,659 @@
 [
-    "id": "MP-TX-1001",
-    "category": "電信設備",
-    "brand": "華為",
-    "brandEn": "Huawei",
-    "filterKey": "RRU5904",
-    "model": "RRU5904 Remote Radio Unit",
-    "condition": "翻新",
-    "stock": "有現貨",
-    "name": {
-      "zh": "RRU5904 Remote Radio Unit",
-      "en": "Huawei RRU5904 Remote Radio Unit"
-    },
-    "specs": [
-      {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        "value": {
-          "zh": "華為 RRU5904 射頻拉遠單元",
-          "en": "Huawei RRU5904 Remote Radio Unit"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        "value": {
-          "zh": "02311UWH",
-          "en": "02311UWH"
-        }
-      },
-      {
-        "label": {
-          "zh": "頻率",
-          "en": "Frequency"
-        "value": {
-          "zh": "1800MHz（多模 GSM / LTE FDD）",
-          "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
-        }
-      },
-      {
-        "label": {
-          "zh": "類型",
-          "en": "Type"
-        "value": {
-          "zh": "4T4R（4×60W）",
-          "en": "4T4R (4×60W)"
-        }
-      },
-      {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "約18kg",
-          "en": "Approx. 18kg"
-        }
-      }
-    ],
-    "images": [
-      "/images/rru5904-02311uwh-side-refurbished-clean.png",
-      "/images/rru5904-02311uwh-front-refurbished-clean.png"
-    ],
-    "priceOption": "可面議",
-    "price": "可面議",
-    "featured": false,
-    "sortOrder": 1
+ {
+  "id": "MP-TX-1001",
+  "category": "電信設備",
+  "brand": "華為",
+  "brandEn": "Huawei",
+  "filterKey": "RRU5904",
+  "model": "RRU5904 Remote Radio Unit",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "RRU5904 Remote Radio Unit",
+   "en": "Huawei RRU5904 Remote Radio Unit"
   },
-  {
-    "id": "MP-TX-1002",
-    "category": "電信設備",
-    "brand": "華為",
-    "brandEn": "Huawei",
-    "filterKey": "RTN950",
-    "model": "03022VHK",
-    "condition": "翻新",
-    "stock": "有現貨",
-    "name": {
-      "zh": "多功能雙中頻板（ISM6，型號 SL91ISM6，適用 OptiX RTN 950 室內單元）",
-      "en": "Huawei SL91ISM6 Versatile Dual IF Board"
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
     },
-    "specs": [
-      {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        "value": {
-          "zh": "SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
-          "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
-     
-        },
-        "value": {
-          "zh": "03022VHK",
-          "en": "03022VHK"
-      
-    ],
-    "images": [
-      "/images/产品图片/f60859ba-17b8-47c6-bb7a-c106b7d45674.png",
-      "/images/产品图片/396293e4-63f0-43b2-80c4-91613dbfe60a.png"
-    ],
-    "priceOption": "可面議",
-    "price": "可面議",
-    "featured": false,
-    "sortOrder": 2
+    "value": {
+     "zh": "華為 RRU5904 射頻拉遠單元",
+     "en": "Huawei RRU5904 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "02311UWH",
+     "en": "02311UWH"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "1800MHz（多模 GSM / LTE FDD）",
+     "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
+    }
+   },
+   {
+    "label": {
+     "zh": "類型",
+     "en": "Type"
+    },
+    "value": {
+     "zh": "4T4R（4×60W）",
+     "en": "4T4R (4×60W)"
+    }
+   },
+   {
+    "label": {
+     "zh": "重量",
+     "en": "Weight"
+    },
+    "value": {
+     "zh": "約18kg",
+     "en": "Approx. 18kg"
+    }
+   }
+  ],
+  "images": [
+   "/images/rru5904-02311uwh-side-refurbished-clean.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 1
+ },
+ {
+  "id": "MP-TX-1002",
+  "category": "電信設備",
+  "brand": "華為",
+  "brandEn": "Huawei",
+  "filterKey": "RTN950",
+  "model": "SL91ISM6 Versatile Dual IF Board",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "華為 SL91ISM6 萬能雙中頻板",
+   "en": "Huawei SL91ISM6 Versatile Dual IF Board"
   },
-  {
-    "id": "MP-TX-1003",
-    "category": "電信設備",
-    "brand": "華為",
-    "brandEn": "Huawei",
-    "filterKey": "PMU",
-    "model": "WD2M1EPM Power System Monitor Module",
-    "condition": "翻新",
-    "stock": "有現貨",
-    "name": {
-      "zh": "PMU 電源系統監控模組（PMU 01B 插板，型號 WD2M1EPM）",
-      "en": "Huawei WD2M1EPM Power System Monitor Module"
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
     },
-    "specs": [
-      {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        "value": {
-          "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）",
-          "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        "value": {
-          "zh": "02317275",
-          "en": "02317275"
-        }
-      },
-      {
-       
-    ],
-    "images": [
-      "/images/产品图片/pum.png"
-    ],
-    "priceOption": "可面議",
-    "price": "可面議",
-    "featured": false,
-    "sortOrder": 3
+    "value": {
+     "zh": "華為 SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
+     "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "03022VHK",
+     "en": "03022VHK"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "中頻處理板（RTN 950 系統）",
+     "en": "IF processing board (for RTN 950 system)"
+    }
+   },
+   {
+    "label": {
+     "zh": "類型",
+     "en": "Type"
+    },
+    "value": {
+     "zh": "IDU 萬能雙中頻板",
+     "en": "IDU Versatile Dual IF Board"
+    }
+   },
+   {
+    "label": {
+     "zh": "重量",
+     "en": "Weight"
+    },
+    "value": {
+     "zh": "約0.5kg（暫估，出貨前實測）",
+     "en": "Approx. 0.5kg (estimate, verify before shipping)"
+    }
+   }
+  ],
+  "images": [
+   "/images/ismb-rtn950-03022vhk-front_clean.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 2
+ },
+ {
+  "id": "MP-TX-1003",
+  "category": "電信設備",
+  "brand": "華為",
+  "brandEn": "Huawei",
+  "filterKey": "PMU",
+  "model": "WD2M1EPM Power System Monitor Module",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "華為 WD2M1EPM 電源系統監控模組",
+   "en": "Huawei WD2M1EPM Power System Monitor Module"
   },
-  {
-    "id": "MP-TX-1004",
-    "category": "電信設備",
-    "brand": "華為",
-    "brandEn": "Huawei",
-    "filterKey": "AFMU",
-    "model": "WD41AFMU Filter Monitor Unit",
-    "condition": "翻新",
-    "stock": "有現貨",
-    "name": {
-      "zh": "華為 WD41AFMU 濾波器監控單元",
-      "en": "Huawei WD41AFMU Filter Monitor Unit"
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
     },
-    "specs": [
-      {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        "value": {
-          "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）",
-          "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
-        }
-      },
-      {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        "value": {
-          "zh": "03020HRY",
-          "en": "03020HRY"
-        }
-      },
-      {
-      
-        "label": {
-          "zh": "類型",
-          "en": "Type"
-        },
-        "value": {
-          "zh": "濾波器監控單元（AFMU）",
-          "en": "Filter Monitor Unit (AFMU)"
-       
-        }
-      }
-    ],
-    "images": [],
-    "priceOption": "可面議",
-    "price": "可面議",
-    "featured": false,
-    "sortOrder": 4
-  }
+    "value": {
+     "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）",
+     "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "02317275",
+     "en": "02317275"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "不適用（電源監控模組）",
+     "en": "N/A (power monitoring module)"
+    }
+   },
+   {
+    "label": {
+     "zh": "類型",
+     "en": "Type"
+    },
+    "value": {
+     "zh": "電源系統監控模組（PMU）",
+     "en": "Power System Monitor Module (PMU)"
+    }
+   },
+   {
+    "label": {
+     "zh": "重量",
+     "en": "Weight"
+    },
+    "value": {
+     "zh": "約0.5kg（暫估，出貨前實測）",
+     "en": "Approx. 0.5kg (estimate, verify before shipping)"
+    }
+   }
+  ],
+  "images": [
+   "/images/pmu-wd2m1epm-2317275-front_clean.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 3
+ },
+ {
+  "id": "MP-TX-1004",
+  "category": "電信設備",
+  "brand": "華為",
+  "brandEn": "Huawei",
+  "filterKey": "AFMU",
+  "model": "WD41AFMU Filter Monitor Unit",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "華為 WD41AFMU 濾波器監控單元",
+   "en": "Huawei WD41AFMU Filter Monitor Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "華為 WD41AFMU 濾波器監控單元（AFMU）",
+     "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "03020HRY",
+     "en": "03020HRY"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "不適用（機櫃監控模組）",
+     "en": "N/A (cabinet monitoring module)"
+    }
+   },
+   {
+    "label": {
+     "zh": "類型",
+     "en": "Type"
+    },
+    "value": {
+     "zh": "濾波器監控單元（AFMU）",
+     "en": "Filter Monitor Unit (AFMU)"
+    }
+   },
+   {
+    "label": {
+     "zh": "重量",
+     "en": "Weight"
+    },
+    "value": {
+     "zh": "約0.5kg（暫估，出貨前實測）",
+     "en": "Approx. 0.5kg (estimate, verify before shipping)"
+    }
+   }
+  ],
+  "images": [
+   "/images/afmu-wd41afmu-03020hry-front_clean.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 4
+ },
+ {
+  "id": "MP-TX-1006",
+  "category": "電信設備",
+  "brand": "愛立信",
+  "brandEn": "Ericsson",
+  "filterKey": "Radio2217B20",
+  "model": "Radio 2217 B20",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "愛立信 Radio 2217 B20 KRC 161 549/1 射頻拉遠單元",
+   "en": "Ericsson Radio 2217 B20 KRC 161 549/1 Remote Radio Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "愛立信 Radio 2217 B20 KRC 161 549/1 射頻拉遠單元",
+     "en": "Ericsson Radio 2217 B20 KRC 161 549/1 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "KRC 161 549/1",
+     "en": "KRC 161 549/1"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "Band 20 800MHz",
+     "en": "Band 20 800MHz"
+    }
+   },
+   {
+    "label": {
+     "zh": "機型",
+     "en": "Model"
+    },
+    "value": {
+     "zh": "2T2R 2×40W",
+     "en": "2T2R 2x40W"
+    }
+   },
+   {
+    "label": {
+     "zh": "狀態",
+     "en": "Condition"
+    },
+    "value": {
+     "zh": "翻新",
+     "en": "Refurbished"
+    }
+   }
+  ],
+  "images": [
+   "/images/ericsson-rru-placeholder.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 5
+ },
+ {
+  "id": "MP-TX-1007",
+  "category": "電信設備",
+  "brand": "愛立信",
+  "brandEn": "Ericsson",
+  "filterKey": "Radio2219B1",
+  "model": "Radio 2219 B1",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元",
+   "en": "Ericsson Radio 2219 B1 KRC 161 622/1 Remote Radio Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元",
+     "en": "Ericsson Radio 2219 B1 KRC 161 622/1 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "KRC 161 622/1",
+     "en": "KRC 161 622/1"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "Band 1 2100MHz",
+     "en": "Band 1 2100MHz"
+    }
+   },
+   {
+    "label": {
+     "zh": "機型",
+     "en": "Model"
+    },
+    "value": {
+     "zh": "2T2R 2×60W",
+     "en": "2T2R 2x60W"
+    }
+   },
+   {
+    "label": {
+     "zh": "狀態",
+     "en": "Condition"
+    },
+    "value": {
+     "zh": "翻新",
+     "en": "Refurbished"
+    }
+   }
+  ],
+  "images": [
+   "/images/ericsson-rru-placeholder.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 6
+ },
+ {
+  "id": "MP-TX-1008",
+  "category": "電信設備",
+  "brand": "愛立信",
+  "brandEn": "Ericsson",
+  "filterKey": "Radio2219B3",
+  "model": "Radio 2219 B3",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "愛立信 Radio 2219 B3 KRC 161 619/1 射頻拉遠單元",
+   "en": "Ericsson Radio 2219 B3 KRC 161 619/1 Remote Radio Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "愛立信 Radio 2219 B3 KRC 161 619/1 射頻拉遠單元",
+     "en": "Ericsson Radio 2219 B3 KRC 161 619/1 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "KRC 161 619/1",
+     "en": "KRC 161 619/1"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "Band 3 1800MHz",
+     "en": "Band 3 1800MHz"
+    }
+   },
+   {
+    "label": {
+     "zh": "機型",
+     "en": "Model"
+    },
+    "value": {
+     "zh": "2T2R 2×80W",
+     "en": "2T2R 2x80W"
+    }
+   },
+   {
+    "label": {
+     "zh": "狀態",
+     "en": "Condition"
+    },
+    "value": {
+     "zh": "翻新",
+     "en": "Refurbished"
+    }
+   }
+  ],
+  "images": [
+   "/images/ericsson-rru-placeholder.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 7
+ },
+ {
+  "id": "MP-TX-1009",
+  "category": "電信設備",
+  "brand": "愛立信",
+  "brandEn": "Ericsson",
+  "filterKey": "Radio2219B8",
+  "model": "Radio 2219 B8",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "愛立信 Radio 2219 B8 KRC 161 670/1 射頻拉遠單元",
+   "en": "Ericsson Radio 2219 B8 KRC 161 670/1 Remote Radio Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "愛立信 Radio 2219 B8 KRC 161 670/1 射頻拉遠單元",
+     "en": "Ericsson Radio 2219 B8 KRC 161 670/1 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "KRC 161 670/1",
+     "en": "KRC 161 670/1"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "Band 8 900MHz",
+     "en": "Band 8 900MHz"
+    }
+   },
+   {
+    "label": {
+     "zh": "機型",
+     "en": "Model"
+    },
+    "value": {
+     "zh": "2T2R 2×60W",
+     "en": "2T2R 2x60W"
+    }
+   },
+   {
+    "label": {
+     "zh": "狀態",
+     "en": "Condition"
+    },
+    "value": {
+     "zh": "翻新",
+     "en": "Refurbished"
+    }
+   }
+  ],
+  "images": [
+   "/images/ericsson-rru-placeholder.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 8
+ },
+ {
+  "id": "MP-TX-1010",
+  "category": "電信設備",
+  "brand": "愛立信",
+  "brandEn": "Ericsson",
+  "filterKey": "Radio4415B7",
+  "model": "Radio 4415 B7",
+  "condition": "翻新",
+  "stock": "有現貨",
+  "name": {
+   "zh": "愛立信 Radio 4415 B7 KRC 161 495/1 射頻拉遠單元",
+   "en": "Ericsson Radio 4415 B7 KRC 161 495/1 Remote Radio Unit"
+  },
+  "specs": [
+   {
+    "label": {
+     "zh": "產品名稱",
+     "en": "Product Name"
+    },
+    "value": {
+     "zh": "愛立信 Radio 4415 B7 KRC 161 495/1 射頻拉遠單元",
+     "en": "Ericsson Radio 4415 B7 KRC 161 495/1 Remote Radio Unit"
+    }
+   },
+   {
+    "label": {
+     "zh": "零件號",
+     "en": "Part Number"
+    },
+    "value": {
+     "zh": "KRC 161 495/1",
+     "en": "KRC 161 495/1"
+    }
+   },
+   {
+    "label": {
+     "zh": "頻率",
+     "en": "Frequency"
+    },
+    "value": {
+     "zh": "Band 7 2600MHz",
+     "en": "Band 7 2600MHz"
+    }
+   },
+   {
+    "label": {
+     "zh": "機型",
+     "en": "Model"
+    },
+    "value": {
+     "zh": "4T4R 4×40W",
+     "en": "4T4R 4x40W"
+    }
+   },
+   {
+    "label": {
+     "zh": "狀態",
+     "en": "Condition"
+    },
+    "value": {
+     "zh": "翻新",
+     "en": "Refurbished"
+    }
+   }
+  ],
+  "images": [
+   "/images/ericsson-rru-placeholder.png"
+  ],
+  "priceOption": "可面議",
+  "price": "可面議",
+  "featured": false,
+  "sortOrder": 9
+ }
 ]
