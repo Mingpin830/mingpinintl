@@ -130,16 +130,6 @@
           "zh": "02317275",
           "en": "02317275"
         }
-      },
-      {
-        "label": {
-          "zh": "重量",
-          "en": "Weight"
-        },
-        "value": {
-          "zh": "2.6 kg",
-          "en": "Approx. 0.5kg (estimate, verify before shipping)"
-        }
       }
     ],
     "images": [
@@ -155,12 +145,12 @@
     "category": "電信設備",
     "brand": "華為",
     "brandEn": "Huawei",
-    "filterKey": "AFMU",
-    "model": "WD41AFMU Filter Monitor Unit",
+    "filterKey": "WD41AFMU 濾波器監控單元（AFMU）",
+    "model": "03020HRY",
     "condition": "翻新",
     "stock": "有現貨",
     "name": {
-      "zh": "華為 WD41AFMU 濾波器監控單元",
+      "zh": "WD41AFMU 濾波器監控單元",
       "en": "Huawei WD41AFMU Filter Monitor Unit"
     },
     "specs": [
@@ -180,7 +170,7 @@
           "en": "Part Number"
         },
         "value": {
-          "zh": "03020HRY",
+          "zh": "c",
           "en": "03020HRY"
         }
       },
