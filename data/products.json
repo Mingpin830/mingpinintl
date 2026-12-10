@@ -5,7 +5,7 @@
     "brand": "華為",
     "brandEn": "Huawei",
     "filterKey": "多模式 1800MHz（4*60W）RRU5904 -48V WD5MERUMH30 02311UWH",
-    "model": "02311UWH",
+    "model": "",
     "condition": "翻新",
     "stock": "有現貨",
     "name": {
@@ -29,7 +29,7 @@
           "en": "Frequency"
         },
         "value": {
-          "zh": "1800MHz（多模 GSM / LTE FDD）",
+          "zh": "1800MHz",
           "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
         }
       },
@@ -58,7 +58,7 @@
     "category": "電信設備",
     "brand": "華為",
     "brandEn": "Huawei",
-    "filterKey": "RTN950",
+    "filterKey": "SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
     "model": "03022VHK",
     "condition": "翻新",
     "stock": "有現貨",
@@ -204,7 +204,7 @@
           "zh": "頻段"
         },
         "value": {
-          "zh": " KRC 161 549/1"
+          "zh": " 800MHz ,"
         }
       },
       {
@@ -225,14 +225,47 @@
       }
     ],
     "images": [
-      "/images/产品图片/Ericsson 产品/ericsson-radio-2217-b20-2.jpg"
+      "/images/产品图片/Ericsson 产品/ericsson-2217-b20-2.jpg"
     ],
     "featured": false,
     "id": "愛立信-MP-1006",
-    "category": "電信設備",
+    "category": "RRU",
     "brand": "愛立信",
     "brandEn": "Ericsson",
     "model": "KRC 161 549/1",
     "filterKey": "原裝愛立信 Radio 2217 B20 KRC 161 549/1  "
+  },
+  {
+    "name": {
+      "zh": "原裝愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元 "
+    },
+    "specs": [
+      {
+        "label": {
+          "zh": "頻段"
+        },
+        "value": {
+          "zh": "2100MHz "
+        }
+      },
+      {
+        "label": {
+          "zh": "通道："
+        },
+        "value": {
+          "zh": "2T2R"
+        }
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-radio2219b1-1.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1007",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": "Ericsson",
+    "filterKey": "原裝愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元 ",
+    "model": "KRC 161 622/1"
   }
 ]
