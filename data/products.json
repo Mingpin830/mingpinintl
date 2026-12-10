@@ -4,7 +4,7 @@
     "category": "電信設備",
     "brand": "華為",
     "brandEn": "Huawei",
-    "filterKey": "多模式 1800MHz（4*60W）RRU5904 -48V WD5MERUMH30 02311UWH",
+    "filterKey": "多模式 1800MHz（4*60W）RRU5904 -48V WD5MERUMH30",
     "model": "",
     "condition": "翻新",
     "stock": "有現貨",
@@ -16,14 +16,14 @@
       {
         "label": "productName",
         "value": {
-          "zh": "02311UWH",
+          "zh": "RRU5904",
           "en": "Huawei RRU5904 Remote Radio Unit"
         }
       },
       {
-        "label": "frequency",
+        "label": "pn",
         "value": {
-          "zh": "1800MHz",
+          "zh": "02311UWH",
           "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
         }
       },
