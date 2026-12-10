@@ -609,3 +609,69 @@ pre{background:#1e2a3a;color:#dce8f8;padding:12px;border-radius:4px;font-size:11
 .about-p3row{gap:34px!important}
 .about-p3row .about-global{width:40%!important;max-width:460px!important;margin-left:auto!important}
 .contact-banner{margin-top:8cm!important}
+
+/* ============================================================
+   13.8 依 2026-12-10 截圖標註調整（修正版）
+   ① 首頁：地球儀旋轉、精選卡片字體正常大小
+   ② 關於頁：右下方全球供貨圖
+   ③ 產品列表：兩側向中間移 10CM/留白、查看更多淺藍填充、卡片只留產品名
+   ④ 詳情頁：詳細描述分界線天藍填充、索取報價橙色底、數量可加減、標題去料號
+   ⑤ 聯絡頁：聯絡方式卡天藍底、握手圖上下不留空白並向下拉伸
+   ============================================================ */
+
+/* ① 首頁精選：字體正常大小 */
+.fc-card .nm{font-size:12px!important;line-height:1.4!important;height:34px!important;font-weight:400!important}
+.fc-card .more{font-size:10px!important;font-weight:400!important}
+.hero-globe{animation:globeSpinImg 26s linear infinite!important;opacity:1!important}
+
+/* ② 關於頁：全球供貨圖固定在第三段右下方 */
+.about-p3row .about-global{width:40%!important;max-width:460px!important;margin-left:auto!important}
+
+/* ③ 產品列表：兩側留白（向中間收攏約 10CM），查看更多淺藍填充 */
+#v-list .wrap,#v-detail .wrap{padding-left:100px!important;padding-right:100px!important}
+.card .act{display:block!important;width:fit-content!important;margin:8px auto 2px!important;padding:3px 14px!important;border:0!important;border-radius:12px!important;background:#bcd6f5!important;color:#12478f!important;font-size:10px!important;font-weight:700!important}
+.card .info{min-height:56px}
+
+/* ④ 詳情頁 */
+/* 產品網頁標籤標題：去掉下劃線、去掉料號（JS 已移除料號） */
+.spec-line.big{text-decoration:none!important;border-bottom:0!important;color:#222!important}
+#dtitle{text-decoration:none!important}
+/* 詳細描述上方分界線：天藍填充底色 */
+#v-detail .sec-title[data-i="detailDesc"]{background:#bcd6f5!important;color:#12478f!important;padding:6px 10px!important;border-left:3px solid #6d9edb!important}
+/* 索取報價：橙色底色 */
+.spec-quote{display:inline-block!important;background:#f5871f!important;color:#fff!important;padding:4px 14px!important;border:0!important;border-radius:3px!important;text-decoration:none!important;font-weight:700!important;margin-left:0!important}
+/* 數量加減控件 */
+.qty-ctl{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.qty-btn{width:24px;height:24px;line-height:1;border:1px solid #b9c9dd;background:#f2f7fd;color:#12478f;font-size:15px;font-weight:700;cursor:pointer;border-radius:3px;padding:0}
+.qty-btn:hover{background:#bcd6f5}
+.qty-num{width:46px;height:24px;text-align:center;border:1px solid #b9c9dd;border-radius:3px;font-size:12px;color:#222;-moz-appearance:textfield}
+.qty-num::-webkit-inner-spin-button,.qty-num::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+
+/* ⑤ 聯絡頁：聯絡方式卡天藍底 */
+#v-contact .sk-contact-side,#v-contact .ct-person{background:#cfe2f7!important;border:1px solid #a9c8ec!important}
+
+/* 握手圖：覆蓋 13.5 的 margin-top:8cm，改為緊貼頁頭；向下拉伸約 5CM */
+#v-contact .contact-banner{
+  margin-top:0!important;
+  margin-bottom:0!important;
+  padding:0!important;
+  display:block!important;
+  width:100%!important;
+  height:450px!important;
+  max-height:none!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  object-fit:cover!important;
+  object-position:center 42%!important;
+}
+/* 圖片下方緊貼「聯絡我們」標題，不留空白 */
+#v-contact .contact-banner + h2{margin-top:0!important}
+
+@media(max-width:1100px){
+  #v-list .wrap,#v-detail .wrap{padding-left:40px!important;padding-right:40px!important}
+  #v-contact .contact-banner{height:300px!important}
+}
+@media(max-width:760px){
+  #v-list .wrap,#v-detail .wrap{padding-left:12px!important;padding-right:12px!important}
+  #v-contact .contact-banner{height:200px!important}
+}

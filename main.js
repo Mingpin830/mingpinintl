@@ -99,9 +99,9 @@ const I18N={
   ctSend:'立即聯繫',
   ctContactWay:'聯絡方式',ctWorkL:'工作時間：',ctWorkV:'早上 9:00-19:00（北京時間）',
   ctReplyL:'回覆：',ctReplyV:'我們會在24小時內回覆。',ctExtra1:'我們為香港註冊的獨立設備供應商，專注電信與 IT 設備供應。',ctExtra2:'庫存遍佈香港及中國大陸，可提供快速交付與技術支援。',
-  founded:'成立年份',foundedVal:'2023年',equipTitle:'設備詳情',
+  founded:'成立年份',foundedVal:'2023年',equipTitle:'產品網頁標籤',
   dBrand:'品牌：',dName:'產品名稱：',dPN:'PN：',dFreq:'頻率：',dType:'類型：',dWeight:'重量：',dCond:'狀況：',
-  specModel:'型號：',specQty:'數量：',specQtyVal:'1 台',specPack:'包裝：',specPackVal:'標準包裝',specPrice:'價格：',specPriceVal:'索取報價',
+  specModel:'型號：',specQty:'數量：',specQtyVal:'1 台',specPack:'包裝：',specPackVal:'標準包裝',specPrice:'價格：',specPriceVal:'索取報價',qtyMinus:'減少',qtyPlus:'增加',
   ctMailSubject:'聯絡我們 · 網站留言',
   sideEric:'愛立信 ERICSSON',
   sideSiem:'西門子 SIEMENS',
@@ -169,9 +169,9 @@ const I18N={
   ctSend:'Send now',
   ctContactWay:'Contact Details',ctWorkL:'Working hours:',ctWorkV:'9:00-19:00 daily (Beijing time)',
   ctReplyL:'Reply:',ctReplyV:'We will reply within 24 hours.',ctExtra1:'We are a Hong Kong-registered independent supplier focused on telecom and IT equipment.',ctExtra2:'Stock is held in Hong Kong and mainland China for fast delivery and technical support.',
-  founded:'Founded',foundedVal:'2023',equipTitle:'Equipment Details',
+  founded:'Founded',foundedVal:'2023',equipTitle:'Product Web Label',
   dBrand:'Brand:',dName:'Product:',dPN:'PN:',dFreq:'Frequency:',dType:'Type:',dWeight:'Weight:',dCond:'Condition:',
-  specModel:'Model:',specQty:'Quantity:',specQtyVal:'1 unit',specPack:'Package:',specPackVal:'Standard packaging',specPrice:'Price:',specPriceVal:'Request a quote',
+  specModel:'Model:',specQty:'Quantity:',specQtyVal:'1 unit',specPack:'Package:',specPackVal:'Standard packaging',specPrice:'Price:',specPriceVal:'Request a quote',qtyMinus:'Decrease',qtyPlus:'Increase',
   ctMailSubject:'Contact Us · Website enquiry',
   sideEric:'Ericsson',
   sideSiem:'Siemens',
@@ -181,7 +181,7 @@ const I18N={
 let lang='zh', curView='home', activeBrand='所有產品', activeIdx=0;
 const T=k=>I18N[lang][k]!==undefined?I18N[lang][k]:I18N.zh[k];
 
-const BRAND_EN={'所有產品':'All Products','華為':'Huawei','愛立信':'Ericsson','諾基亞':'Nokia','中興':'ZTE','阿爾卡特朗訊':'Alcatel-Lucent','馬可尼':'Marconi'};
+const BRAND_EN={'所有產品':'All Products','華為':'Huawei','愛立信':'Ericsson','諾基亞':'Nokia','中興':'ZTE','西門子':'Siemens','阿爾卡特':'Alcatel-Lucent','阿爾卡特朗訊':'Alcatel-Lucent','馬可尼':'Marconi','摩托羅拉':'Motorola','三星':'Samsung','思科':'Cisco'};
 const trBrand=b=>lang==='en'?(BRAND_EN[b]||b):b;
 const VAL_EN={
  '不適用':'N/A','不適用（電源監控模組）':'N/A (power monitoring module)','不適用（濾波器監控模組）':'N/A (filter monitoring module)','不適用（機櫃監控模組）':'N/A (cabinet monitoring module)',
@@ -193,7 +193,7 @@ const VAL_EN={
  '約18kg':'Approx. 18kg','約16kg':'Approx. 16kg','約14kg':'Approx. 14kg','約0.3kg':'Approx. 0.3kg',
  '約0.6kg':'Approx. 0.6kg','約1.2kg':'Approx. 1.2kg','約0.5kg（暫估，出貨前核實）':'Approx. 0.5kg (estimated, verified before shipping)','約0.5kg（暫估，出貨前實測）':'Approx. 0.5kg (estimated, measured before shipping)'
 };
-const trVal=v=>lang==='en'?(VAL_EN[v]||v):v;
+const trVal=v=>(v===undefined||v===null||v==='')?'':(lang==='en'?(VAL_EN[v]||v):v);
 
 /* ================= 產品資料 ================= */
 const deviceSvg=h=>`<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
@@ -233,11 +233,38 @@ const productImg=i=>{var im=(products[i]&&products[i].images)||[];var src=im.len
 
 
 /* ===== CMS sync: load data/products.json edited by Pages CMS ===== */
+/* 13.6 规格标签：新下拉键 + 旧自由文本双向兼容 */
+var SPEC_LABEL={
+  productName:{zh:'產品名稱',en:'Product Name'},
+  pn:{zh:'零件號',en:'Part Number'},
+  frequency:{zh:'頻率',en:'Frequency'},
+  band:{zh:'頻段',en:'Band'},
+  type:{zh:'類型',en:'Type'},
+  channel:{zh:'通道',en:'Configuration'},
+  power:{zh:'功率',en:'Output Power'},
+  voltage:{zh:'電壓',en:'Voltage'},
+  weight:{zh:'重量',en:'Weight'},
+  condition:{zh:'狀態',en:'Condition'}
+};
+function specLabelZh(l){
+  var m=SPEC_LABEL[l]; if(m)return m.zh;
+  if(l&&typeof l==='object')return String(l.zh||l.en||'');
+  return String(l||'');
+}
+function specLabelEn(l){
+  var m=SPEC_LABEL[l]; if(m)return m.en;
+  if(l&&typeof l==='object')return String(l.en||l.zh||'');
+  return String(l||'');
+}
+function normLabel(x){return String(x||'').replace(/[\s：:]/g,'').toLowerCase();}
 function cmsSpecValue(specs,zhLabel,enLabel,lang){
   if(!Array.isArray(specs))return '';
+  var want=[normLabel(zhLabel),normLabel(enLabel)];
   for(var i=0;i<specs.length;i++){
-    var sp=specs[i]||{},l=sp.label||{},v=sp.value||{};
-    if((zhLabel&&l.zh===zhLabel)||(enLabel&&l.en===enLabel))return v[lang]||v.zh||v.en||'';
+    var sp=specs[i]||{},l=sp.label,v=sp.value||{};
+    var got=[normLabel(specLabelZh(l)),normLabel(specLabelEn(l))];
+    if(got[0]&&want.indexOf(got[0])>=0||got[1]&&want.indexOf(got[1])>=0)
+      return v[lang]||v.zh||v.en||'';
   }
   return '';
 }
@@ -249,18 +276,33 @@ function cmsBrand(raw){
     'Micron':'Micron','SK hynix':'SK hynix'};
   return map[b]||b;
 }
+/* 13.8：產品網頁標籤去掉尾端料號（截圖紅線部分），只保留產品名稱本身 */
+function stripTailPn(name,pn){
+  var s=String(name||'').trim();
+  if(!pn)return s;
+  var p=String(pn).trim();
+  if(!p)return s;
+  /* 去掉結尾的「空白/連接號 + 料號」 */
+  var re=new RegExp('[\\s\\-·,，、]*'+p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s*$');
+  return s.replace(re,'').trim();
+}
 function mapCmsProduct(raw){
   var specs=raw.specs||[];
-  var nameZh=(raw.name&&raw.name.zh)||raw.model||raw.id||'';
-  var nameEn=(raw.name&&raw.name.en)||raw.model||nameZh;
   var pn=cmsSpecValue(specs,'零件號','Part Number','zh')||raw.model||raw.id||'';
+  var nameZh=stripTailPn((raw.name&&raw.name.zh)||raw.model||raw.id||'',pn);
+  var nameEn=stripTailPn((raw.name&&raw.name.en)||raw.model||nameZh,pn);
   var fields={};
   [['產品名稱','Product Name'],['零件號','Part Number'],['頻率','Frequency'],
    ['機型','Model'],['重量','Weight'],['狀態','Condition']].forEach(function(pair){
     var zh=cmsSpecValue(specs,pair[0],pair[1],'zh');
     var en=cmsSpecValue(specs,pair[0],pair[1],'en');
-    if(pair[0]==='機型'){zh=zh||cmsSpecValue(specs,'類型','Type','zh');en=en||cmsSpecValue(specs,'類型','Type','en')}
-    if(pair[0]==='產品名稱'){zh=zh||nameZh;en=en||nameEn}
+    if(pair[0]==='機型'){
+      zh=zh||cmsSpecValue(specs,'類型','Type','zh');en=en||cmsSpecValue(specs,'類型','Type','en');
+      var ch=cmsSpecValue(specs,'通道','Configuration','zh'),pw=cmsSpecValue(specs,'功率','Output Power','zh');
+      if(!zh&&ch){zh=ch+(pw?'（'+pw+'）':'');en=(cmsSpecValue(specs,'通道','Configuration','en')||ch)+(pw?' ('+cmsSpecValue(specs,'功率','Output Power','en')+')':'')}
+    }
+    if(pair[0]==='頻率'){zh=zh||cmsSpecValue(specs,'頻段','Band','zh');en=en||cmsSpecValue(specs,'頻段','Band','en')}
+    if(pair[0]==='產品名稱'){zh=stripTailPn(zh||nameZh,pn);en=stripTailPn(en||nameEn,pn)}
     if(pair[0]==='零件號'){zh=zh||pn;en=en||pn}
     if(pair[0]==='狀態'){zh=raw.condition||'翻新';en=raw.condition||'翻新'}
     if(zh){fields[pair[0]]=zh;if(en&&en!==zh)VAL_EN[zh]=en}
@@ -273,12 +315,15 @@ function mapCmsProduct(raw){
     priceOption:raw.priceOption,price:raw.price,sortOrder:raw.sortOrder||0,featured:!!raw.featured,
     filterKey:raw.filterKey};
 }
+const STANDARD_BRANDS=['華為','愛立信','諾基亞','中興','西門子','阿爾卡特','馬可尼','摩托羅拉','三星','思科'];
 function rebuildCmsBrands(){
   var counts={};
   products.forEach(function(p){counts[p.brand]=(counts[p.brand]||0)+1});
   brands.length=0;
   brands.push(['所有產品',products.length]);
-  Object.keys(counts).forEach(function(b){brands.push([b,counts[b]])});
+  /* 先列出通訊品牌標準清單，再補上資料中其他品牌 */
+  STANDARD_BRANDS.forEach(function(b){brands.push([b,counts[b]||0])});
+  Object.keys(counts).forEach(function(b){if(!STANDARD_BRANDS.includes(b))brands.push([b,counts[b]])});
 }
 async function loadCmsProducts(){
   try{
@@ -349,7 +394,7 @@ function drawBrands(){
 function drawGrid(){
   const list=products.filter(p=>activeBrand==='所有產品'||p.brand===activeBrand);
   document.getElementById('cnt').textContent=list.length;
-  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="info"><div class="name">${pName(p)}</div><div class="pn">${T('partNoPrefix')} ${p.pn}</div></div><div class="act">${T('viewMore')} ›</div></div>`).join('');
+  document.getElementById('grid').innerHTML=list.map((p,i)=>`<div class="card" data-i="${products.indexOf(p)}"><div class="pic">${productImg(i)}</div><div class="info"><div class="name">${pName(p)}</div></div><div class="act">${T('viewMore')} ›</div></div>`).join('');
   document.querySelectorAll('#grid .card').forEach(c=>c.onclick=e=>{
     if(e.target.closest('.q-price')){e.preventDefault();show('quote');return}
     openDetail(+c.dataset.i)
@@ -366,11 +411,17 @@ function zoomImg(el){
 }
 
 /* ================= 詳情頁 ================= */
+function qtyStep(d){
+  var el=document.getElementById('qtyNum');if(!el)return;
+  var n=parseInt(el.value,10);if(isNaN(n)||n<1)n=1;
+  n=Math.max(1,n+d);el.value=n;
+}
 function openDetail(i,keepView){
   activeIdx=i;const p=products[i];
   document.getElementById('dcrumb').textContent=pName(p);
   document.getElementById('dcrumbBrand').textContent=trBrand(p.brand);
-  document.getElementById('dtitle').textContent=`${pName(p)} · ${p.pn}`;
+  /* 13.8：產品網頁標籤只顯示產品名稱，去掉後面的料號（截圖紅線部分） */
+  document.getElementById('dtitle').textContent=pName(p);
   document.getElementById('bigpic').innerHTML=productImg(i);
   var imgs=(p.images&&p.images.length)?p.images:[realImgs[i%realImgs.length]];
   document.getElementById('thumbs').innerHTML=imgs.map((u,k)=>`<div class="${k===0?'on':''}" data-k="${k}"><img src="${u}" alt="" loading="lazy"></div>`).join('');
@@ -382,11 +433,21 @@ function openDetail(i,keepView){
   document.getElementById('dspec').innerHTML=
     '<div class="spec-line big">'+specName+'</div>'+
     '<div class="spec-line"><b>'+T('specModel')+'</b>'+shortModel(p)+'</div>'+
-    '<div class="spec-line"><b>'+T('specQty')+'</b>'+T('specQtyVal')+'</div>'+
+    '<div class="spec-line"><b>'+T('specQty')+'</b><span class="qty-ctl"><button type="button" class="qty-btn" aria-label="'+T('qtyMinus')+'" onclick="qtyStep(-1)">−</button><input class="qty-num" id="qtyNum" type="number" min="1" value="1"><button type="button" class="qty-btn" aria-label="'+T('qtyPlus')+'" onclick="qtyStep(1)">＋</button></span></div>'+
     '<div class="spec-line"><b>'+T('specPrice')+'</b><a href="#" class="spec-quote" onclick="event.preventDefault();show(\'quote\')">'+T('specPriceVal')+'</a></div>'+
     '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
-  document.getElementById('ddesc').innerHTML=T('descTpl')(
-    trBrand(p.brand),pName(p),p.pn,trVal(p.fields['頻率']),trVal(p.fields['機型']),trVal(p.fields['重量']),trVal(p.fields['狀態']));
+  /* 詳細描述：依後端產品規格選項逐項填寫（有值才顯示） */
+  var ddescRows=[];
+  function addRow(label,val){if(val)ddescRows.push('<div class="dr"><b>'+label+'</b><span>'+val+'</span></div>')}
+  addRow(T('dBrand'),trBrand(p.brand));
+  var _pf=p.fields||{};
+  addRow(T('dName'),trVal(_pf['產品名稱']||specName));
+  addRow(T('dPN'),trVal(_pf['零件號']||p.pn));
+  addRow(T('dFreq'),trVal(_pf['頻率']));
+  addRow(T('dType'),trVal(_pf['機型']));
+  addRow(T('dWeight'),trVal(_pf['重量']));
+  addRow(T('dCond'),trVal(_pf['狀態']));
+  document.getElementById('ddesc').innerHTML='<div class="desc-2col"><div class="dcol">'+ddescRows.slice(0,4).join('')+'</div><div class="dcol">'+ddescRows.slice(4).join('')+'</div></div>';
   document.getElementById('dequip').innerHTML=imgs.map(u=>`<img class="zoomable" onclick="zoomImg(this)" src="${u}" alt="" loading="lazy">`).join('');
   if(!keepView)show('detail');
 }
