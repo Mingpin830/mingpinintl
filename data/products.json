@@ -1,0 +1,43 @@
+[
+  {
+    "name": {
+      "zh": "原裝愛立信 Radio 2217 B20 KRC 161 549/1 射頻拉遠單元"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "Radio 2217 B20"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "KRC 161 549/1"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "800MHz"
+        },
+        "label": "band"
+      },
+      {
+        "value": {
+          "zh": "2T2R"
+        },
+        "label": "channel"
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-2217-b20-2.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1006",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": "Ericsson",
+    "filterKey": "Ericsson Radio 2217 B20 KRC 161 549/1 ",
+    "model": "KRC 161 549/1"
+  }
+]
