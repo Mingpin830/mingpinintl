@@ -60,7 +60,6 @@ content:
       - name: specs
         label: 產品規格
         type: object
-        list: true
         list:
           collapsible: true
         fields:
@@ -109,3 +108,5 @@ content:
 settings:
   content:
     merge: true
+
+
