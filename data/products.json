@@ -24,9 +24,9 @@
       },
       {
         "value": {
-          "zh": "2T2R"
+          "zh": "2T2R (2*40W)"
         },
-        "label": "channel"
+        "label": "type"
       }
     ],
     "images": [
@@ -39,5 +39,88 @@
     "brandEn": "Ericsson",
     "filterKey": "Ericsson Radio 2217 B20 KRC 161 549/1 ",
     "model": "KRC 161 549/1"
+  },
+  {
+    "name": {
+      "zh": "原裝愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "Radio 2219 B1"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "KRC 161 622/1"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "2100MHz"
+        },
+        "label": "band"
+      },
+      {
+        "value": {
+          "zh": "2T2R (2*60W)"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-radio2219b1-1.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1007",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": "Ericsson",
+    "filterKey": "原裝愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元",
+    "model": "KRC 161 622/1"
+  },
+  {
+    "name": {
+      "zh": "ERICSSSON Radio 2219 B3 KRC161619/1 KRC 161 619/1 1800MHZ 2T1R"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "Radio 2219 B3"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "KRC 161 619/1"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "1800MHz"
+        },
+        "label": "band"
+      },
+      {
+        "value": {
+          "zh": "2T2R (2*80W)"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-2219b3-1.jpg",
+      "/images/产品图片/Ericsson 产品/ericsson-2219b3-2.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1008",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": " Ericsson",
+    "filterKey": "ERICSSSON Radio 2219 B3 KRC161619/1 KRC 161 619/1 1800MHZ 2T1R",
+    "model": "KRC 161 619/1"
   }
 ]
