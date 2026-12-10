@@ -14,30 +14,21 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "零件号",
-          "en": "Product Name"
-        },
+        "label": "productName",
         "value": {
           "zh": "02311UWH",
           "en": "Huawei RRU5904 Remote Radio Unit"
         }
       },
       {
-        "label": {
-          "zh": "頻率",
-          "en": "Frequency"
-        },
+        "label": "frequency",
         "value": {
           "zh": "1800MHz",
           "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
         }
       },
       {
-        "label": {
-          "zh": "類型",
-          "en": "Type"
-        },
+        "label": "type",
         "value": {
           "zh": "4T4R（4×60W）",
           "en": "4T4R (4×60W)"
@@ -68,20 +59,14 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        },
+        "label": "productName",
         "value": {
           "zh": "SL91ISM6 萬能雙中頻板（RTN 950 IDU 板卡）",
           "en": "Huawei SL91ISM6 Versatile Dual IF Board (RTN 950 IDU Board)"
         }
       },
       {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        },
+        "label": "pn",
         "value": {
           "zh": "03022VHK",
           "en": "03022VHK"
@@ -112,20 +97,14 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        },
+        "label": "productName",
         "value": {
           "zh": "華為 WD2M1EPM 電源系統監控模組（PMU）",
           "en": "Huawei WD2M1EPM Power System Monitor Module (PMU)"
         }
       },
       {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        },
+        "label": "pn",
         "value": {
           "zh": "02317275",
           "en": "02317275"
@@ -155,30 +134,21 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "產品名稱",
-          "en": "Product Name"
-        },
+        "label": "productName",
         "value": {
           "zh": "WD41AFMU 濾波器監控單元（AFMU）",
           "en": "Huawei WD41AFMU Filter Monitor Unit (AFMU)"
         }
       },
       {
-        "label": {
-          "zh": "零件號",
-          "en": "Part Number"
-        },
+        "label": "pn",
         "value": {
-          "zh": "c",
+          "zh": "03020HRY",
           "en": "03020HRY"
         }
       },
       {
-        "label": {
-          "zh": "類型",
-          "en": "Type"
-        },
+        "label": "type",
         "value": {
           "zh": "濾波器監控單元（AFMU）",
           "en": "Filter Monitor Unit (AFMU)"
@@ -200,27 +170,24 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "頻段"
-        },
+        "label": "band",
         "value": {
-          "zh": " 800MHz ,"
+          "zh": "800MHz",
+          "en": "800MHz"
         }
       },
       {
-        "label": {
-          "zh": "通道"
-        },
+        "label": "channel",
         "value": {
-          "zh": "2T2R"
+          "zh": "2T2R",
+          "en": "2T2R"
         }
       },
       {
-        "label": {
-          "zh": "功率"
-        },
+        "label": "power",
         "value": {
-          "zh": "2×40W"
+          "zh": "2×40W",
+          "en": "2×40W"
         }
       }
     ],
@@ -233,7 +200,12 @@
     "brand": "愛立信",
     "brandEn": "Ericsson",
     "model": "KRC 161 549/1",
-    "filterKey": "原裝愛立信 Radio 2217 B20 KRC 161 549/1  "
+    "filterKey": "原裝愛立信 Radio 2217 B20 KRC 161 549/1  ",
+    "condition": "翻新",
+    "stock": "有現貨",
+    "priceOption": "可面議",
+    "price": "可面議",
+    "sortOrder": 5
   },
   {
     "name": {
@@ -241,19 +213,17 @@
     },
     "specs": [
       {
-        "label": {
-          "zh": "頻段"
-        },
+        "label": "band",
         "value": {
-          "zh": "2100MHz "
+          "zh": "2100MHz",
+          "en": "2100MHz"
         }
       },
       {
-        "label": {
-          "zh": "通道："
-        },
+        "label": "channel",
         "value": {
-          "zh": "2T2R"
+          "zh": "2T2R",
+          "en": "2T2R"
         }
       }
     ],
@@ -266,6 +236,11 @@
     "brand": "愛立信",
     "brandEn": "Ericsson",
     "filterKey": "原裝愛立信 Radio 2219 B1 KRC 161 622/1 射頻拉遠單元 ",
-    "model": "KRC 161 622/1"
+    "model": "KRC 161 622/1",
+    "condition": "翻新",
+    "stock": "有現貨",
+    "priceOption": "可面議",
+    "price": "可面議",
+    "sortOrder": 6
   }
 ]
