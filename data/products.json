@@ -19,19 +19,16 @@
           "en": "Huawei RRU5904 Remote Radio Unit"
         }
       },
-      {
         "label": "pn",
         "value": {
           "zh": "02311UWH",
           "en": "02311UWH"
-        }
       },
       {
         "label": "frequency",
         "value": {
           "zh": "1800MHz",
           "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
-        }
       },
       {
         "label": "type",
@@ -39,7 +36,6 @@
           "zh": "4T4R（4×60W）",
           "en": "4T4R (4×60W)"
         }
-      }
     ],
     "images": [
       "/images/rru5904-02311uwh-side-refurbished-clean.png",
