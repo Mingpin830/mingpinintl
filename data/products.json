@@ -122,5 +122,41 @@
     "brandEn": " Ericsson",
     "filterKey": "ERICSSSON Radio 2219 B3 KRC161619/1 KRC 161 619/1 1800MHZ 2T1R",
     "model": "KRC 161 619/1"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 FXEB 472501A 电信基站设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FXEB"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "472501A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "3*80W"
+        },
+        "label": "channel"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-fxeb-472501a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fxeb-472501a-2.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1001",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA ",
+    "filterKey": "诺基亚 FXEB 472501A 电信基站设备",
+    "model": "472501A"
   }
 ]
