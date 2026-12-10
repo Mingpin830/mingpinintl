@@ -58,18 +58,33 @@ content:
         localized: true
         required: true
       - name: specs
-        label: PN
+        label: 產品規格
         type: object
         list: true
+        list:
+          collapsible: true
         fields:
           - name: label
-            label: 类型（英文）
-            type: string
-            localized: true
+            label: 規格名稱（下拉選擇）
+            type: select
+            required: true
+            options:
+              values:
+                - { value: productName, label: '產品名稱 / Product Name' }
+                - { value: pn,         label: '零件號 / Part Number' }
+                - { value: frequency,  label: '頻率 / Frequency' }
+                - { value: band,       label: '頻段 / Band' }
+                - { value: type,       label: '類型 / Type' }
+                - { value: channel,    label: '通道 / Configuration' }
+                - { value: power,      label: '功率 / Output Power' }
+                - { value: voltage,    label: '電壓 / Voltage' }
+                - { value: weight,     label: '重量 / Weight' }
+                - { value: condition,  label: '狀態 / Condition' }
           - name: value
-            label: 數值（英文）
+            label: 規格數值（繁中 / English）
             type: string
             localized: true
+            required: true
       - name: images
         label: 產品圖片
         type: image
