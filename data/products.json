@@ -16,7 +16,7 @@
         "label": "productName",
         "value": {
           "zh": "RRU5904 ",
-          "en": "Huawei RRU5904 Remote Radio Unit"
+          "en": "RRU5904 "
         }
       },
         "label": "pn",
@@ -28,7 +28,7 @@
         "label": "frequency",
         "value": {
           "zh": "1800MHz",
-          "en": "1800MHz (Multi-Mode GSM / LTE FDD)"
+          "en": "1800MHz"
       },
       {
         "label": "type",
