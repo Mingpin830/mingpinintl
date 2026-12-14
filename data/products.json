@@ -158,5 +158,79 @@
     "brandEn": "NOKIA ",
     "filterKey": "诺基亚 FXEB 472501A 电信基站设备",
     "model": "472501A"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 RRU FRMF 472930A 基站设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FRMF"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "472930A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "6T6R"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-frmf-472930a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-frmf-472930a-2.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1002",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 RRU FRMF 472930A 基站设备",
+    "model": "472930A",
+    "condition": "翻新"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 RRU ARMA 474803A 基站设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "ARMA"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "474803A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "6T6R"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-arma-474803a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-arma-474803a-2.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1003",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 RRU ARMA 474803A 基站设备",
+    "model": "474803A",
+    "condition": "翻新"
   }
 ]
