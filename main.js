@@ -429,10 +429,13 @@ function openDetail(i,keepView){
     document.querySelectorAll('#thumbs div').forEach(x=>x.classList.remove('on'));d.classList.add('on');
     document.getElementById('bigpic').innerHTML=`<img class="zoomable" onclick="zoomImg(this)" src="${imgs[+d.dataset.k]}" alt="">`;
   });
-  const specName=(lang==='en')?p.nameEn:trVal(p.fields['產品名稱']);
+  /* 13.9①：規格區大標題显示完整产品名称（网页标签），不再用 specs 里的簡稱 */
+  const specName=(lang==='en')?p.nameEn:p.name;
+  /* 13.9②：型號优先用後台填寫的「型號」欄位（p.model），为空才回退自动截取 */
+  const modelVal=(p.model&&String(p.model).trim())?String(p.model).trim():shortModel(p);
   document.getElementById('dspec').innerHTML=
     '<div class="spec-line big">'+specName+'</div>'+
-    '<div class="spec-line"><b>'+T('specModel')+'</b>'+shortModel(p)+'</div>'+
+    '<div class="spec-line"><b>'+T('specModel')+'</b>'+modelVal+'</div>'+
     '<div class="spec-line"><b>'+T('specQty')+'</b><span class="qty-ctl"><button type="button" class="qty-btn" aria-label="'+T('qtyMinus')+'" onclick="qtyStep(-1)">−</button><input class="qty-num" id="qtyNum" type="number" min="1" value="1"><button type="button" class="qty-btn" aria-label="'+T('qtyPlus')+'" onclick="qtyStep(1)">＋</button></span></div>'+
     '<div class="spec-line"><b>'+T('specPrice')+'</b><a href="#" class="spec-quote" onclick="event.preventDefault();show(\'quote\')">'+T('specPriceVal')+'</a></div>'+
     '<div class="spec-line"><b>'+T('specPack')+'</b>'+T('specPackVal')+'</div>';
