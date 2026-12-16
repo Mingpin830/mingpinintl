@@ -341,5 +341,49 @@
     "brandEn": "NOKIA",
     "filterKey": "诺基亚 FRGX 473440A 电信设备",
     "model": "473440A"
+  },
+  {
+    "name": {
+      "zh": "诺基亚RRU FZHM 473011A 柔性多无线电TDD BTS无线电柔性射频头 8TX 2600"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FZHM"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "473011A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "8T8R（8*20W）"
+        },
+        "label": "type"
+      },
+      {
+        "value": {
+          "zh": "2600 MHZ"
+        },
+        "label": "band"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-fzhm-473011a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fzhm-473011a-2.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fzhm-473011a-3.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fzhm-473011a-4.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1007",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 FZHM 473011A 柔性多无线电TDD BTS无线电柔性射频头",
+    "model": "473011A"
   }
 ]
