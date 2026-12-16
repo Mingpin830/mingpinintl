@@ -73,6 +73,6 @@
 
 - 域名：`mingpinintl.com`（Dynadot 註冊，Nameserver 指向 Cloudflare）
 - 託管：Cloudflare Pages + GitHub 倉庫 `Mingpin830/mingpinintl`
-- 統一郵箱：`chenleiming830@gmail.com`
-- WhatsApp：`+86 133 1642 1111` · WeChat：`lm0755cim` · 聯絡人：Mr. Ray
+- 統一郵箱：`info@mingpinintl.com`
+- WhatsApp：`+86 133 1642 1111` · WeChat：`lm0755cim` · 聯絡人：Mr. Ray .`Email:chenleiming830@gmail.com`
 - 回滾：Cloudflare → Deployments → 選上次成功版本 → Rollback
