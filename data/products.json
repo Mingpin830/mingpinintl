@@ -268,5 +268,41 @@
     "brandEn": "NOKIA",
     "filterKey": "诺基亚 AHDB 474257A.101 适用于基站柔性远程无线单元",
     "model": "474257A.101"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 AHEGB 474090A 1800/2100MHz 用于 LTE BTS 户外 RRU"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "AHEGB"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "474090A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "4T4R(4*80W)"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-ahegb-474090a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-ahegb-474090a-2.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1005",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 AHEGB 474090A 1800/2100MHz 用于 LTE BTS 户外 RRU",
+    "model": "474090A"
   }
 ]
