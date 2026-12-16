@@ -428,5 +428,48 @@
     "brandEn": "NOKIA",
     "filterKey": "诺基亚 FXED 472924A 1800MHz Flexi RF 模块 6TX 1800 基站 Flexi 远程单元",
     "model": "472924A"
+  },
+  {
+    "name": {
+      "zh": "原装诺基亚 FRGT 472810A 电信设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FRGT"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "472810A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "3T6R"
+        },
+        "label": "type"
+      },
+      {
+        "value": {
+          "zh": "2100MHz"
+        },
+        "label": "band"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-frgt-472810a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-frgt-472810a-2.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-frgt-472810a-3.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1009",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "原装诺基亚 FRGT 472810A 电信设备",
+    "model": "472810A"
   }
 ]
