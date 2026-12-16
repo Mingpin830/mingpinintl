@@ -385,5 +385,48 @@
     "brandEn": "NOKIA",
     "filterKey": "诺基亚 FZHM 473011A 柔性多无线电TDD BTS无线电柔性射频头",
     "model": "473011A"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 FXED 472924A 1800MHz Flexi RF 模块 6TX 1800 基站 Flexi 远程单元"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FXED"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "472924A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "6T6R"
+        },
+        "label": "type"
+      },
+      {
+        "value": {
+          "zh": "1800MHz"
+        },
+        "label": "band"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-fxed-472924a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fxed-472924a-2.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-fxed-472924a-3.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1008",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 FXED 472924A 1800MHz Flexi RF 模块 6TX 1800 基站 Flexi 远程单元",
+    "model": "472924A"
   }
 ]
