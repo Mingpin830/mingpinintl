@@ -304,5 +304,42 @@
     "brandEn": "NOKIA",
     "filterKey": "诺基亚 AHEGB 474090A 1800/2100MHz 用于 LTE BTS 户外 RRU",
     "model": "474090A"
+  },
+  {
+    "name": {
+      "zh": "原装诺基亚 FRGX 473440A 电信设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "FRGX"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "473440A"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "3T6R（3*80W）"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-frgx-473440a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-frgx-473440a-2.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-frgx-473440a-3.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1006",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 FRGX 473440A 电信设备",
+    "model": "473440A"
   }
 ]
