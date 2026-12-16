@@ -471,5 +471,91 @@
     "brandEn": "NOKIA",
     "filterKey": "原装诺基亚 FRGT 472810A 电信设备",
     "model": "472810A"
+  },
+  {
+    "name": {
+      "zh": "Ericsson Radio 2219 B8 KRC 161 670/1 基站设备"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "Radio 2219 B8"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "KRC 161 670/1"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "900MHz"
+        },
+        "label": "band"
+      },
+      {
+        "value": {
+          "zh": "2T2R"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-radio-2219-b8-1.jpg",
+      "/images/产品图片/Ericsson 产品/ericsson-radio-2219-b8-2.jpg",
+      "/images/产品图片/Ericsson 产品/ericsson-radio-2219-b8-3.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1004",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": "Ericsson",
+    "filterKey": "Ericsson Radio 2219 B8 KRC 161 670/1 基站设备",
+    "model": "KRC 161 670/1"
+  },
+  {
+    "name": {
+      "zh": "Ericsson Radio 4415B7 KRC161 495/1 射頻拉遠單元"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "Radio 4415 B7"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "KRC 161 495/1"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "2600MHz"
+        },
+        "label": "band"
+      },
+      {
+        "value": {
+          "zh": "4T4R"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/Ericsson 产品/ericsson-radio-4415-b7-1.jpg",
+      "/images/产品图片/Ericsson 产品/ericsson-radio-4415-b7-2.jpg",
+      "/images/产品图片/Ericsson 产品/ericsson-radio-4415-b7-3.jpg"
+    ],
+    "featured": false,
+    "id": "愛立信-MP-1005",
+    "category": "RRU",
+    "brand": "愛立信",
+    "brandEn": "Ericsson",
+    "filterKey": "Ericsson Radio 4415B7 KRC161 495/1 射頻拉遠單元",
+    "model": "KRC 161 495/1"
   }
 ]
