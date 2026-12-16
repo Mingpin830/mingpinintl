@@ -232,5 +232,41 @@
     "filterKey": "诺基亚 RRU ARMA 474803A 基站设备",
     "model": "474803A",
     "condition": "翻新"
+  },
+  {
+    "name": {
+      "zh": "诺基亚 AHDB 474257A.101 适用于基站柔性远程无线单元，适用于基站全新及二手"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "AHDB"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "474257A.101"
+        },
+        "label": "pn"
+      },
+      {
+        "value": {
+          "zh": "2T4R(2*60W)"
+        },
+        "label": "type"
+      }
+    ],
+    "images": [
+      "/images/产品图片/NOKIA 产品图片/nokia-ahdb-474257a-1.jpg",
+      "/images/产品图片/NOKIA 产品图片/nokia-ahdb-474257a-2.jpg"
+    ],
+    "featured": false,
+    "id": "諾基亞-MP-1004",
+    "category": "RRU",
+    "brand": "諾基亞",
+    "brandEn": "NOKIA",
+    "filterKey": "诺基亚 AHDB 474257A.101 适用于基站柔性远程无线单元",
+    "model": "474257A.101"
   }
 ]
