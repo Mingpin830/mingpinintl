@@ -557,5 +557,93 @@
     "brandEn": "Ericsson",
     "filterKey": "Ericsson Radio 4415B7 KRC161 495/1 射頻拉遠單元",
     "model": "KRC 161 495/1"
+  },
+  {
+    "name": {
+      "zh": "多功能雙中頻板（ISM6，型號 SL91ISM6，適用 OptiX RTN 950 室內單元）"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "ISM6"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "03022YHK"
+        },
+        "label": "pn"
+      }
+    ],
+    "images": [
+      "/images/产品图片/HUAWEI 产品/華為 SL91ISM6 萬能雙中頻板 · 03022VHK-1.png"
+    ],
+    "featured": false,
+    "id": "華為-MP-1001",
+    "category": "華為配件",
+    "brand": "華為",
+    "brandEn": "Huawei",
+    "filterKey": "多功能雙中頻板（ISM6，型號 SL91ISM6，適用 OptiX RTN 950 室內單元）",
+    "model": "SL91ISM6"
+  },
+  {
+    "name": {
+      "zh": "PMU - Power System Monitor Module (PMU 01B plug-in board, model WD2M1EPM)"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "PMU 電源系統監控模組"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "2317275"
+        },
+        "label": "pn"
+      }
+    ],
+    "images": [
+      "/images/产品图片/HUAWEI 产品/華為-PUM- WD2M1EPM-02317275-2.png",
+      "/images/产品图片/HUAWEI 产品/華為-PMU- WD2M1EPM -2317275-front-clean-1.png"
+    ],
+    "featured": false,
+    "id": "華為-MP-1002",
+    "category": "華為配件",
+    "brand": "華為",
+    "brandEn": "Huawei",
+    "filterKey": "PMU - Power System Monitor Module (PMU 01B plug-in board, model WD2M1EPM)",
+    "model": "2317275"
+  },
+  {
+    "name": {
+      "zh": "AFMU - Filter Monitor Unit (APM Fan Monitor Unit Interface Board, WD41AFMU)"
+    },
+    "specs": [
+      {
+        "value": {
+          "zh": "AFMU 濾波器監控單元"
+        },
+        "label": "productName"
+      },
+      {
+        "value": {
+          "zh": "WD41AFMU"
+        },
+        "label": "pn"
+      }
+    ],
+    "images": [
+      "/images/产品图片/HUAWEI 产品/華為-AFMU-WD41AFMU-03020HRY-front_clean.png"
+    ],
+    "featured": false,
+    "id": "華為-MP-1003",
+    "category": "華為配件",
+    "brand": "華為",
+    "brandEn": "Huawei",
+    "filterKey": "AFMU - Filter Monitor Unit (APM Fan Monitor Unit Interface Board, WD41AFMU)",
+    "model": "03020HRY"
   }
 ]
